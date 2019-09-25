@@ -1,0 +1,1 @@
+The Power Platform Adoption Framework was originated and is published by [Applied Information Sciences (AIS)](https://www.appliedis.com/)
