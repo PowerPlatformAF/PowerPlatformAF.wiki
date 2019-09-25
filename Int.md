@@ -6,9 +6,9 @@ More and more organizations are transforming their business in the cloud. They a
 
 ***
 
-We’ve seen it. Today, AIS’ clients are using the platform to **recruit and onboard talent**, **create marketing opportunities** for professional athletes, **streamline reporting and planning** across their businesses, **manage complex cost-sharing** across business units, **bring new insurance products to market**, and more.
+We’ve seen it. Today, AIS’ clients are using the platform to recruit and onboard talent, create marketing opportunities for professional athletes, streamline reporting and planning across their businesses, manage complex cost-sharing across business units, bring new insurance products to market, and more.
 
-People around the world are using Power Platform to **improve the passenger experience at airports**, make **government more responsive** to citizens, **micro-target retail** customers, **streamline their consulting** businesses, **control the cost of fuel** in transportation-focused businesses, **connect their employees** with volunteer opportunities, **keep the trains running** on time, and even **give massages** (in airport lounges).
+People around the world are using Power Platform to improve the passenger experience at airports, make government more responsive to citizens, micro-target retail customers, streamline their consulting businesses, control the cost of fuel in transportation-focused businesses, connect their employees with volunteer opportunities, keep the trains running on time, and even give massages (in airport lounges).
 
 Mature organizations understand that rigor, discipline, and best practices are required to fully adopt the platform at scale.
 
