@@ -13,3 +13,12 @@ People around the world are using Power Platform to improve the passenger experi
 Mature organizations understand that rigor, discipline, and best practices are required to fully adopt the platform at scale.
 
 **The Power Platform Adoption Framework is the start-to-finish approach for adopting the platform at scale.**
+
+It helps enterprise organizations:
+* Get to value quickly
+* Educate, train, and grow their community of citizen developers and power users
+* Create durable partnerships between business, IT, and the user group community
+* Continuously improve ROI on the platform by identifying and migrating new workloads
+* Blend agile app development with rigorous enterprise management and governance
+
+At AIS, we’ve studied and learned from our friends, partners, and colleagues around the world. We’ve built a long history with Power Platform’s predecessor technologies and we’ve transformed our clients’ businesses in the cloud. **We’re sharing our Power Platform Adoption Framework so everyone can use it as we believe it will help foster an already vibrant and thriving community of users around this technology.** We’ll continue to invest in, update, and share the framework as best practices evolve. We hope you’ll join us, build with us, learn from us, and teach us better ways to do things.
