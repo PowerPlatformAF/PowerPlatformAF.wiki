@@ -1,1 +1,1 @@
-The Power Platform Adoption Framework was originated and is published by [Applied Information Sciences (AIS)](https://www.appliedis.com/)
+The Power Platform Adoption Framework is the global community-driven standard for large organizations adopting Microsoft Power Platform at scale. It was originated and is published by [Applied Information Sciences (AIS)](https://www.appliedis.com/).
