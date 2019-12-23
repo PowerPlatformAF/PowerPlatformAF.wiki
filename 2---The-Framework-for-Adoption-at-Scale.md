@@ -1,6 +1,6 @@
 The Power Platform Adoption Framework provides a start-to-finish approach for adopting the platform at scale, so organizations realize the advantages to scale, discussed above. It is an alternative to a haphazard implementation, where implementing capabilities based on the need of the moment, results in a barrage of half-baked environments and poorly conceived enterprise governance. It takes us from thinking in terms of a single app that’s needed right now, to thinking in terms of a platform with all of its accordant network effects, standardization, and return on investment.
 
-![Power Platform Adoption Framework](https://sk9gha.bn.files.1drv.com/y4mlwbvGQrosJHBCiPokxtpevQuOSpSiIIRhOYFKnyIbjmITve0ICJXarjqcNUjGQr2hRDSXuAs7GyKUDPoa2Kdtmjm5BDPP2RRhYPWQrYlJVa6PlkL-OquvlgrFzfSenqv3igcNXP-dqFZs4hqnTxGI74Ski58jGtE2ZmLfYCeQEEsdno3rat0Gs7kLY0lLXn6Opm8uCh9y-fYw3I3j-K7Jg?width=1898&height=686&cropmode=none)
+![Power Platform Adoption Framework](https://vu8ekq.bn.files.1drv.com/y4mGFexL8Oi3K9G-CBCV1dpcwjxrvazVAo1ZjTGmZTfSM_jjJwVdSrMdVVJ8P23o5uoaySM5gfOFoBl_41Mk46dBiZlz0ctAN05XR6Eex_sNtHUcynUd7t0XjHdiERdSMaYgdNI-4ygJikgxsu_x9eHykBp2dyn9mKGtqsy0eQhORBWYG3QFAK52JluGq6Oua9fYq9qNL_gQK3qmaAdKodiTg?width=1318&height=361&cropmode=none)
 
 ## Quick Start
 
