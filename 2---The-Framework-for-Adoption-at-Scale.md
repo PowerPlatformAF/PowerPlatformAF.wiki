@@ -33,7 +33,7 @@ Three big buckets of work follow the Quick Start. We prefer to think of them as 
 
 It’s useful to think about the timeline and the lifecycle for Power Platform adoption as a series of three phases.
 
-![Phases of the Power Platform Adoption Framework](https://su9gha.bn.files.1drv.com/y4mbf9j7ZDSZWGR4adfBXhcILbpfe0brI7yjKkS1cNOlXfPXeyb83K7Jvm1QG2k8tJxSa4kKc1FOaNw9DKjfFdJ4NrH_-dDLf2T1LevFSLJ4imjj88PgtsIF5lTR6wlq_g63v-2qw_TcdOm-dN5P95Et8Yb4oujHKKsnX2Jcr3mrn6AK2_FRPStVmI9BefZKI5gkYDyqW6x88nYKPl9TsFuKg?width=1852&height=764&cropmode=none)
+![Phases of the Power Platform Adoption Framework](https://vk8ekq.bn.files.1drv.com/y4mwIlFStwUW63bfApg3KUzoojBO6p_50jqJQF9p-YdhgtsvQkGFZaZSBW-aRTnpCxWTUbL5_axhbhYSlOuJXrOj_xLXEI2s2hgVRily63_g-OPcFfdNKw2uCleS3vgrsVJeRrt4mI31KlL08c0AsNpiiRePPLsBQz7S_k0gc3omygncZHQSKW4V32_Hkbw_3cX30Msah3hiqTpnKAujGOSRA?width=1283&height=538&cropmode=none)
 
 **Quick Start.** We covered the Quick Start in more depth in a previous section, but suffice it to say, this is the quick start on the platform, where the goal is to get to value and plan for the future in a time-boxed period of about one to two months. The Power Platform Adoption Framework begins here.
 
