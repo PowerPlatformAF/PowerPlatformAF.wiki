@@ -23,7 +23,7 @@ _Note that previous iterations of the framework referred to "Quick Start" as the
 
 Three big buckets of work follow the Quick Start. We prefer to think of them as tracks as they should happen in parallel to one another as a coherent journey, for as long as the organization uses Power Platform.
 
-**Track 1: App Build.** The first track of work focuses on designing, building, and launching new workloads onto the platform as PowerApps or Power BI components (dashboards, data visualizations, etc.).
+**Track 1: Build.** The first track of work focuses on designing, building, and launching new workloads onto the platform as PowerApps or Power BI components (dashboards, data visualizations, etc.).
 
 **Track 2: Roadmap.** The second track feeds the first. Power Platform is well suited for many types of workloads — large and small, simple and complex, enterprise-focused and small scale. The Power Platform enables the modernization of legacy technologies, ranging from do-it- yourself spreadsheets and Access databases to tangled enterprise deployments of InfoPath and SharePoint apps and enterprise-grade systems such as CRM and ERP. Therefore, it’s critical that we directly work with business owners, and users alike, to identify and analyze candidate workloads and to create a roadmap for adoption. These candidate workloads should be prioritized and re-prioritized on an on-going basis so that our Track 1 activities remain focused on the most important next steps.
 
