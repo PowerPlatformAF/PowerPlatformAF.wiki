@@ -31,10 +31,10 @@ We can’t truly embrace what we don’t understand. Having a _common_ understan
 
 ![Microsoft Power Platform](https://v09gha.bn.files.1drv.com/y4mrGRYZJwa3fAv6cj5TRVuDImWagK9VWGGm7Qvs0BpeolDAL-ANnCJyuNdd4etTRda8bG9RD0dFLialnCzdavvavhL-sAxrawz-8Bi66dH54pfNiOx-JVKpsO3M0ZU3Gm6eMwtTCb_Ry27OrxuZQtyM-QW4nhpLrYKrVzORYqJPZiK2nfyVOaIkhCEXVlZeYmh74UICwUhVbbNncrM4bJ4xg?width=2544&height=1334&cropmode=none)
 
-Let’s start with the “app”. We find that’s what many people think of when they think of this technology, so we’ll begin there. These are Power Apps! Find them peeking out of the purple box in the diagram above. Professional and citizen developers alike use Power Apps to build applications that run natively in mobile, web, and desktop environments across any popular combination of devices and operating systems.
+Let’s start with the “app”. We find that’s what many people think of when they think of this technology, so we’ll begin there. These are Power Apps! Find them peeking out of the purple box in the diagram above. Full-time Power Platform developers and citizen developers alike use Power Apps to build applications that run natively in mobile, web, and desktop environments across any popular combination of devices and operating systems.
 
 There are three flavors of Power Apps:
-* **Custom mobile and web apps** are built specifically for your business by some combination of in-house professional developers, citizen developers or power users of an organization, or Microsoft partners such as AIS.
+* **Custom mobile and web apps** are built specifically for your business by some combination of in-house Power Platform developers, citizen developers or power users of an organization, or Microsoft partners such as AIS.
 * **Mission-focused COTS apps** (Commercial Off The Shelf), also known as “ISV Apps”, are built by Microsoft partners to meet specific yet common use cases. They run on the platform and are often made available in AppSource (think the app store for Power Platform).
 * **Dynamics 365 (D365)** is Microsoft’s suite of large business applications that meet common requirements such as customer relationship management (CRM), marketing, talent management, and more. You can think of D365 as a suite of big Power Apps.
 
