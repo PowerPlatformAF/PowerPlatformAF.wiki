@@ -4,7 +4,7 @@ More and more organizations are transforming their business in the cloud. They a
 
 ***
 
-**Citizen Developers** are the business users out doing the organization’s work — not IT or professional software developers — that use Power Platform to build apps, data visualizations, and automations using no-code / low-code tools. The Power Platform Adoption Framework helps to empower these users to work within the guardrails of sound enterprise management and governance of the platform.
+**Citizen Developers** are the business users building components on Power Platform in service of their full-time job functions, but they're not full-time working on the platform. They don't work in IT. They use Power Platform to build apps, data data components, automations, chatbots and more using no-code / low-code tools. The Power Platform Adoption Framework helps to empower these citizen developers to work within the guardrails of sound enterprise management and governance of the platform.
 
 ***
 
