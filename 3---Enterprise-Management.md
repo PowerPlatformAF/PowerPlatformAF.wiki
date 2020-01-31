@@ -48,7 +48,7 @@ These challenges reinforce the importance of the “Enterprise Architecture” p
 
 It is important to segment all workloads by criticality. In other words, all production workloads across the organization should be categorized as either Productivity, Important, or Critical as shown below.
 
-<img src="https://wcs3pq.bn.files.1drv.com/y4miQ4U8zIcAphJv_Bqf0Ca8UUi8H-nQjyArf_srkCnnTH_PJ_PxL5SPHqPROVT8C9YNJ4_m4hcvdlqb22I00PccyY3WTIK_zdfUIHXbN237fFWtGD5P2MTHsboWHTwr24SjSx4M6c3jqO62hR50aZ6sZ0AybmPRF7jPqmzT19iDBGj-qwEno-Kq_atf5F9MvtK-LLsPKeaXIeK7WplAar3HA?width=1024&height=376&cropmode=none" width="1024" height="376" />
+![Segmenting Power Platform Workloads by Criticality](https://wcs3pq.bn.files.1drv.com/y4miQ4U8zIcAphJv_Bqf0Ca8UUi8H-nQjyArf_srkCnnTH_PJ_PxL5SPHqPROVT8C9YNJ4_m4hcvdlqb22I00PccyY3WTIK_zdfUIHXbN237fFWtGD5P2MTHsboWHTwr24SjSx4M6c3jqO62hR50aZ6sZ0AybmPRF7jPqmzT19iDBGj-qwEno-Kq_atf5F9MvtK-LLsPKeaXIeK7WplAar3HA?width=1024&height=376&cropmode=none)
 
 From there we can apply the Adoption Framework’s Environmental Architecture Model shown in the diagram below.
 
