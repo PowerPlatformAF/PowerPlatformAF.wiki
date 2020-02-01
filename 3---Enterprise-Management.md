@@ -1,6 +1,6 @@
 Let’s spend some time thinking about enterprise management, our Track 3 in the Power Platform Adoption Framework.
 
-Earlier we said that enterprise management is about establishing guard rails for the platform within the enterprise so professional and citizen developers can build beautiful and useful things with confidence that what they build will be managed, secured, and otherwise looked after in a compliant way following best practices.
+Earlier we said that enterprise management is about establishing guard rails for the platform within the enterprise so developers can build beautiful and useful things with confidence that what they build will be managed, secured, and otherwise looked after in a compliant way following best practices.
 
 # Pillars of Enterprise Management
 
