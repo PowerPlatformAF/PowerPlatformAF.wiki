@@ -75,3 +75,5 @@ Finally, the Environmental Architecture Model suggests best practice for data st
 * Common Data Service is the data source native to Power Platform, and should be considered the default data source for important, critical, and some more sophisticated productivity workloads.
 	
 * Azure data services can provide an alternative to CDS in organizations with significant pre-existing Azure data investments / infrastructure. However, significant functionality — particularly within Power Apps (e.g. the ability to create model-driven apps) is sacrificed when using Azure as a data source.
+
+Microsoft has addressed this topic with additional guidance in a blog post of 30 October 2019: [Establishing an Environment Strategy for Microsoft Power Platform](https://powerapps.microsoft.com/en-us/blog/establishing-an-environment-strategy-for-microsoft-power-platform/).
