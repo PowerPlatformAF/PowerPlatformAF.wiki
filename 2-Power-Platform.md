@@ -1,6 +1,6 @@
 We can’t truly embrace what we don’t understand. Having a _common_ understanding is critical to determine _common_ best practices for adoption and beyond. Power Platform is a vastly capable technology, so many still struggle to put all of its pieces together in their mind. We’ll take a moment to change that here.
 
-![Microsoft Power Platform](https://v09gha.bn.files.1drv.com/y4mrGRYZJwa3fAv6cj5TRVuDImWagK9VWGGm7Qvs0BpeolDAL-ANnCJyuNdd4etTRda8bG9RD0dFLialnCzdavvavhL-sAxrawz-8Bi66dH54pfNiOx-JVKpsO3M0ZU3Gm6eMwtTCb_Ry27OrxuZQtyM-QW4nhpLrYKrVzORYqJPZiK2nfyVOaIkhCEXVlZeYmh74UICwUhVbbNncrM4bJ4xg?width=2544&height=1334&cropmode=none)
+![Microsoft Power Platform](https://tms3pq.bn.files.1drv.com/y4myXPHJONcCZpelWrVkBTgHlZxH-22r0tnNyd0yp1JoQs2LuSm2Si7R9y-lKk8QM6JOxIbTpkWBuA4unpLMvByXj6L1wpGJ9dJTfXujnKF7KLoyJnGTqI8yORzRxXz1cwcqd4ojouw_I87x0o3lhNmcXQLF3AqQqksGjtkHIVCK3xoDdHc1yZ4XYxgjDWKuEZ2cdUgj6CwP9z2d5l4DEhozw?width=1024&height=540&cropmode=none)
 
 Let’s start with the “app”. We find that’s what many people think of when they think of this technology, so we’ll begin there. These are Power Apps! Find them peeking out of the purple box in the diagram above. Full-time Power Platform developers and citizen developers alike use Power Apps to build applications that run natively in mobile, web, and desktop environments across any popular combination of devices and operating systems.
 
