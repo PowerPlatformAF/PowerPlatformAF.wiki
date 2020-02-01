@@ -1,6 +1,6 @@
 Let’s consider the community for a moment as it is the user group community — particularly of citizen developers and power users — within an organization that makes Power Platform so compelling.
 
-# Developers Developers Developers
+# Shared Developer Community
 
 Past convention has been to categorize individuals creating functionality on Power Platform as either “Citizen Developers” or “Pro Developers”. While best practice is to embrace the Citizen Developer characterization, the adoption framework likewise recommends agains the use of the Pro Developer characterization (Citizen Developers are “professionals” at what they do, too). “Power Platform Developer” is the recommended characterization of those whose full time job is to create functionality on the platform.
 
@@ -22,7 +22,7 @@ The real dividing line here is the question of whether IT / software is the deve
 
 The platform has become too large for any single person to reasonably possess expertise across the entire suite of technologies, so Power Platform Developers possess specialized knowledge in some combination of the areas shown in the diagram below. They also possess varying degrees on a continuum of experience ranging from “junior” to “architect”.
 
-[DIAGRAM]
+![Citizen Developers | Power Platform Developers](https://wss3pq.bn.files.1drv.com/y4mSKibciLODm_2bRMcKFnn72U8MtqCTd9nGcaIKaMVewmalhFLnApm2pyQuhl4UhYne9Sr_SBYgH_DI3r3rkWvlxN9eu_lQtWuDemJyedkR_i0yKmLwdVw9cL-szzrIx0TBb2_8eJY2WsoJJsexFLz6l4fsoEIHofLIpWlCciuVaPznBo6__xjJI6ynfNq0MjtWUzICGgI3L2BKm6F0m5FWA?width=1024&height=539&cropmode=none)
 
 # Durable Partnerships
 
