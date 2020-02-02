@@ -23,7 +23,13 @@ _Note that previous iterations of the framework referred to "Quick Start" as the
 
 Three big buckets of work follow the Quick Start. We prefer to think of them as tracks as they should happen in parallel to one another as a coherent journey, for as long as the organization uses Power Platform.
 
-**Track 1: Build.** The first track of work focuses on designing, building, and launching new workloads onto the platform as components in Power Apps, Power BI, Power Automate, or Power Virtual Agents (apps, bots, flows, dashboards, data visualizations, etc.).
+**Track 1: Build.** The first track of work focuses on designing, building, and launching new workloads onto the platform as components in Power Apps, Power BI, Power Automate, or Power Virtual Agents. Avoid falling into the trap of thinking Power Platform just about a single capability (e.g. "building canvas apps in Power Apps"). Rather, when we build, we're knitting together myriad capabilities into comprehensive solutions. "Build" is about creating apps, BI components, flows, bots, AI models, PCF components, dataflows or custom connectors / integrations where necessary, and even apps for use inside of Microsoft Teams (and probably lot more).
+
+***
+
+**Workloads** are the comprehensive things we migrate to or build anew on the platform. The framework really seeks to avoid overusing the word "app" for a few reasons. First, Power Platform is about so much more than just "apps" (see above). Second, new technology and better ways of doing things mean that we may not find a 1:1 match between the solution we had and the solution we're now building on the platform. For example, in the past you may have crammed five different (mostly) unrelated use cases into the same Access database or SharePoint app because there wasn't a practical way to share data between them. But now, with Power Platform, we can migrate that data into CDS and create five purpose-built apps atop it. We can also automate some of the manual effort previously involved in those use cases, and visualize that data in Power BI. Power Platform is more than building apps... it's about building entire "workloads".
+
+***
 
 **Track 2: Roadmap.** The second track feeds the first. Power Platform is well suited for many types of workloads — large and small, simple and complex, enterprise-focused and small scale. The Power Platform enables the modernization of legacy technologies, ranging from do-it- yourself spreadsheets and Access databases to tangled enterprise deployments of InfoPath and SharePoint apps and enterprise-grade systems such as CRM and ERP. Therefore, it’s critical that we directly work with business owners, and users alike, to identify and analyze candidate workloads and to create a roadmap for adoption. These candidate workloads should be prioritized and re-prioritized on an on-going basis so that our Track 1 activities remain focused on the most important next steps.
 
