@@ -9,7 +9,16 @@ There are three flavors of Power Apps:
 * **Mission-focused COTS apps** (Commercial Off The Shelf), also known as “ISV Apps”, are built by Microsoft partners to meet specific yet common use cases. They run on the platform and are often made available in AppSource (think the app store for Power Platform).
 * **Dynamics 365 (D365)** is Microsoft’s suite of large business applications that meet common requirements such as customer relationship management (CRM), marketing, talent management, and more. You can think of D365 as a suite of big Power Apps.
 
-Each of these apps sits atop the CDS. If you’re familiar with XRM, or the underlying database in recent versions of Dynamics 365, then you already know CDS. Otherwise, what’s important to know here is that all of the data from all of the apps installed in an environment lives in CDS.
+Let's also take a moment to discuss AI Builder. While not an app type itself, the AI models we create with this toolset allow us to build a variety of predictive and automated activities directly into our Power Apps. Among them:
+
+* Form Processing, which allows us to read and save information from standard documents
+* Object Detection, which recognizes and counts things in images
+* Prediction as to whether something will happen (based on data, of course!)
+* Text Classification by meaning so that text is easier to analyze
+
+Power Virtual Agents, similarly, applies AI and automation in allowing us to create virtual agents -- chatbots -- in a no-code fashion similar to what we've come to expect elsewhere on the platform. These virtual agents allow organizations to automate elements of their engagement with customers (externally) and employees (internally). Experienced developers are able to extend Power Virtual Agents via the Azure Bot Framework. 
+
+Each of these capabilities sit atop the CDS. If you’re familiar with XRM, or the underlying database in recent versions of Dynamics 365, then you already know CDS. Otherwise, what’s important to know here is that all of the data from all of the apps installed in an environment lives in CDS.
 
 Put another way, CDS is the single source of truth for the data you use in your apps. Take geographic locations, for example. We often have a need to reference a physical place across many of our apps. But creating a different dataset of physical places living inside of a single app means that we often create different ways of representing or naming the same place. The United Kingdom or UK? West Virginia or WV? Or W.Va.? Kiev or Kyiv? With CDS, we create the data set once, and then make that data available across apps. Repeat the same trick with your employees, customers, products, and more. We create a single source of truth by separating the data source (CDS) and then building the transactional layer with which users interact (Power Apps) on top. Then we can secure it and automate its powerful built-in tools resident inside of CDS.
 
