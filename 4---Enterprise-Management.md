@@ -40,6 +40,8 @@ Enterprise management and governance of the platform cannot be effective if we'v
 
 Coming soon!
 
+(Until then, [find the COE Starter Kit solutions here on GitHub](https://github.com/microsoft/powerapps-tools/tree/master/Administration/CoEStarterKit).)
+
 ## Environmental Architecture Model
 
 Organizations whose Power Platform footprint has grown quite large sometimes report struggling with a workable model architecting the platform across multiple environments. Questions such as “How do we ensure mission-critical workloads are not disturbed by citizen developers” and “Should an environment be owned by central IT or business units themselves” are common.
