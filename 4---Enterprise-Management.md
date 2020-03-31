@@ -6,7 +6,7 @@ Earlier we said that enterprise management is about establishing guard rails for
 
 So, what are those guard rails? Our framework proposes five big categories of items that need to be accounted for when implementing and maintaining enterprise management of the Power Platform.
 
-**Program Management.** How do we organize to use and expand the platform across the enterprise effectively? Here we’re talking about organizational relationships (i.e., who “owns” the platform at an enterprise level, how the platform is funded, where that responsibility/accountability/authority lives within the organization) as well as staple concepts in business and IT such as project management and backlog management.
+**Platform Management.** Which tools do we use to manage development, backlog, road map, and the platform itself? Will we deploy the CoE Starter Kit (yes!). If so, do we intend to further customize it? What must we do organizationally in order to establish and maintain the Center of Excellence itself? How do we organize to use and expand the platform across the enterprise effectively? Here we’re talking about organizational relationships (i.e., who “owns” the platform at an enterprise level, how the platform is funded, and where will that responsibility / accountability / authority lives within the organization).
 
 **Enterprise Architecture.** How do we set up our tenants and environments? What does our deployment pipeline look like? Are we leveraging DevOps and CI/CD practices and tools? How do we license and authenticate users? Here we’re primarily concerned with how the platform fits within the larger IT picture, from both a technical and governance perspective.
 
