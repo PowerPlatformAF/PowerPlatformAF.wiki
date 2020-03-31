@@ -20,17 +20,17 @@ So, what are those guard rails? Our framework proposes five big categories of it
 
 This is one of the most important questions that an organization must answer at or near the start of its platform adoption journey. Though IT organizations have traditionally “owned” new technology adoptions and long-term sustainment, Power Platform’s no-code/low-code tools make it appealing to those working in operational or functional roles within the organization (i.e., “business users” rather than “IT”). This shift in thinking presents the question of ownership, specifically who in the organization should be responsible for driving the adoption and managing the platform long-term. 
 
-Best practice that first emerged amongst many early adopter organizations, but which is now standard both for Microsoft and for the adoption framework is that of a Power Platform “Center of Excellence” (COE). The airline Virgin Atlantic, a noted and successful Power Platform early adopter, has named their COE “IT Lite”. Whatever you call it, this core group of platform “owners” must possess several key characteristics.
+Best practice that first emerged amongst many early adopter organizations, but which is now standard both for Microsoft and for the adoption framework is that of a Power Platform “Center of Excellence” (CoE). The airline Virgin Atlantic, a noted and successful Power Platform early adopter, has named their CoE “IT Lite”. Whatever you call it, this core group of platform “owners” must possess several key characteristics.
 
 * Be capable of developing quick wins, proofs of concept, and larger solutions for “customers” around the business.
 * Build durable partnerships through end-to-end engagement with business owners and the IT organization.
-* Create a high-performing, high-trust culture; the COE will touch many areas of the organization and must be a trusted actor to drive adoption of new technology.
+* Create a high-performing, high-trust culture; the CoE will touch many areas of the organization and must be a trusted actor to drive adoption of new technology.
 
 ![Who owns this?](https://ukprdw.bn.files.1drv.com/y4mXDYCHdIgYPI0RzECbo5_GPb9LAoNh-oLNUg0o3nhWoMquezI6HFv014KKCg15XO_Ho-LdKr5Z8rmTgl2Fi6z08smuBwGdFE_lAx7vob8iB2jbzbrbv3XUl9WfVlk6wL3KuZ-n9hfFunyA6AKER_uIf7Yg8f4-HvnvyzZnjArIdM9i0j7LH2aSEPah_jxshDIq_xq_S_Gu6svb7wFlrWVBQ?width=2044&height=1084&cropmode=none)
 
-Where this group lives on the organizational chart is to some extent a soft matter best left to the cultural characteristics of the larger organization itself. Some may find it fits naturally within an existing IT culture, while others may prefer to house the COE somewhere within the “business” (e.g., inside of an early-adopter operating unit, or a business transformation/innovation/strategic initiatives group). In any case, this decision should be made early in the adoption, and the COE must be empowered with authority to act on the platform’s behalf and a budget to support the adoption. 
+Where this group lives on the organizational chart is to some extent a soft matter best left to the cultural characteristics of the larger organization itself. Some may find it fits naturally within an existing IT culture, while others may prefer to house the CoE somewhere within the “business” (e.g., inside of an early-adopter operating unit, or a business transformation/innovation/strategic initiatives group). In any case, this decision should be made early in the adoption, and the CoE must be empowered with authority to act on the platform’s behalf and a budget to support the adoption. 
 
-There is significant risk in combining the duties of the Power Platform COE with those of the organization’s Office 365 team. Often the divergent responsibilities of growing an application platform and supporting productivity functionality lead combined teams to performing poorly in one or both functions. Therefor the recommended best practice is to clearly divide responsibility here whilst creating the expectation that both teams will work together closely.
+There is significant risk in combining the duties of the Power Platform CoE with those of the organization’s Office 365 team. Often the divergent responsibilities of growing an application platform and supporting productivity functionality lead combined teams to perform poorly in one or both functions. Therefor the recommended best practice is to clearly divide responsibility here whilst creating the expectation that both teams will work together closely.
 
 # Architecting for Scale
 
@@ -38,9 +38,13 @@ Enterprise management and governance of the platform cannot be effective if we'v
 
 ## Center of Excellence Starter Kit
 
-Coming soon!
+Microsoft has created the "Center of Excellence Starter Kit" in order to provide the CoE (and IT management broadly) with a robust set of tools to manage and govern Power Platform within an organization's 365 tenant. The kit is itself a combination of Power Apps, Power Automate, and Power BI components. It is to be deployed into a Power Platform environment provisioned with CDS, so thus requires that the deploying organization have obtained some number of premium Power Apps licenses in order to manage the platform more broadly. This is the case even if the organization plans to focus there overall Power Platform use on "productivity" applications (see "[Environmental Architecture Model](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4---Enterprise-Management#environmental-architecture-model)" below) available via capabilities in Microsoft 365 licenses only.
 
-(Until then, [find the COE Starter Kit solutions here on GitHub](https://github.com/microsoft/powerapps-tools/tree/master/Administration/CoEStarterKit).)
+The [CoE Starter Kit components are available to all on GitHub](https://github.com/microsoft/powerapps-tools/tree/master/Administration/CoEStarterKit).
+
+> The Center of Excellence (CoE) Starter Kit is a set of templates that are designed to help develop a strategy for adopting, maintaining and supporting the Power Platform, with a focus on Power Apps and Power Automate. The kit includes multiple Power Apps and Power BI analytics reports to view and interact with the data collected. The kit also provides several assets that provide templates and suggested patterns and practices for implementing CoE efforts. The assets part of the CoE Starter Kit should be seen as a template from which you inherit your individual solution or can serve as inspiration for implementing your own apps and flows.
+
+
 
 ## Environmental Architecture Model
 
