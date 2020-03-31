@@ -40,7 +40,7 @@ Finally, Microsoft Power Automate serves as the connective thread that automates
 
 As one of Microsoft’s “three clouds”, Power Platform sits within a broader context. As organizations increasingly seek a wholesale path to modernization in the cloud, it is becoming likewise important to conceptualize Power Platform in conjunction with the rest of the Microsoft stack.
 
-![Power Platform in Broader Microsoft Context](https://tcs3pq.bn.files.1drv.com/y4myb9ojWxWglxXFDlpOvLFaPsfIKeFK5sENEN2a0iK2VKtJFyNhh9kK0ANqbB-DIHFlg6waithMLlX36EIqrpcaKS5ss98InO_TyebUh18QyF_RJGwL2WdUyILjdLM16cKGXpcTbUqSldIKf08JCJfTvVD3vJNwBOpOdwLFsaRzgpiboWPCXmyJRDCswCI-qGVQGxsNf83eqfTxpcSYvIXQQ?width=1024&height=512&cropmode=none)
+![Power Platform in Broader Microsoft Context](https://l2khgg.bn.files.1drv.com/y4mGj5H2CGRPnXWNAze-3lDx8_mjDGKqX0KlGtbSep5PDLdt94-6vwJB7vJAsqqX-RSWox0-Lf71oqavL8W95aiwWsx4cI0TTbq-1483q7lefaqCHnhmHy_oMCpiyM76SCsdnV14MIcXs7B4aA834OsIc-F4K5wipZyXyUmMPKgQFcyDO-DWVJq_iGXnNrqMwbXeRcELfZ-YB0K1B_rZ7_ydg?width=2222&height=1130&cropmode=none)
 
 Power Platform sits to the right of the diagram. It's important to note here the different forms that Power Apps can take.
 
