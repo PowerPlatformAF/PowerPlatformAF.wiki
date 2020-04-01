@@ -1,5 +1,3 @@
-![Power Platform Adoption Framework](https://v0prdw.bn.files.1drv.com/y4mQoX2FA5mk7isf36ak3UIIGi0Z3xJprriOcb_Y_Ig9awrGOvofh5ocbEyw6nWh0yR34lZ9dYiHe_I_PofqEwHE45YR9Ydealh_Ha9xuOkLJsfh6eSVXK3IPTa-FBCCVVECXUKpBtH_77dPm3hfuSBLSOvMd5FeuZVLy7QcDtfVXujWwPPcx4shaR4OnJUdPfn4Ip_gnb_2tl7BuGoAddL6g?width=1024&height=327&cropmode=none)
-
 Welcome to the Power Platform Adoption Framework wiki!
 
 Wondering what this is? Check our [Readme](https://github.com/PowerPlatformAF/PowerPlatformAF/blob/master/README.md).
