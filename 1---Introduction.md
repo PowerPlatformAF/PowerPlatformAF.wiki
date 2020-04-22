@@ -10,7 +10,7 @@ Much has happened since we first released the Power Platform Adoption Framework 
 
 And, of course, as we write this people around the world are grappling with the COVID-19 virus and the upending changes to our way of life that the virus has wrought. Power Platform is helping us through these times as well, not just thanks to solutions like those for [Crisis Communications](https://powerapps.microsoft.com/en-us/blog/crisis-communication-a-power-platform-template/) or [Emergency Response](https://powerapps.microsoft.com/en-us/blog/emergency-response-solution-a-microsoft-power-platform-solution-for-healthcare-emergency-response/), but thanks also to the [#PowerAddicts](https://twitter.com/search?q=%23PowerAddicts&src=typeahead_click) and others in the worldwide Microsoft business applications community who support one another personally and professionally every day.
 
-So as we're introducing some new ideas--and new ways of thinking about existing concepts--as we enter the Power Platform Adoption Framework's second year. As a "framework", we're committed to broadly applicable best practices for adoption at scale, not to being a technical manual. We're encouraging organizations to create playbooks (literally or figuratively) that complement our shared "framework" with organization-specific technical considerations.
+So we're introducing some new ideas--and new ways of thinking about existing concepts--as we enter the Power Platform Adoption Framework's second year. As a "framework", we're committed to broadly applicable best practices for adoption at scale, not to being a technical manual. We're encouraging organizations to create playbooks (literally or figuratively) that complement our shared "framework" with organization-specific technical considerations.
 
 Context is so important here. For example, whilst the framework's best practices will apply broadly to big enterprise banks and small / medium businesses alike, those two very different types of organizations will naturally face different drivers and constraints. That's why we try to avoid being technically prescriptive unless we feel it absolutely necessary. Likewise, some adoptions feature a significant "citizen developer" emphasis, whilst others do not. Power Platform Adoption Framework is about the ability to adopt at scale either way.
 
@@ -26,17 +26,17 @@ More and more organizations are transforming their business in the cloud. They a
 
 ***
 
-**Citizen Developers** are the business users building components on Power Platform in service of their full-time job functions, but they're not full-time working on the platform. They don't work in IT. They use Power Platform to build apps, data data components, automations, chatbots and more using no-code / low-code tools. The Power Platform Adoption Framework helps to empower these citizen developers to work within the guardrails of sound enterprise management and governance of the platform.
+**Citizen Developers** are the business users building components on Power Platform in service of their full-time job functions, but they're not full-time working on the platform. They don't work in IT. They use Power Platform to build apps, data components, automations, chatbots and more using no-code / low-code tools. The Power Platform Adoption Framework helps to empower business users to build solutions that replace spreadsheets, legacy databases, SharePoint lists, manual processes, and other quasi-apps within the guardrails of sound enterprise management and governance of the platform.
 
 ***
 
-We’ve seen it. Today, AIS’ clients are using the platform to recruit and onboard talent, create marketing opportunities for professional athletes, streamline reporting and planning across their businesses, manage complex cost-sharing across business units, bring new insurance products to market, and more.
+We’ve seen it. Today, organizations are using the platform to recruit and onboard talent, automate their marketing, streamline disaster response, simplify reporting and planning across their businesses, enable field engineers and inspectors, manage complex cost-sharing across business units, bring new insurance products to market, and more.
 
 People around the world are using Power Platform to improve the passenger experience at airports, make government more responsive to citizens, micro-target retail customers, streamline their consulting businesses, control the cost of fuel in transportation-focused businesses, connect their employees with volunteer opportunities, keep the trains running on time, and even give massages (in airport lounges).
 
 Mature organizations understand that rigor, discipline, and best practices are required to fully adopt the platform at scale.
 
-**The Power Platform Adoption Framework is the start-to-finish approach for adopting the platform at scale.**
+**Power Platform Adoption Framework is the global community-driven best practice for adopting at scale.**
 
 It helps enterprise organizations:
 * Get to value quickly
@@ -45,7 +45,7 @@ It helps enterprise organizations:
 * Continuously improve ROI on the platform by identifying and migrating new workloads
 * Blend agile app development with rigorous enterprise management and governance
 
-At AIS, we’ve studied and learned from our friends, partners, and colleagues around the world. We’ve built a long history with Power Platform’s predecessor technologies and we’ve transformed our clients’ businesses in the cloud. **We’re sharing our Power Platform Adoption Framework so everyone can use it as we believe it will help foster an already vibrant and thriving community of users around this technology.** We’ll continue to invest in, update, and share the framework as best practices evolve. We hope you’ll join us, build with us, learn from us, and teach us better ways to do things.
+We’ve studied and learned from our friends, partners, and colleagues around the world. We’ve built a long history with Power Platform’s predecessor technologies and we’ve transformed our clients’ businesses in the cloud. **We’re sharing our Power Platform Adoption Framework so everyone can use it as we believe it will help foster an already vibrant and thriving community of users around this technology.** As the publisher, AIS is committed to continued investment, updating, and sharing of the framework as best practices evolve. We hope you’ll join us, build with us, learn from us, and teach us better ways to do things.
 
 # Scalability Matters
 
@@ -54,6 +54,6 @@ The Power Platform Adoption Framework is built on the idea of scale; in other wo
 **Network Effect.** The magic of the Common Data Service is in its ability to establish
 a single source of truth for the data stored within it, and then for app experiences to be built atop that data to address specific use cases. The more apps running on CDS, the more valuable that single source of truth becomes. The more users interacting with those apps and storing data in CDS, the richer that data source becomes.
 
-**Standardization.** Once upon a time, organizations embraced the applications inside of Microsoft Office because they worked similarly and played well together. It was easier to train and support on a single platform. The same principle applies to Power Platform. Rather than leave our users’ everyday app interactions to a hodgepodge of spreadsheets, one-off databases, and third-party tools, IT organizations use Power Platform to establish a single sandbox in which dozens, hundreds, or even thousands of workloads can live, work, and be secured.
+**Standardization.** Once upon a time, organizations embraced the applications inside of Microsoft Office because they worked similarly and played well together. It was easier to train and support on a single platform. The same principle applies to Power Platform. Rather than leave our users’ everyday app interactions to a hodgepodge of spreadsheets, one-off databases, and third-party tools, IT organizations use Power Platform to establish a single ecosystem in which dozens, hundreds, or even thousands of workloads can live, work, and be secured.
 
 **Return on Investment.** This is about the math of license costs. Workloads running on separate platforms or applications incur separate license costs. If your organization pays X amount for a Power Apps license and runs one app, the cost to license that app is X. Adding a second workload reduces that cost to X / 2. Four workloads are X / 4. By the time we’ve migrated our twentieth workload to Power Platform, we’ve reduced the license cost per app by a factor of twenty. This is important because in the world of Azure, or other similar cloud infrastructure services, we pay for consumption. In other words, our costs rise the more we consume. On Power Platform, we’re incentivized to consume more so we can increase the ROI of our license investment. Migrating workloads onto the platform also allows us to retire them (and their license and support costs) elsewhere.
