@@ -15,8 +15,8 @@ Sometimes the impetus for **something new comes from a business user** who raise
 Sometimes the impetus for **something new comes from a business owner** with a problem to solve. Mature organizations possess the discipline to determine if Power Platform is the viable solution to solve that challenge, either with help from citizen developers or with seasoned pros.
 
 In either case, the organization’s purposeful adoption of Power Platform, the definition of responsibilities, and a rigorous approach to enterprise management have positioned it to meet the business need in one of three ways:
-* App is built by a new citizen developer in close partnership (“hypercare”) with the COE
-* App is built by existing citizen developers mentored by the community/COE
-* App is built by the COE, possibly via outside contract support
+* App is built by a new citizen developer in close partnership (“hypercare”) with the CoE
+* App is built by existing citizen developers mentored by the community/CoE
+* App is built by the CoE, possibly via outside contract support
 
 Ultimately we transition whatever we build to its long-term home — IT O&M, or however the organization has decided to sustain these workloads into the future.
