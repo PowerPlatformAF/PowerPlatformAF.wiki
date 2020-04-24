@@ -19,6 +19,7 @@ Moving forward we will continue to focus on openness with the community so that 
 Power Platform is a first-class citizen in the cloud transformation journey. Indeed, the platform exists alongside Azure and Microsoft 365 as one of Microsoft's "three clouds". We increasingly see this trend at forward-thinking organizations in some of the most complex or regulated sectors. They are realizing that Power Platform is an enterprise-grade platform for enterprise-grade workloads.
 
 -[Andrew Welch](https://www.runwayview.com/), Microsoft MVP
+<br>
 [The Power Platform Adoption Framework team](https://twitter.com/i/lists/1230102047850147840)
 
 **[www.PowerPlatform.AF](www.PowerPlatform.AF)**
