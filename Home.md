@@ -12,6 +12,6 @@ Have ideas and want to contribute to the framework's future state? [Submit and d
 
 We're really happy to have you join us!
 
-![London](https://mmkhgg.bn.files.1drv.com/y4mnrBAjacWAWcvUAVmCYnkVkFzlWdn2V4wCtkqefbzwTxHSsCIVNF5XBpObg5VWvSiokWpUAeOIUYSi3K2oou_kKOodmpHSQVHvT6tMDT9TKOjrdu91dSKcgq59ivmtRTDY-L183XQIMJQD4tOTHiWcAmhKH7dORbVyP4rNAnnu5Iz019PMUJXQjxFtfmFV_aWFl3xMCntWd1Uo5lh8UtxmQ?width=660&height=440&cropmode=none)
+![London](https://mmkhgg.bn.files.1drv.com/y4mnrBAjacWAWcvUAVmCYnkVkFzlWdn2V4wCtkqefbzwTxHSsCIVNF5XBpObg5VWvSiokWpUAeOIUYSi3K2oou_kKOodmpHSQVHvT6tMDT9TKOjrdu91dSKcgq59ivmtRTDY-L183XQIMJQD4tOTHiWcAmhKH7dORbVyP4rNAnnu5Iz019PMUJXQjxFtfmFV_aWFl3xMCntWd1Uo5lh8UtxmQ?width=1024&height=683&cropmode=none)
 
 The Power Platform Adoption Framework’s second edition features London—home to an incredible Power Platform community—on its cover.
