@@ -64,13 +64,15 @@ It is important to segment all workloads by criticality. In other words, all pro
 
 From there we can apply the Adoption Framework’s Environmental Architecture Model shown in the diagram below.
 
-![Environmental Architecture Model](https://wms3pq.bn.files.1drv.com/y4ms3iMErodjC_qLFsglobnIBXArDsauQ1ps7mEZOrS740xsDyGQRRogqJSmxXie161s5mlO4Mk5xqScqmjhliNVNDDdgm0xfo4cc3EMbfI-6TGbP-xlltGDWLmD4Mo2kmuvp0S81LcnaiHF2xG9l_O4am4ADudBvKseZG5R6y1M6hp5JmBd8UTaCzkuQxzzVpm68ZzlyUYCSFjpHW7FMaJcQ?width=1024&height=532&cropmode=none)
+![Environmental Architecture Model](https://jglzva.bn.files.1drv.com/y4m20zMuxpMJ-4SX_sP8X-5Iwo1Vy-Hp415m0cCxJZzFwWqk7NBjLJXXvIN7TFgBwXi-Q3FHkl33bZYSQabieJL0GMCSpchfscr48H7VPW3aGSLXPDem3r4wafQFBWtuVp1TJNZiufXtXzG876Ch0Y9EameT1tws_3V8kf7on5ZLbs91G-3yxqn3oGTD6roHF-sFgSYraoBWvv8GxBDCkpoUg?width=3822&height=1838&cropmode=none)
 
 Here we have “Centralized Responsibility” (less and more) running along the vertical axis. There are generally three levels of centralization of responsibility for an environment and the workloads that it contains:
 
 * **Central IT**. These environments are proactively managed by a central IT organization. The definition of “central” might vary depending on the organization (e.g. quasi-independent subsidiaries may have their own “Central IT”), but the fundamental idea here is that these environments are wholly owned by an element of the organization focused on IT.
 
-* **Business**. These environments are owned by the business units within the organization, though they are to be proactively managed by IT personnel embedded in those business units. In these scenarios, the central IT organization may have provisioned the environment or provided guidelines to business units in managing that environment, but the central premise is that them management and support of that environment is fundamentally the responsibility of the owning business unit.
+* **Business Group**. These environments are owned by the business units within the organization, though they are to be proactively managed by IT personnel embedded in those business units. In these scenarios, the central IT organization may have provisioned the environment or provided guidelines to business units in managing that environment, but the central premise is that them management and support of that environment is fundamentally the responsibility of the owning business unit.
+
+* **Teams**. These environments are associated to a team within Microsoft Teams, and provide a relational data service known as "Project Oakdale" upon which Power Apps may be built inside of Teams. Think of this data service as "CDS Light". These environments are "owned" by Central IT to the extent in which they may be managed in the Power Platform Admin Center (PPAC) and visible in the CoE Starter Kit, though they are directly managed as part of the team to which they are associated. They are therefor fundamentally the responsibility of the owning team.
 	
 * **Localized Productivity**. These environments are generally highly unmanaged, provisioned essentially for the purpose of providing citizen developers a place to deploy apps categorized as “Productivity”. Many organizations choose to use the Power Platform “Default” environment for this purpose, often re-naming that environment as “Productivity” or “Local Productivity”.
 
@@ -84,7 +86,7 @@ Finally, the Environmental Architecture Model suggests best practice for data st
 	
 * SharePoint is an acceptable best practice data storage for productivity workloads built by citizen developers, but should be avoided for more advanced productivity and certainly for important and critical workloads.
 	
-* Common Data Service is the data source native to Power Platform, and should be considered the default data source for important, critical, and some more sophisticated productivity workloads.
+* Common Data Service is the data source native to Power Platform, and should be considered the default data source for important, critical, and some more sophisticated productivity workloads. Note that "Project Oakdale" environments inside of Teams can be fundamentally thought of as "CDS Light" in that they offer a similar relational database experience to CDS, but do not offer the full schema, and are feature limited.
 	
 * Azure data services can provide an alternative to CDS in organizations with significant pre-existing Azure data investments / infrastructure. However, significant functionality--particularly within Power Apps (e.g. the ability to create model-driven apps)--is sacrificed when using Azure as a data source.
 
