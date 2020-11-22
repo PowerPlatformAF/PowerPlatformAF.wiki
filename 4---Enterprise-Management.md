@@ -4,7 +4,9 @@ Earlier we said that enterprise management is about establishing guard rails for
 
 # Pillars of Enterprise Management
 
-So, what are those guard rails? Our framework proposes five big categories of items that need to be accounted for when implementing and maintaining enterprise management of the Power Platform.
+So, what are those guard rails? Our framework proposes five big categories--we call them "pillars"--each with a set of "dimensions" beneath them that need to be accounted for when implementing and maintaining enterprise management of the Power Platform. The five pillars and their 22 component dimensions are shown in the diagram below.
+
+![Pillars of Enterprise Management for Power Platform](https://bn02pap001files.storage.live.com/y4maylUM9-4J37HH1si_zr41ymI-5tQRcKSpw9z4IpIpWKN-n-4wGvO4nzSPTH73WDV3eFj6Bmrul7bxsDqr0VRC4EKmWW3O9egeRSFK6ygbiw9IQd1QKpPSRz8kn6pWWAFk5Tl5hAMejI7yC9bsiKHTeBMUE0JdtlLWQuijrzDaAzxvbFqvAus9LAjliXuhO8T?width=1024&height=254&cropmode=none)
 
 **Platform Management.** Which tools do we use to manage development, backlog, road map, and the platform itself? Will we deploy the CoE Starter Kit (yes!)? If so, do we intend to further customize it? What must we do organizationally in order to establish and maintain the Center of Excellence itself? How do we organize to use and expand the platform across the enterprise effectively? Here we’re talking about organizational relationships (i.e., who “owns” the platform at an enterprise level, how the platform is funded, and where will that responsibility / accountability / authority lives within the organization).
 
