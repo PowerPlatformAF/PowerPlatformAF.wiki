@@ -18,6 +18,14 @@ So, what are those guard rails? Our framework proposes five big categories--we c
 
 **User Empowerment.** Adopting Power Platform necessitates that user support go far beyond help desk services. How do we provide on-boarding and community management to our power users, citizen developers, and business owners? How do we grow and enable a vibrant user group community within the organization? Here we’re concerned with empowering users to achieve their best work, so they can take advantage of the no-code/low-code tools the platform offers. This is about a transitioning from a legacy model in which IT was the "giver of things" to a forward-thinking, user centric model in which IT is the "enabler of people".
 
+## Initial Strategies for Enterprise Management
+
+Different organizations have different goals for the platform, at least initially. For example, some organizations initially seek to establish the platform to a minimal level required to begin operating. Others seek to establish it in support of a limited number of higher-criticality workloads, whilst yet others seek to establish the platform to support a wide range of many workloads. This variance of goals necessarily leads different organizations to value different enterprise management pillars and dimensions in the early stages of their Power Platform adoption. We have created several strategies aligned to real-world situations:
+
+* Minimum Viable Platform (MVP)
+* Limited High-Impact Deployment
+* Whole-of-Platform
+
 # Who Owns This?
 
 This is one of the most important questions that an organization must answer at or near the start of its platform adoption journey. Though IT organizations have traditionally “owned” new technology adoptions and long-term sustainment, Power Platform’s no-code/low-code tools make it appealing to those working in operational or functional roles within the organization (i.e., “business users” rather than “IT”). This shift in thinking presents the question of ownership, specifically who in the organization should be responsible for driving the adoption and managing the platform long-term. 
