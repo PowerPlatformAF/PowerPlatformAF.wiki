@@ -30,7 +30,7 @@ MVP seeks a base-level of maturity for the dimensions most essential to responsi
 ### Limited High-Impact Deployment
 This strategy seeks a more long-term, yet limited establishment of the platform to support higher-value workloads. It differs from the MVP concept in that it is more permanent, and is common in situations where the organization is deploying (e.g.) Microsoft Dynamics applications or a limited number of complex custom applications, but is not planning to open the platform for citizen developers. These types of deployments may, once complete, be matured into a "Whole-of-Platform" strategy as the organization's needs expand and/or the organization decides to open the platform for citizen developers. Recommended focus pillars and dimensions for this strategy are shown in the diagram below. Note that dimensions not considered essential for this strategy are greyed out and unbolded.
 
-![Power Limited High-Impact Deployment Strategy](https://bn02pap001files.storage.live.com/y4mLgTZBf9O70PffeZmL2Gqgf3mk1tY4YczeZuWeuGtpeXKXnqY_Z42-KS6S2J0g3YeLbdL1ObAncMtx0QKkYtHHL0Owj3SDMicxTD-tCIGYJC1U3JMS3avR43hVxS-GLvH_ibioVfItZoBMvX4Bcl13FJ_4I-4w5IxfDS1pT5Oq8R0uEZ-Nhhcl-9DD_iRq621?width=1024&height=255&cropmode=none)
+![Power Limited High-Impact Deployment Strategy](https://bn02pap001files.storage.live.com/y4mY6sicamoiQMU2aaPaUAArluC_U7Ycl-eAdhW3LMqAgZCr8ACmS-HzAWJrFGgNqhVWpkDTf8aLsTxB7lZsIEbabJlIMgTzwWB6Nxvc0tfe6YWq3F3z0f8YVRteDuW6O-9RagRsswPLKGp3VJDJYDBE2ono4FQSqNr8HFQfKUg1jOhDNH5r3WMrKA9S9zu6B5b?width=1024&height=255&cropmode=none)
 
 *The **Data Ecosystem** dimension should be a focus of this strategy in all cases where integration with any other data source is required.
 
