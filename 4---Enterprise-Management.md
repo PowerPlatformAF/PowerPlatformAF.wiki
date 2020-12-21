@@ -22,9 +22,11 @@ So, what are those guard rails? Our framework proposes five big categories--we c
 
 Different organizations have different goals for the platform, at least initially. For example, some organizations initially seek to establish the platform to a minimal level required to begin operating. Others seek to establish it in support of a limited number of higher-criticality workloads, whilst yet others seek to establish the platform to support a wide range of many workloads. This variance of goals necessarily leads different organizations to value different enterprise management pillars and dimensions in the early stages of their Power Platform adoption. We have created several strategies aligned to real-world situations:
 
-* Minimum Viable Platform (MVP)
-* Limited High-Impact Deployment
-* Whole-of-Platform
+* **Minimum Viable Platform (MVP)** establishment seeks a base-level of maturity for the dimensions most essential to responsibly operate the platform. It is best suited for situations where time is of the essence such establishing the platform to meet rapidly emerging requirements such as those surrounding the COVID-19 pandemic, Return to Work, etc. or in cases where the technology is already in "shadow" use across the organization, and minimal governance is required in order to reduce risk in the immediate term. The MVP will almost always be expanded via a follow-on strategy to further mature enterprise management once the immediate need has been met.
+
+* **Limited High-Impact Deployment** seeks a more long-term, yet limited establishment of the platform to support higher-value workloads. It differs from the MVP concept in that it is more permanent, and is common in situations where the organization is deploying (e.g.) Microsoft Dynamics applications or a limited number of complex custom applications, but is not planning to open the platform for citizen developers. These types of deployments may, once complete, be matured into a "Whole-of-Platform" strategy as the organization's needs expand and/or the organization decides to open the platform for citizen developers.
+
+* **Whole-of-Platform** seeks to fully deploy the platform to meet a wide range of needs. These could include the development and/or migration of many workloads to the platform, the inclusion of citizen developers, or a combination. The key characteristic is that we are enabling the platform for _many_ workloads and use cases over an extended period of time, and thus wish to fully account for most or all of the enterprise management dimensions.
 
 # Who Owns This?
 
