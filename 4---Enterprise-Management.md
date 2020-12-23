@@ -132,7 +132,7 @@ It is important to segment all workloads by criticality. In other words, all pro
 
 From there we can apply the Adoption Framework’s Environmental Architecture Model shown in the diagram below.
 
-![Environmental Architecture Model](https://bn02pap001files.storage.live.com/y4m-Q5gIv8FKSRfQsmqx2JGGIFJ3_P2LUPtIzW9BMwhFTDoiMOGxWkw856QhWKi4epV6enSPwd6E3P--XDnwH_9nYr0HtdzP_DpXnscAxG1sOkFzHX0OOkZNxKlPSve6ge7p2pMHCi-QZRzeLBUa6F9FxjVHHkLhDVz1FMf5cL7rW6ApsQ2CHJBDxRWKRFkDMJm?width=1024&height=491&cropmode=none)
+![Environmental Architecture Model](https://bn02pap001files.storage.live.com/y4mnzhczdgRe7pfbLVeRK0194DrV8DVDI7soCq3xCuaO_QrClj5S-ObGzUpeEUmE0_qxU86iUGTMZbfEBo8Dw-xXyHAKzXUbre7lm-pIm7uThLpJ6MmI_3UKkANv7r4zKKfG3oLJk5Bx2PgyGkc8kd13ehEeJTfm69FDQMjRtk5Dn_dRScUMBwEGdeMYUf6BUDB?width=1024&height=491&cropmode=none)
 
 Here we have “Centralized Responsibility” (less and more) running along the vertical axis. There are generally three levels of centralization of responsibility for an environment and the workloads that it contains:
 
