@@ -10,7 +10,13 @@ So, what are those guard rails? The framework recommends five big categories--we
 
 Microsoft partner companies and consultancies will often have developed specific approaches--"playbooks", we call them--to adopting and scaling Power Platform. So, if you're working with a partner, we recommend that you expect them to have experience using these best practice enterprise management dimensions whilst having also built their specific playbook around them.
 
-**Platform Management.** Which tools do we use to manage development, backlog, road map, and the platform itself? Will we deploy the CoE Starter Kit (yes!)? If so, do we intend to further customize it? What must we do organizationally in order to establish and maintain the Center of Excellence itself? How do we organize to use and expand the platform across the enterprise effectively? Here we’re talking about organizational relationships (i.e., who “owns” the platform at an enterprise level, how the platform is funded, and where will that responsibility / accountability / authority lives within the organization). The dimensions for this pillar are:
+## Understanding the Pillars and their Dimensions
+
+We'll explain each of the five pillars and their 22 component dimensions below. Organizations may in some cases choose to set aside a particular dimension for a variety of reasons. What's important here is that you _account_ for each dimension, either making a specific plan to mature each one, or being explicit in determining that a particular dimension is not necessary in your circumstances.
+
+### Platform Management
+
+Which tools do we use to manage development, backlog, road map, and the platform itself? Will we deploy the CoE Starter Kit (yes!)? If so, do we intend to further customize it? What must we do organizationally in order to establish and maintain the Center of Excellence itself? How do we organize to use and expand the platform across the enterprise effectively? Here we’re talking about organizational relationships (i.e., who “owns” the platform at an enterprise level, how the platform is funded, and where will that responsibility / accountability / authority lives within the organization). The dimensions for this pillar are:
 
 * **Project Tooling** used to manage Power Platform work (e.g. Azure DevOps or Github)
 * **Backlog Management** to track enterprise management governance support
@@ -18,7 +24,9 @@ Microsoft partner companies and consultancies will often have developed specific
 * **CoE Starter Kit** for monitoring, alerting, controlling, and securing Power Platform in the tenant
 * **CoE Establishment** of product ownership, location, funding, staffing, responsibilities
 
-**Enterprise Architecture.** How do we set up Power Platform environments within the tenant, and use that architecture in order to support other pillars such as ALM and maturing our security model? How do we license and authenticate users? Which re-usable components shall we supply to developers (and how shall we supply them)? Are there other data sources in the organization's overall data ecosystem (e.g. data warehouse, Azure data services, etc.) for which we need to account and possible integrate? Here we’re primarily concerned with how the platform fits within the larger IT picture, from both a technical and governance perspective. The dimensions for this pillar are:
+### Enterprise Architecture
+
+How do we set up Power Platform environments within the tenant, and use that architecture in order to support other pillars such as ALM and maturing our security model? How do we license and authenticate users? Which re-usable components shall we supply to developers (and how shall we supply them)? Are there other data sources in the organization's overall data ecosystem (e.g. data warehouse, Azure data services, etc.) for which we need to account and possible integrate? Here we’re primarily concerned with how the platform fits within the larger IT picture, from both a technical and governance perspective. The dimensions for this pillar are:
 
 * **Authentication** to Power Platform using Azure Active Directory (AAD) and Microsoft 365
 * **Environments** architected in accordance with the Environmental Architecture Model best practice (more on that to follow below)
@@ -26,21 +34,27 @@ Microsoft partner companies and consultancies will often have developed specific
 * **Reusable Components** including base solution, templates and branding, standard controls, etc.
 * **Data Ecosystem** of other data stores (e.g. data warehouse, other systems, etc.) we must consider
 
-**Application Lifecycle Management.** Who develops new and migrates existing workloads on the platform, i.e., citizen developers, Power Platform developers on the in-house IT staff or CoE, or with contracted support from a Microsoft partner (usually some combination of the three)? Which development best practices do we employ? How do we configure and manage the deployment pipeline and source control? Are we leveraging DevOps and CI/CD practices and tools? What does our configuration management look like, for example, how do we manage our enterprise-level data model to ensure consistency and integrity of our data? Here we’re concerned with the actual nuts-and-bolts of building apps, visualizations, and automations. The dimensions for this pillar are:
+### Application Lifecycle Management
+
+Who develops new and migrates existing workloads on the platform, i.e., citizen developers, Power Platform developers on the in-house IT staff or CoE, or with contracted support from a Microsoft partner (usually some combination of the three)? Which development best practices do we employ? How do we configure and manage the deployment pipeline and source control? Are we leveraging DevOps and CI/CD practices and tools? What does our configuration management look like, for example, how do we manage our enterprise-level data model to ensure consistency and integrity of our data? Here we’re concerned with the actual nuts-and-bolts of building apps, visualizations, and automations. The dimensions for this pillar are:
 
 * **Developers** who will be creating solutions on the platform (full-time IT developers, citizen developers, or a combination?)
 * **Developer Standards** (and enforcement) applied to those developing on the platform
 * **Source Control** tools (e.g. Azure DevOps or Github) and automation that we will use for ALM of Power Platform solutions
 * **Deployment Pipeline** tools (again, ADO or Github) and automation that we will use with our environmental architecture
 
-**Mature Security Model.** Are there security accreditation measures to which we must adhere? In the early days of platform adoption, we must take care to begin the work of adhering to these measures early enough in the process so that administrative matters don’t delay the deployment of our first workloads. How do we employ platform security within apps? Across apps? In the Common Data Service? What does our data loss prevention for data connectors look like? How are we configuring policies within the tenant to actualize our security model? Here we’re concerned with securing our data, apps, and users from a technical and a policy/administrative perspective. The dimensions for this pillar are:
+### Mature Security Model
+
+Are there security accreditation measures to which we must adhere? In the early days of platform adoption, we must take care to begin the work of adhering to these measures early enough in the process so that administrative matters don’t delay the deployment of our first workloads. How do we employ platform security within apps? Across apps? In the Common Data Service? What does our data loss prevention for data connectors look like? How are we configuring policies within the tenant to actualize our security model? Here we’re concerned with securing our data, apps, and users from a technical and a policy/administrative perspective. The dimensions for this pillar are:
 
 * **Security Accreditation** via internal processes that many enterprise organizations require to certify the platform for use
 * **Platform Security** best practices employed to secure Power Platform in the Microsoft 365 tenant, often via integration with existing models
 * **User Management** platform security via user access, roles, and permissions
 * **Data Loss Prevention** (DLP) strategy around data connectors implemented via DLP policies
 
-**User Empowerment.** Adopting Power Platform necessitates that user support go far beyond help desk services. How do we provide on-boarding and community management to our power users, citizen developers, and business owners? How do we grow and enable a vibrant user group community within the organization? Here we’re concerned with empowering users to achieve their best work, so they can take advantage of the no-code/low-code tools the platform offers. This is about a transitioning from a legacy model in which IT was the "giver of things" to a forward-thinking, user centric model in which IT is the "enabler of people". The dimensions for this pillar are:
+### User Empowerment
+
+Adopting Power Platform necessitates that user support go far beyond help desk services. How do we provide on-boarding and community management to our power users, citizen developers, and business owners? How do we grow and enable a vibrant user group community within the organization? Here we’re concerned with empowering users to achieve their best work, so they can take advantage of the no-code/low-code tools the platform offers. This is about a transitioning from a legacy model in which IT was the "giver of things" to a forward-thinking, user centric model in which IT is the "enabler of people". The dimensions for this pillar are:
 
 * **Tiered Support** often via IT help desk in order to support end user help requests
 * **Business Onboarding** of groups that we are targeting for the platform
