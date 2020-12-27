@@ -20,17 +20,17 @@ Let's also take a moment to discuss AI Builder. While not an app type itself, th
 
 Power Virtual Agents, similarly, applies AI and automation in allowing us to create virtual agents--chatbots--in a no-code fashion similar to what we've come to expect elsewhere on the platform. These virtual agents allow organizations to automate elements of their engagement with customers (externally) and employees (internally). Experienced developers are able to extend Power Virtual Agents via the Azure Bot Framework. 
 
-Each of these capabilities sit atop the CDS. If you’re familiar with XRM, or the underlying database in recent versions of Dynamics 365, then you already know CDS. Otherwise, what’s important to know here is that all of the data from all of the apps installed in an environment lives in CDS.
+Each of these capabilities sit atop Microsoft Dataverse (formerly the "Common Data Service" or "CDS"). If you’re familiar with XRM, or the underlying database in recent versions of Dynamics 365, then you already know Dataverse. Otherwise, what’s important to know here is that all of the data from all of the apps installed in an environment lives in Dataverse.
 
-Put another way, CDS is the single source of truth for the data you use in your apps. Take geographic locations, for example. We often have a need to reference a physical place across many of our apps. But creating a different dataset of physical places living inside of a single app means that we often create different ways of representing or naming the same place. The United Kingdom or UK? West Virginia or WV? Or W.Va.? Kiev or Kyiv? With CDS, we create the data set once, and then make that data available across apps. Repeat the same trick with your employees, customers, products, and more. We create a single source of truth by separating the data source (CDS) and then building the transactional layer with which users interact (Power Apps) on top. Then we can secure it and automate its powerful built-in tools resident inside of CDS.
-
-***
-
-**It’s all about the data.** Though Power Platform integrates well with Microsoft technologies such as SharePoint and Azure data storage options, the Common Data Service is Power Platform’s native data source. While there are use cases that make it appropriate to store data outside of CDS, it’s best to think of Power Platform with CDS as the best choice for relational data and business process automation.
+Put another way, Dataverse is the single source of truth for the data you use in your apps. Take geographic locations, for example. We often have a need to reference a physical place across many of our apps. But creating a different dataset of physical places living inside of a single app means that we often create different ways of representing or naming the same place. The United Kingdom or UK? West Virginia or WV? Or W.Va.? Kiev or Kyiv? With Dataverse, we create the data set once, and then make that data available across apps. Repeat the same trick with your employees, customers, products, and more. We create a single source of truth by separating the data source (Dataverse) and then building the transactional layer with which users interact (Power Apps) on top. Then we can secure it and automate its powerful built-in tools resident inside of Dataverse.
 
 ***
 
-Then we point Power BI at it. Power Platform’s answer to rich, visually compelling data visualization and business intelligence, Power BI consume all of the data stored in CDS and then integrates with data found across hundreds of third-party services via out of the box (or custom, if you need) connectors. The result is charts, dashboards, and other visualizations that are as aesthetically stunning as they are rich in content.
+**It’s all about the data.** Though Power Platform integrates well with Microsoft technologies such as SharePoint and Azure data storage options, Microsoft Dataverse is Power Platform’s native data source. While there are use cases that make it appropriate to store data outside of Dataverse, it’s best to think of Power Platform with Dataverse as the best choice for relational data and business process automation.
+
+***
+
+Then we point Power BI at it. Power Platform’s answer to rich, visually compelling data visualization and business intelligence, Power BI consume all of the data stored in Dataverse and then integrates with data found across hundreds of third-party services via out of the box (or custom, if you need) connectors. The result is charts, dashboards, and other visualizations that are as aesthetically stunning as they are rich in content.
 
 Those data connectors plug seamlessly back into Power Apps. This means we can easily and quickly mash up third-party data found anywhere from Facebook to Salesforce and beyond in both our visualization layer (Power BI) and our transactional layer (Power Apps).
 
@@ -45,12 +45,12 @@ Power Platform sits within a broader context as one of Microsoft’s “three cl
 Power Platform sits to the right of the diagram. It's important to note here the different forms that Power Apps can take.
 
 * Canvas Apps, which are the (generally) mobile applications built from the user interface level (e.g. "blank canvas",  visually speaking)
-* Model-Driven Apps, which are apps built directly from the data model in CDS and rendered via a pre-defined user interface; Dynamics 365 applications are "model-driven"
-* Power Apps Portals, which are portal websites that surface data from inside of CDS to internal or external users
+* Model-Driven Apps, which are apps built directly from the data model in Dataverse and rendered via a pre-defined user interface; Dynamics 365 applications are "model-driven"
+* Power Apps Portals, which are portal websites that surface data from inside of Dataverse to internal or external users
 
-Though it is native to the platform, CDS is not the only source of data from which Power Apps may be built. To the left of the chart we see that SharePoint lists may contain data atop which canvas apps are built. This is often the point of entry for citizen developers and less complicated use cases. It's well known what else lives in SharePoint (Office 365 data).
+Though it is native to the platform, Dataverse is not the only source of data from which Power Apps may be built. To the left of the chart we see that SharePoint lists may contain data atop which canvas apps are built. This is often the point of entry for citizen developers and less complicated use cases. It's well known what else lives in SharePoint (Office 365 data).
 
-This sets us up for a nice spectrum (shown in grey) whereby "localized productivity" canvas apps meet lighter-weight, less complicated use cases and are often built by citizen developers using SharePoint (or even Excel) as a basic data repository. The workloads become more complex as we progress to the right of the spectrum using CDS for data and ultimately employing a combination of canvas, model-driven, and portal apps.
+This sets us up for a nice spectrum (shown in grey) whereby "localized productivity" canvas apps meet lighter-weight, less complicated use cases and are often built by citizen developers using SharePoint (or even Excel) as a basic data repository. The workloads become more complex as we progress to the right of the spectrum using Dataverse for data and ultimately employing a combination of canvas, model-driven, and portal apps.
 
 Returning to Office 365 for a moment we see that all of this can be surfaced and delivered to users via Teams (or as independently run applications, of course). Automation, workflow, and business process run through the entire stack via Power Automate.
 
