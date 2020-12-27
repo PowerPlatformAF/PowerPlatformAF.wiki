@@ -1,6 +1,6 @@
 The Power Platform Adoption Framework provides a holistic approach to adopting the platform at scale, so organizations realize the advantages to scale, discussed previously. It is an alternative to a haphazard implementation, where implementing capabilities based on the need of the moment results in a barrage of half-baked environments and poorly conceived enterprise governance. It takes us from thinking in terms of a single app that’s needed right now, to thinking in terms of a platform with all of its accordant network effects, standardization, and return on investment.
 
-![Power Platform Adoption Framework](https://vu8ekq.bn.files.1drv.com/y4mGFexL8Oi3K9G-CBCV1dpcwjxrvazVAo1ZjTGmZTfSM_jjJwVdSrMdVVJ8P23o5uoaySM5gfOFoBl_41Mk46dBiZlz0ctAN05XR6Eex_sNtHUcynUd7t0XjHdiERdSMaYgdNI-4ygJikgxsu_x9eHykBp2dyn9mKGtqsy0eQhORBWYG3QFAK52JluGq6Oua9fYq9qNL_gQK3qmaAdKodiTg?width=1318&height=361&cropmode=none)
+![Power Platform Adoption Framework](https://bn02pap001files.storage.live.com/y4m0haRdhRzTPKkbVCbG0DtnwLwb_n-Voz6chCE5O_FXzQq1sPlapWVgiEJS4ZiDAjSfpGJjKvdDN9w7u8zIbvp4XgZ0gQ-3KJ4EW3Iy0pFnlHVfo8X2YNNVIsPs6ZipVg_Y1-nYizWt6WMomMp7zZDzOEpKDE4dmzseWLE4CbXzqV5Ccur1ED3Qiv9lO98vA7F?width=1024&height=272&cropmode=none)
 
 # Quick Start
 
@@ -23,7 +23,9 @@ _Note that previous iterations of the framework referred to "Quick Start" as the
 
 Three big buckets of work follow the Quick Start. We prefer to think of them as tracks as they should happen in parallel to one another as a coherent journey, for as long as the organization uses Power Platform.
 
-**Track 1: Build.** The first track of work focuses on designing, building, and launching new workloads onto the platform as components in Power Apps, Power BI, Power Automate, or Power Virtual Agents. Avoid falling into the trap of thinking Power Platform just about a single capability (e.g. "building canvas apps in Power Apps"). Rather, when we build, we're knitting together myriad capabilities into comprehensive solutions. "Build" is about creating apps, BI components, flows, bots, AI models, PCF components, dataflows or custom connectors / integrations where necessary, and even apps for use inside of Microsoft Teams (and probably lot more).
+## Build Track
+
+The first track of work focuses on designing, building, and launching new workloads onto the platform as components in Power Apps, Power BI, Power Automate, or Power Virtual Agents. Avoid falling into the trap of thinking Power Platform just about a single capability (e.g. "building canvas apps in Power Apps"). Rather, when we build, we're knitting together myriad capabilities into comprehensive solutions. "Build" is about creating apps, BI components, flows, bots, AI models, PCF components, dataflows or custom connectors / integrations where necessary, and even apps for use inside of Microsoft Teams (and probably lot more).
 
 ***
 
@@ -31,19 +33,23 @@ Three big buckets of work follow the Quick Start. We prefer to think of them as 
 
 ***
 
-**Track 2: Roadmap.** The second track feeds the first. Power Platform is well suited for many types of workloads — large and small, simple and complex, enterprise-focused and small scale. The Power Platform enables the modernization of legacy technologies, ranging from do-it- yourself spreadsheets and Access databases to tangled enterprise deployments of InfoPath and SharePoint apps and enterprise-grade systems such as CRM and ERP. Therefore, it’s critical that we directly work with business owners, and users alike, to identify and analyze candidate workloads and to create a roadmap for adoption. These candidate workloads should be prioritized and re-prioritized on an on-going basis so that our Track 1 activities remain focused on the most important next steps.
+## Roadmap Track
 
-**Track 3: Enterprise Management.** Our third and final track is the foundation for the other two. Enterprise Management, which we will discuss in greater depth, is about the deployment, management, and governance of the platform at an enterprise level. It can be tempting to ask “why do we need enterprise management around no-code/low-code technology?” The answer is that enterprise management establishes guard rails for the platform within the enterprise so developers can build beautiful and useful things with the confidence that what was built will be managed, secured, and otherwise looked after in a compliant way, following best practices. Enterprise Management is about creating the environment--both technically and culturally speaking--in which your users can thrive.
+The second track feeds the first. Power Platform is well suited for many types of workloads — large and small, simple and complex, enterprise-focused and small scale. The Power Platform enables the modernization of legacy technologies, ranging from do-it- yourself spreadsheets and Access databases to tangled enterprise deployments of InfoPath and SharePoint apps and enterprise-grade systems such as CRM and ERP. Therefore, it’s critical that we directly work with business owners, and users alike, to identify and analyze candidate workloads and to create a roadmap for adoption. These candidate workloads should be prioritized and re-prioritized on an on-going basis so that our Build Track activities remain focused on the most important next steps.
+
+## Enterprise Management Track
+
+Our third track is the foundation for the other two. Enterprise Management, which we will discuss in greater depth, is about the deployment, management, and governance of the platform at an enterprise level. It can be tempting to ask “why do we need enterprise management around no-code/low-code technology?” The answer is that enterprise management establishes guard rails for the platform within the enterprise so developers can build beautiful and useful things with the confidence that what was built will be managed, secured, and otherwise looked after in a compliant way, following best practices. Enterprise Management is about creating the environment--both technically and culturally speaking--in which your users can thrive.
 
 # Going through a Phase
 
 It’s useful to think about the timeline and the lifecycle for Power Platform adoption as a series of three phases.
 
-![Phases of the Power Platform Adoption Framework](https://vk8ekq.bn.files.1drv.com/y4mwIlFStwUW63bfApg3KUzoojBO6p_50jqJQF9p-YdhgtsvQkGFZaZSBW-aRTnpCxWTUbL5_axhbhYSlOuJXrOj_xLXEI2s2hgVRily63_g-OPcFfdNKw2uCleS3vgrsVJeRrt4mI31KlL08c0AsNpiiRePPLsBQz7S_k0gc3omygncZHQSKW4V32_Hkbw_3cX30Msah3hiqTpnKAujGOSRA?width=1283&height=538&cropmode=none)
+![Phases of the Power Platform Adoption Framework](https://bn02pap001files.storage.live.com/y4mRJ9Mp64yCe4eCEE2-p_RFZY7dP-B1HUQQBfTxHupLnuu0qjKfiRoAqIoNF3S659htl-YwjtIAF41ZHtUnUsGAAiFmuahg-BhnOVWntQBE7iRw5Ht7as0q7dw6sMh5B3KJpnVGUGIikdZdkU1s-VmgpMiZiPNLlITNFBV4AkB7efr_NO0jsG34Z3cQOfhFNje?width=1024&height=427&cropmode=none)
 
 **Quick Start.** We covered the Quick Start in more depth in a previous section, but suffice it to say, this is the quick start on the platform, where the goal is to get to value and plan for the future in a time-boxed period of about one to two months. The Power Platform Adoption Framework begins here.
 
-**Agile Design-Build.** Work on the three tracks takes place in an agile fashion, which makes the Agile Design-Build phase different from Quick Start as it is ongoing throughout the life of the platform inside the organization. We consistently build new capabilities in the form of PowerApps, Power BI visualizations, and automation in Power Automate (Track 1). We are always laying out the roadmap for candidate workloads for build out and automation on the platform (Track 2). We continue
-to build and nurture the management of the platform at an enterprise level (Track 3), either in terms of incorporating advances in the technology or in nurturing the user community and citizen developers within the organization.
+**Agile Design-Build.** Work on the three tracks takes place in an agile fashion, which makes the Agile Design-Build phase different from Quick Start as it is ongoing throughout the life of the platform inside the organization. We consistently build new capabilities in the form of PowerApps, Power BI visualizations, and automation in Power Automate (Build). We are always laying out the roadmap for candidate workloads for build out and automation on the platform (Roadmap). We continue
+to build and nurture the management of the platform at an enterprise level (Enterprise Management), either in terms of incorporating advances in the technology or in nurturing the user community and citizen developers within the organization.
 
 **Transition.** When an app, visualization, or automation component is ready for deployment to production and general use within the organization, it’s important to transition that workload out of its design-build development and into its long-term home. Many IT organizations refer to this as “Operations and Maintenance” (O&M), though regardless of the naming, the idea is that apps transition from a mode where they are actively built to a mode where they are actively supported for end users. This includes what we traditionally think of as “GoLive” or “cutover”, but also includes post-GoLive support, tuning and optimization, and--importantly--the answer to the ever-persistent question in software: “Who does the user call if this thing breaks in the middle of the night?”
