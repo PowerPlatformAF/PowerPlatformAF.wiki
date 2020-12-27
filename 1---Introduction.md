@@ -26,7 +26,7 @@ Power Platform is a first-class citizen in the cloud transformation journey. Ind
 
 # Our Philosophy
 
-More and more organizations are transforming their business in the cloud. They are modernizing legacy enterprise applications with enterprise-grade capabilities such as Microsoft’s Common Data Service (CDS), and they are bringing rogue IT and quasi-apps out of the shadows. Organizations are empowering citizen developers to connect siloed data, engage customers, and drive return on investment (ROI) with robust solutions in Power Apps, Power BI, Power Automate, Power Virtual Agents, CDS, and Dynamics 365.
+More and more organizations are transforming their business in the cloud. They are modernizing legacy enterprise applications with enterprise-grade capabilities such as Microsoft Dataverse (formerly the "Common Data Service" or "CDS"), and they are bringing rogue IT and quasi-apps out of the shadows. Organizations are empowering citizen developers to connect siloed data, engage customers, and drive return on investment (ROI) with robust solutions in Power Apps, Power BI, Power Automate, Power Virtual Agents, Dataverse, and Dynamics 365.
 
 ***
 
@@ -56,7 +56,7 @@ We’ve studied and learned from our friends, partners, and colleagues around th
 The Power Platform Adoption Framework is built on the idea of scale; in other words, implementing the platform across large organizations to solve a range of business problems, small and large. Scale matters on Power Platform for three reasons.
 
 **Network Effect.** The magic of the Common Data Service is in its ability to establish
-a single source of truth for the data stored within it, and then for app experiences to be built atop that data to address specific use cases. The more apps running on CDS, the more valuable that single source of truth becomes. The more users interacting with those apps and storing data in CDS, the richer that data source becomes.
+a single source of truth for the data stored within it, and then for app experiences to be built atop that data to address specific use cases. The more apps running on Dataverse, the more valuable that single source of truth becomes. The more users interacting with those apps and storing data in Dataverse, the richer that data source becomes.
 
 **Standardization.** Once upon a time, organizations embraced the applications inside of Microsoft Office because they worked similarly and played well together. It was easier to train and support on a single platform. The same principle applies to Power Platform. Rather than leave our users’ everyday app interactions to a hodgepodge of spreadsheets, one-off databases, and third-party tools, IT organizations use Power Platform to establish a single ecosystem in which dozens, hundreds, or even thousands of workloads can live, work, and be secured.
 
