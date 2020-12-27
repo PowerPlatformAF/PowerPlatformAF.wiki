@@ -45,7 +45,7 @@ Who develops new and migrates existing workloads on the platform, i.e., citizen 
 
 ### Mature Security Model
 
-Are there security accreditation measures to which we must adhere? In the early days of platform adoption, we must take care to begin the work of adhering to these measures early enough in the process so that administrative matters don’t delay the deployment of our first workloads. How do we employ platform security within apps? Across apps? In the Common Data Service? What does our data loss prevention for data connectors look like? How are we configuring policies within the tenant to actualize our security model? Here we’re concerned with securing our data, apps, and users from a technical and a policy/administrative perspective. The dimensions for this pillar are:
+Are there security accreditation measures to which we must adhere? In the early days of platform adoption, we must take care to begin the work of adhering to these measures early enough in the process so that administrative matters don’t delay the deployment of our first workloads. How do we employ platform security within apps? Across apps? In Dataverse? What does our data loss prevention for data connectors look like? How are we configuring policies within the tenant to actualize our security model? Here we’re concerned with securing our data, apps, and users from a technical and a policy/administrative perspective. The dimensions for this pillar are:
 
 * **Security Accreditation** via internal processes that many enterprise organizations require to certify the platform for use
 * **Platform Security** best practices employed to secure Power Platform in the Microsoft 365 tenant, often via integration with existing models
@@ -154,7 +154,7 @@ Finally, the Environmental Architecture Model suggests best practice for data st
 	
 * SharePoint is an acceptable best practice data storage for productivity workloads built by citizen developers, but should be avoided for more advanced productivity and certainly for important and critical workloads.
 	
-* Common Data Service is the data source native to Power Platform, and should be considered the default data source for important, critical, and some more sophisticated productivity workloads. Note that "Dataverse for Teams" environments inside of Teams can be fundamentally thought of as "Dataverse Light" in that they offer a similar relational database experience to Dataverse, but do not offer the full schema, and are feature limited.
+* Microsoft Dataverse is the data source native to Power Platform, and should be considered the default data source for important, critical, and some more sophisticated productivity workloads. Note that "Dataverse for Teams" environments inside of Teams can be fundamentally thought of as "Dataverse Light" in that they offer a similar relational database experience to Dataverse, but do not offer the full schema, and are feature limited.
 	
 * Azure data services can provide an alternative to Dataverse in organizations with significant pre-existing Azure data investments / infrastructure. However, significant functionality--particularly within Power Apps (e.g. the ability to create model-driven apps)--is sacrificed when using Azure as a data source.
 
