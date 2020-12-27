@@ -41,7 +41,7 @@ Best practices have emerged as to specific actions that may be undertaken to nur
 
 **Supporting Business Units**
 * Host drop-in hours to talk about business problems and technical challenges; these need not begin with Power Platform as the solution
-* Facilitate road mapping (identification, analysis, and prioritization, i.e., “Track 2”) of candidate workloads for migration to the platform
+* Facilitate road mapping (identification, analysis, and prioritization, i.e., “Roadmap Track”) of candidate workloads for migration to the platform
 * Lead co-design sessions wherein technical and business subject matter experts design PowerApps, Power BI, and Flow solutions to business-driven use cases
 * Organize hackathons to solve business use cases in short, focused periods
 * Keep abreast of technology advances, sharing updates and new features
