@@ -2,7 +2,11 @@
 
 In this section we'll focus on best practices for scaling the "Build Track", your migration of legacy workloads and creation of entirely new solutions on Power Platform. The goal here is to work from your roadmap whilst absorbing new and unforeseen workloads into your solution development activities.
 
-# Notional Solution Architecture
+# Solution Architecture
+
+## Notional Architecture
+
+## Practical Examples
 
 # Best Practices
 
