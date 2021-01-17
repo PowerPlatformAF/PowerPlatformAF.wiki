@@ -1,0 +1,3 @@
+**This section is a work-in-progress, entirely new for the forthcoming _Power Platform Adoption Framework, Third Edition_. Please stick with us and share your own ideas as we continue to build it out.**
+
+We said earlier that Power Platform is well suited for many types of workloads, and that it is therefore critical that we directly work with business owners, users, and IT staff to identify and analyze candidate workloads and to create a roadmap for adoption. These candidate workloads should be prioritized and re-prioritized on an on-going basis so that our Build Track activities remain focused on the most important next steps.
