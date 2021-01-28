@@ -10,9 +10,13 @@ In this section we'll focus on best practices for scaling the "Build Track", you
 
 # Best Practices
 
-## Data Storage
+## Data Storage and Integration
 
 **Microsoft Dataverse**, as discussed previously, is the enterprise scale data service native to Power Platform. Use it in solution development to enable fast iteration and build using out of the box security, data, storage, logic, and integration tools. Then package the data model and application together as a single deployable "solution", preferably using DevOps best practices and automation of deployment pipeline and source control in either Azure Active Directory or Github. Additionally, in cases where application data is sitting in existing cloud data stores such as Azure SQL, Dataverse can be used as an intermediary to expose that data in Power Platform solutions via Dataflows, virtual entities, or a combination of both depending on the use case. A typical scenario here is to create the primary data model in Dataverse, then migrate from or connect to legacy data sources, and build applications atop the data service.
+
+**Data Connectors**, again as discussed previously, are no-code wrappers written around existing APIs that permit easy integration between Power Platform and external data stores. Though Microsoft provides hundreds of "out of the box" connectors, experienced developers can create custom connectors to any external data source offering an exposed API. In either case, the idea is that the connector is that once a connector has been created by an experienced developer, that connector may then be made available so that others may "no-code" snap them into their solutions to connect to the external source. In other words, this no-code re-usability across the platform enables exponential app development value. Data connectors also allow us to rapidly modernize applications whilst connecting with existing data stores where a full data migration is not possible, in other words, to leave data in place as we modernize the user-facing apps.
+
+**Dataflows** are an ETL tool embedded into Power Platform and connected to many common data services. They provide a low-code option for integrating Dataverse and external data sources using out of the box tools. They are typically used to perform either a one-time migration of data into Dataverse to retire legacy data sources, or to regularly synchronize data between sources in a more complex data ecosystem.
 
 ## Automation
 
