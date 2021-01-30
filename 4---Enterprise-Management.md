@@ -18,23 +18,23 @@ Best practices around enterprise management and governance of grown substantiall
 * [Mature Security Model](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4d-Mature-Security-Model)
 * [User Empowerment](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4e-User-Empowerment)
 
-## Initial Strategies for Enterprise Management
+# Initial Strategies for Enterprise Management
 
 Different organizations have different goals for the platform, at least initially. For example, some organizations initially seek to establish the platform to a minimal level required to begin operating. Others seek to establish it in support of a limited number of higher-criticality workloads, whilst yet others seek to establish the platform to support a wide range of many workloads. This variance of goals necessarily leads different organizations to value different enterprise management pillars and dimensions in the early stages of their Power Platform adoption. We have created several strategies aligned to real-world situations discussed below.
 
-### Minimum Viable Platform (MVP) 
+## Minimum Viable Platform (MVP) 
 MVP seeks a base-level of maturity for the dimensions most essential to responsibly operate the platform. It is best suited for situations where time is of the essence such establishing the platform to meet rapidly emerging requirements such as those surrounding the COVID-19 pandemic, Return to Work, etc. or in cases where the technology is already in "shadow" use across the organization, and minimal governance is required in order to reduce risk in the immediate term. The MVP will almost always be expanded via a follow-on strategy to further mature enterprise management once the immediate need has been met. Recommended focus pillars and dimensions for this strategy are shown in the diagram below. Note that dimensions not considered essential for this strategy are greyed out and unbolded.
 
 ![Power Platform Minimum Viable Platform (MVP) Strategy](https://bn02pap001files.storage.live.com/y4mg87psYFJI2FKtoRnNU9CskvWbjnVE0Ecu5EspqnDgaJwen0faqqm8-W-dqsaEh0WHHcDEAbYuBOYlxtDLC0PB0qSA2zwHyPAz4Hn1F_6knRbLq_8fL5qYY20Lez7F9BtT4zdDGiYYwAfsrw_c6QplBqDw_UHGfehqeFVUi0faQEvofcIkwezs0UbFTGb17Rs?width=1024&height=255&cropmode=none)
 
-### Limited High-Impact Deployment
+## Limited High-Impact Deployment
 This strategy seeks a more long-term, yet limited establishment of the platform to support higher-value workloads. It differs from the MVP concept in that it is more permanent, and is common in situations where the organization is deploying (e.g.) Microsoft Dynamics applications or a limited number of complex custom applications, but is not planning to open the platform for citizen developers. These types of deployments may, once complete, be matured into a "Whole-of-Platform" strategy as the organization's needs expand and/or the organization decides to open the platform for citizen developers. Recommended focus pillars and dimensions for this strategy are shown in the diagram below. Note that dimensions not considered essential for this strategy are greyed out and unbolded.
 
 ![Power Limited High-Impact Deployment Strategy](https://bn02pap001files.storage.live.com/y4mY6sicamoiQMU2aaPaUAArluC_U7Ycl-eAdhW3LMqAgZCr8ACmS-HzAWJrFGgNqhVWpkDTf8aLsTxB7lZsIEbabJlIMgTzwWB6Nxvc0tfe6YWq3F3z0f8YVRteDuW6O-9RagRsswPLKGp3VJDJYDBE2ono4FQSqNr8HFQfKUg1jOhDNH5r3WMrKA9S9zu6B5b?width=1024&height=255&cropmode=none)
 
 *The **Data Ecosystem** dimension should be a focus of this strategy in all cases where integration with any other data source is required.
 
-### Whole-of-Platform
+## Whole-of-Platform
 The all-inclusive strategy seeks to fully deploy the platform to meet a wide range of needs. These could include the development and/or migration of many workloads to the platform, the inclusion of citizen developers, or a combination. The key characteristic is that we are enabling the platform for _many_ workloads and use cases over an extended period of time, and thus wish to fully account for most or all of the enterprise management dimensions.
 
 All enterprise management pillars and dimensions (discussed previously) should be accounted for in Whole-of-Platform scenarios. As in all cases, the organization may opt to discard a dimension, but should at the very least consider every dimension and make a purposeful decision to mature or set aside each specific dimension. 
