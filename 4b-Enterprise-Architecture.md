@@ -2,6 +2,8 @@
 
 # Overview of Enterprise Architecture
 
+Enterprise management and governance of the platform cannot be effective if we've not architected the platform for scale within the organization.
+
 How do we set up Power Platform environments within the tenant, and use that architecture in order to support other pillars such as ALM and maturing our security model? How do we license and authenticate users? Which re-usable components shall we supply to developers (and how shall we supply them)? Are there other data sources in the organization's overall data ecosystem (e.g. data warehouse, Azure data services, etc.) for which we need to account and possible integrate? Here we’re primarily concerned with how the platform fits within the larger IT picture, from both a technical and governance perspective. The dimensions for this pillar are:
 
 * **Authentication** to Power Platform using Azure Active Directory (AAD) and Microsoft 365
