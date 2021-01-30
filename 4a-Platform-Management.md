@@ -8,12 +8,14 @@ Which tools do we use to manage development, backlog, road map, and the platform
 * **CoE Starter Kit** for monitoring, alerting, controlling, and securing Power Platform in the tenant
 * **CoE Establishment** of product ownership, location, funding, staffing, responsibilities
 
-# Project Tooling
+# Dimensions of Platform Management
 
-# Backlog Management
+## Project Tooling
 
-# Road Mapping
+## Backlog Management
 
-# CoE Starter Kit
+## Road Mapping
 
-# CoE Establishment
+## CoE Starter Kit
+
+## CoE Establishment
