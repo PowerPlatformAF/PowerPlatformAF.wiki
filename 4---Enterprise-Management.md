@@ -14,7 +14,7 @@ Best practices around enterprise management and governance of grown substantiall
 
 * [Platform Management](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4a-Platform-Management)
 * [Enterprise Architecture](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4b-Enterprise-Architecture)
-* [Application Lifecycle Management](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4c-Application-Lifecycle-Mgmt)
+* [Application Lifecycle Management (ALM)](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4c-Application-Lifecycle-Mgmt)
 * [Mature Security Model](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4d-Mature-Security-Model)
 * [User Empowerment](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4e-User-Empowerment)
 
