@@ -20,14 +20,68 @@ In this section we'll focus on best practices for scaling the "Build Track", you
 
 ## Automation
 
+This section is a work in progress. We'd love for others to contribute content to it [via comments on this thread](https://github.com/PowerPlatformAF/PowerPlatformAF/issues/57).
+
+### Power Automate
+
+### Azure Functions
+
+### Power Automate RPA
+
 ## Back End Services
+
+This section is a work in progress. We'd love for others to contribute content to it [via comments on this thread](https://github.com/PowerPlatformAF/PowerPlatformAF/issues/58).
+
+### Power Automate
+
+### Extensibility
+
+### Azure Services
 
 ## User Interface
 
+This section is a work in progress. We'd love for others to contribute content to it [via comments on this thread](https://github.com/PowerPlatformAF/PowerPlatformAF/issues/59).
+
+### Canvas Apps
+
+### Model-Driven Apps
+
+### Power Apps Portals
+
 ## Applying Artificial Intelligence (AI)
+
+This section is a work in progress. We'd love for others to contribute content to it [via comments on this thread](https://github.com/PowerPlatformAF/PowerPlatformAF/issues/60).
+
+### Power Virtual Agents
+
+### AI Builder (Low-Code AI)
+
+### Dynamics Customer Insights
+
+### Azure Cognitive Services
 
 ## Integrating Dynamics and ISV Solutions
 
+This section is a work in progress. We'd love for others to contribute content to it [via comments on this thread](https://github.com/PowerPlatformAF/PowerPlatformAF/issues/61).
+
+### Dynamics 365 CE
+
+### Dynamics 365 ERP
+
+### ISV Solutions
+
 ## Reporting, Data, and Analytics
 
+This section is a work in progress. We'd love for others to contribute content to it [via comments on this thread](https://github.com/PowerPlatformAF/PowerPlatformAF/issues/62).
+
+...thinking here is to tie this to the "Power Platform in a Modern Data Platform Architecture" concept found in Enterprise Management > Enterprise Architecture > Data Ecosystem.
+
 ## Integrating with the Broader Technical Ecosystem
+
+This section is a work in progress. We'd love for others to contribute content to it [via comments on this thread](https://github.com/PowerPlatformAF/PowerPlatformAF/issues/63).
+
+### Build and Deployment
+
+### APIs Across Environments
+
+### Event Hub
