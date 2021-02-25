@@ -13,8 +13,16 @@ Who develops new and migrates existing workloads on the platform, i.e., citizen 
 
 ## Developers
 
+This section is a work in progress. We'd love for others to contribute content to it [via comments on this thread](https://github.com/PowerPlatformAF/PowerPlatformAF/issues/70).
+
 ## Developer Standards
+
+This section is a work in progress. We'd love for others to contribute content to it [via comments on this thread](https://github.com/PowerPlatformAF/PowerPlatformAF/issues/71).
 
 ## Source Control
 
+This section is a work in progress. We'd love for others to contribute content to it [via comments on this thread](https://github.com/PowerPlatformAF/PowerPlatformAF/issues/73).
+
 ## Deployment Pipeline
+
+This section is a work in progress. We'd love for others to contribute content to it [via comments on this thread](https://github.com/PowerPlatformAF/PowerPlatformAF/issues/72).
