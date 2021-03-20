@@ -15,7 +15,9 @@ We begin our adoption with a Quick Start period. The goal is to get to value qui
 This envisioning prior to identifying and building the first prototype allows for early efforts to be focused on the most productive development efforts. Many organizations carry out workshops that show the "art of the possible" and highlight the platform's capabilities in real-life scenarios before moving to a proof of concept or prototype. This helps to identify an appropriate business scenario for the quick start solution build.
 
 **Prototype of the first workload** (e.g. your first combination of apps, BI components, automations, and bots working together to solve for a use case). This is about _getting to value quickly_. Here we’re selecting a high-priority workload, co-designing alongside business users and gleaning their expertise in how the app should work, and then building it out as a prototype. Consider:
+
 * Choose a workload that is important in its meaning and impact to the organization, but not so mission critical that users and business leadership are terrified of migrating it onto a new platform. The idea here is to demonstrate real value to the organization in a short period.
+
 * A workload that only matters to a handful of users is a poor choice for that task. Don’t expect perfection in the prototype. We time-box its development explicitly to avoid feature creep. This definition of prototype here is whatever we can get working on the platform in about six weeks. There will be time after the Quick Start to get it to full operating capability.
 
 **ABC in a Day Training.** The task is to get prospective citizen developers and power users proficient in using the platform to build useful things. Microsoft’s App in a Day and Dashboard in a Day workshops are useful here, as might more in-depth courses be. However, the objective is to get the most enthusiastic and promising users up to speed quickly. Don’t expect expertise
