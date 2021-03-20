@@ -38,6 +38,6 @@ The ongoing roadmap process consists of three primary activities including workl
 ## Prioritize
 asdf
 
-![Power Platform Roadmap Workload Prioritization Matrix](https://onedrive.live.com/embed?cid=EA43AE9A4847EA64&resid=EA43AE9A4847EA64%218257&authkey=AH4pOHNtfTT6QUQ)
+![Power Platform Roadmap Workload Prioritization Matrix](https://bn02pap001files.storage.live.com/y4menRu2tZ8Yx9OG1Wx4IvPCJV9d8AeWg_rJmaAGOto54MW-_qDZ_Cjy1V0EV_8NDUvXZpXe4IdrRk8C_tSn4DC3eu-G3-l2WitxdOzJg64_PW1WLrXVyhoiJ90G3nu3XfkIyk0T82lPvgR8QSurVFZZvzPfxlD8IEl5wSCICj4WhkuD_CSoUnD1-dXJRAENstu?width=2288&height=860&cropmode=none)
 
 ## Categorize
