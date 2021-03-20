@@ -31,6 +31,7 @@ Let’s identify the typical participants in the road mapping activities before 
 * **Partner** and **Microsoft** personnel will often be involved in these activities as facilitators, subject matter experts, or as direct service providers. For example, many large enterprise organizations choose to have their chosen Microsoft partner consultancy support their roadmap specifically, their Power Platform adoption or Center of Excellence more broadly. This approach is useful as the partner and Microsoft personnel are able to provide technical and industry expertise (and often tools) to support the organization’s roadmap.
 
 # Activities
+The ongoing roadmap process consists of three primary activities including workload identification, prioritization, and categorization as discussed below.
 
 ## Identify
 
