@@ -48,8 +48,30 @@ In general, though, the following are considered to be ideal workloads for Power
 * **Citizen developer productivity** applications that serve more localized or niche use cases involving individuals, small teams, or less complex business functions. These are the areas where development of custom applications would have previously been cost prohibitive, but where low-code tools allow business users to develop lower complexity apps to meet their own needs.
 
 ## Prioritize
-asdf
+Most enterprise organizations will in time be able to identify thousands of candidate workloads as they expand the reach of Power Platform to include more business groups. It is therefor important to prioritize these workloads for building on the platform given limitations on development (even citizen development) and maintenance resources. Solution development on Power Platform has been validated by independent research to be 74% faster than traditional software development, but resources are nonetheless finite.
+
+The goal here is not to establish an absolute and sequentially ranked order for migration, but rather to consider which workloads are highest priority to migrate to Power Platform based on two high-level considerations:
+
+* **Business Value** is a stakeholder-driven assessment of how impactful that workload is to the organization, its alignment with business goals, its importance in mitigating organizational risk, and any number of industry-specific measures through which business value might be measured.
+
+* **Complexity** of the workload considers the complexity of the business activities in question, their current technology solution (if any), and the stakeholders or collection of stakeholders involved.
+
+Taken together, a Low-Moderate-High assessment of both business value and complexity will prioritize each workload into one of four "buckets":
+
+* **Big Wins** that, though more complex (and likely more time consuming or expensive to build) will provide the highest value
+
+* **Quick Wins** that are still moderate to higher value but whose lower complexity make them quicker or cheaper to build
+
+* **Nice to Haves** that are neither difficult to build nor as valuable to the business overall so should therefor be de-prioritized or potentially built by citizen developers at lower cost to create and manage long-term
+
+* **Wastes of Time** whose higher complexity will cost valuable time and financial resources without providing significant value
+
+The diagram below illustrates this concept.
 
 ![Power Platform Roadmap Workload Prioritization Matrix](https://bn02pap001files.storage.live.com/y4menRu2tZ8Yx9OG1Wx4IvPCJV9d8AeWg_rJmaAGOto54MW-_qDZ_Cjy1V0EV_8NDUvXZpXe4IdrRk8C_tSn4DC3eu-G3-l2WitxdOzJg64_PW1WLrXVyhoiJ90G3nu3XfkIyk0T82lPvgR8QSurVFZZvzPfxlD8IEl5wSCICj4WhkuD_CSoUnD1-dXJRAENstu?width=2288&height=860&cropmode=none)
+
+Many organizations find that first taking on workloads classified as "Quick Wins" allows them to rapidly prove the platform's value early in their adoption. This aligns with the "get to value quickly" concept espoused in the Quick Start and throughout the Power Platform Adoption Framework. Purposefully moving up the value scale into the "Big Win" quadrant maximizes return on investment and should thus be done soon as feasible.
+
+Finally, it is important to note that some workloads will simply be urgent, regardless of their priority in the matrix above. Urgency may be derived from top-down organizational direction, the need to evacuate a data center, or by some other external factor. This urgency may even be assigned to "Waste of Time" or "Nice to Have" workloads.
 
 ## Categorize
