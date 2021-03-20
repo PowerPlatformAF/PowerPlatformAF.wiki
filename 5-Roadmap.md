@@ -75,3 +75,19 @@ Many organizations find that first taking on workloads classified as "Quick Wins
 Finally, it is important to note that some workloads will simply be urgent, regardless of their priority in the matrix above. Urgency may be derived from top-down organizational direction, the need to evacuate a data center, or by some other external factor. This urgency may even be assigned to "Waste of Time" or "Nice to Have" workloads.
 
 ## Categorize
+
+The final activity in the road mapping cycle is to categorize the identified and prioritized workloads and align them to the criticality scale in our [Environmental Architecture Model](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4b-Enterprise-Architecture#environments) discussed as part of the "[Environments](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4b-Enterprise-Architecture#environments)" dimension (reference that section of the Adoption Framework for criteria used to define the productivity, important, and critical workloads discussed below). This is a critical step to situating the workload in our enterprise management and governance model, as well as to determining if the workload is best built out and supported by citizen developers or by full-time Power Platform developers. This decision will among other things impact cost and development cycle time.
+
+Here we are categorizing or triaging the workload into one of three categories:
+
+* **Obsolete** workloads that are no longer in use, will not be built on the platform, and will therefor be deprecated. Set these aside.
+
+* **Productivity** workloads are generally used by a team or business group. Turn these over to your citizen developer users, and provide them training for do-it-yourself development.
+
+* **Important** or **Critical** workloads are tied to critical business functions or in widespread use. They'll be built out by full-time Power Platform developers as part of our partner consultancy or internal software development teams.
+
+# Business Value Assessment
+
+Many organizations will want to conduct a business value assessment (BVA) to make a business case based on specific goals and expected outcomes of their Power Platform adoption generally and their development efforts for important and critical workloads specifically. Such assessments allow mature organizations to determine and make sound financial choices around considerations such as return on investment (ROI), net present value (NPV), and other industry-specific factors.
+
+The variation of business cases amongst different industries and pre-existing best practices for business value assessment make it impractical to address these activities within the Adoption Framework. However, organizations that choose to invest in BVA will most often do so as part of their roadmapping, and the activities outlined in this section above will provide valuable input to those assessments.
