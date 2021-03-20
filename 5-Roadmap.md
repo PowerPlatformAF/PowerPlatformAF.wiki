@@ -35,6 +35,18 @@ The ongoing roadmap process consists of three primary activities including workl
 
 ## Identify
 
+Business stakeholders identify workloads as candidates for building on Power Platform. These stakeholders come from all areas of the business and include those performing the organization's purpose as well as those supporting the organization's purpose (e.g. human resources, finance, supply chain, etc.). IT personnel may also identify candidate workloads such as those that enable their own work or based on their knowledge of legacy systems slated for end-of-life. Workloads may also be identified as part of actions or prioritized initiated by executive sponsors.
+
+In general, though, the following are considered to be ideal workloads for Power Platform.
+
+* **Meeting new business needs** by quickly building new solutions to emerging yet often complex business challenges, needs, and use cases with low code application platform tools. Think of these workloads as solutions to challenges that until recently you didn't know you had, but now have taken on a sense of new importance.
+
+* **Re-imagining existing applications or business activities**, in other words taking out-of-date applications or ways of doing things and modernizing them as mobile and web apps, automating business processes, and infusing these solutions with chatbots, data intelligence and visualization, artificial intelligence and predictive analytics, and modern data source(s).
+
+* **Sunsetting legacy technologies** is similar to re-imagination described above, but driven by the upcoming retirement and thus the need to migrate away from from technologies approaching end-of-life such as InfoPath, classic SharePoint workflows and apps, Access, Lotus Notes, legacy CRM and ERP, on-premise data centers, etc.
+
+* **Citizen developer productivity** applications that serve more localized or niche use cases involving individuals, small teams, or less complex business functions. These are the areas where development of custom applications would have previously been cost prohibitive, but where low-code tools allow business users to develop lower complexity apps to meet their own needs.
+
 ## Prioritize
 asdf
 
