@@ -14,7 +14,7 @@ This ongoing process consists of three primary activities:
 
 Workloads are then added to the organizations Power Platform adoption roadmap, which is in essence the high-level backlog of solutions to be built on the platform. Whoever is responsible for the "[Road Mapping](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4a-Platform-Management#road-mapping)" dimension--ideally your Power Platform Center of Excellence (CoE)--should then be responsible for managing and continually re-prioritizing the roadmap in collaboration with business stakeholders / workload owners as business needs change over time. This re-prioritization may lead to workloads being dropped from the roadmap as they become either obsolete or as it is determined that they may be better suited for technologies other than Power Platform.
 
-The extent to which this ongoing roadmap management occurs will determine the maturity (e.g. unaware, chaos, reactive, strategic, evolutionary) of the organization in the "[Road Mapping](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4a-Platform-Management#road-mapping)" dimension.
+The extent to which this ongoing roadmap management occurs will determine the maturity (e.g. unaware, disarray, reactive, strategic, evolutionary) of the organization in the "[Road Mapping](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4a-Platform-Management#road-mapping)" dimension.
 
 # Participants
 
