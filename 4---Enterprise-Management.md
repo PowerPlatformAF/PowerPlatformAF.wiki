@@ -59,7 +59,7 @@ We can then determine the following indicators of overall enterprise management 
 
 * **Aggregate Platform Maturity** (APM) = Sum of each dimensions' maturity divided by 22 (the total number of dimensions)
 
-* **Pillar-level Maturity (PLM)** = Sum of the dimensions' maturity for a single pillar divided by the number of dimensions in that pillar
+* **Pillar-level Maturity (PLM)** = Sum of the dimensions' maturity for a single pillar divided by that pillars number of dimensions
 
 These values are crucial metrics that allow the Center of Excellence (or other platform owner) team to demonstrate progress, IT leadership to assess risk, and for decision makers to set priorities and allocate resources.
 
