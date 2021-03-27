@@ -71,4 +71,4 @@ The following guidance may generally be applied to qualify maturity rating at th
 
 * Ratings of greater than "3" (strategic or evolutionary approach) are lower risk and areas of strength; protect them
 
-We will further explore each pillar and their component dimensions in the five sub-sections that follow.
+We will further explore context, best practices, and special considerations each pillar and their component dimensions in the five sub-sections that follow.
