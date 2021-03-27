@@ -40,3 +40,7 @@ The all-inclusive strategy seeks to fully deploy the platform to meet a wide ran
 All enterprise management pillars and dimensions (discussed previously) should be accounted for in Whole-of-Platform scenarios. As in all cases, the organization may opt to discard a dimension, but should at the very least consider every dimension and make a purposeful decision to mature or set aside each specific dimension. 
 
 For example, it is possible that an organization employing a Whole-of-Platform strategy may wish to focus platform use on important or critical workloads developed by full-time, IT focused developers. In other words, the organization would be choosing to _not_ open the platform for citizen developer use. In this case, the organization might choose to set aside or delay work on the "Citizen Developers" and "Community Nurturing" dimensions.
+
+# Enterprise Management Maturity Model
+
+Coming soon!
