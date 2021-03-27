@@ -71,24 +71,15 @@ The following guidance may generally be applied to qualify maturity rating at th
 
 * Ratings of greater than "3" (strategic or evolutionary approach) are lower risk and areas of strength; protect them
 
-So taking the "Enterprise Architecture" pillar as an example, we might assess each dimension
+So taking the "Enterprise Architecture" pillar as an example, we might assess each dimension as shown in the table below to determine a PLM rating of 2.6 indicating high risk, high opportunity, and a need for immediate action.
 
 | Dimension           | Assessed Maturity                                                                                                                          | Value |
 |---------------------|--------------------------------------------------------------------------------------------------------------------------------------------|-------|
-| Authentication      | Strategic <br>Best-practice management and governance have been established in this dimension based on strategic and forward-thinking efforts. | 4     |
-| Environments        | Reactive Management and governance of this dimension driven by response to emerging situations, crises, or requests.                       | 3     |
-| License Management  | Reactive Management and governance of this dimension driven by response to emerging situations, crises, or requests.                       | 3     |
-| Reusable Components | Unaware There is a lack of awareness of the importance or current status of this dimension within the organization.                        | 1     |
-| Data Ecosystem      | Disarray The organization is aware of the importance and current status of this dimension, though has no means to manage or govern it.     | 2     |
+| Authentication      | **Strategic** <br>Best-practice management and governance have been established in this dimension based on strategic and forward-thinking efforts. | 4     |
+| Environments        | **Reactive** <br>Management and governance of this dimension driven by response to emerging situations, crises, or requests.                       | 3     |
+| License Management  | **Reactive** <br>Management and governance of this dimension driven by response to emerging situations, crises, or requests.                       | 3     |
+| Reusable Components | **Unaware** <br>There is a lack of awareness of the importance or current status of this dimension within the organization.                        | 1     |
+| Data Ecosystem      | **Disarray** <br>The organization is aware of the importance and current status of this dimension, though has no means to manage or govern it.     | 2     |
 | PLM Rating          | High risk / high opportunity to be addressed immediately                                                                                   | 2.6   |
-
-| Dimension           | Assessed Maturity                                        | Value |
-|---------------------|----------------------------------------------------------|-------|
-| Authentication      | Strategic                                                | 4     |
-| Environments        | Reactive                                                 | 3     |
-| License Management  | Reactive                                                 | 3     |
-| Reusable Components | Disarray                                                 | 2     |
-| Data Ecosystem      | Unaware                                                  | 1     |
-| **PLM Rating**          | **High risk / high opportunity to be addressed immediately** | **2.6**   |
 
 We will further explore context, best practices, and special considerations each pillar and their component dimensions in the five sub-sections that follow.
