@@ -56,3 +56,8 @@ Regular assessment, planning, and actions are taken in order to evolve this dime
 </td>
 </tr>
 <table>
+
+| Syntax      | Description |
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |
