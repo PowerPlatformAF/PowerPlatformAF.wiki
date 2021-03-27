@@ -1,6 +1,6 @@
 **This section is a work-in-progress, entirely new for the forthcoming _Power Platform Adoption Framework, Third Edition_. Please stick with us and share your own ideas as we continue to build it out.**
 
-Which tools do we use to manage development, backlog, road map, and the platform itself? Will we deploy the CoE Starter Kit (yes!)? If so, do we intend to further customize it? What must we do organizationally in order to establish and maintain the Center of Excellence itself? How do we organize to use and expand the platform across the enterprise effectively? Here we’re talking about organizational relationships (i.e., who “owns” the platform at an enterprise level, how the platform is funded, and where will that responsibility / accountability / authority lives within the organization). The dimensions for this pillar are:
+Which tools do we use to manage development, backlog, roadmap, and the platform itself? Will we deploy the CoE Starter Kit ("yes!")? If so, do we intend to further customize it (also, most likely "yes")? What must we do organizationally in order to establish and maintain the Center of Excellence itself? How do we organize to use and expand the platform across the enterprise effectively? Here we’re talking about organizational relationships (i.e., who “owns” the platform at an enterprise level, how the platform is funded, and where will that responsibility / accountability / authority lives within the organization). The dimensions for this pillar are:
 
 * **Project Tooling** used to manage Power Platform work (e.g. Azure DevOps or Github)
 * **Backlog Management** to track enterprise management governance support
@@ -12,9 +12,23 @@ Which tools do we use to manage development, backlog, road map, and the platform
 
 ## Project Tooling
 
+Many IT organizations' first instinct here may be to manage their work with Power Platform using the same tooling (e.g. Azure DevOps, GitHub, Jira, etc.) through which they manage their work in other IT endeavors. There's nothing wrong with this, though there are some special considerations below that should be undertaken.
+
+* At this level we are more concerned with overall portfolio management than we are with the tactical feature and user story level execution of app development. Consistency across enterprise-grade application development is surely important, but to scale your project tooling should also provide capabilities for workload road mapping across an entire portfolio of applications.
+
+* As we will discuss in the [Application Lifecycle Management (ALM)](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4c-Application-Lifecycle-Mgmt) pillar, DevOps practices such as automated deployment pipelines and source control are facilitated for Power Platform via either Azure DevOps or GitHub. Therefor many organizations find it prudent to employ those tools in their project management approach as well.
+
+* Some Microsoft partners have developed tooling specifically suited for managing and scaling Power Platform, so it is wise to investigate these options if and when selecting a partner with which to work.
+
 ## Backlog Management
 
+There is an important distinction between backlog management for individual app development efforts and backlog management of the ongoing work to mature the organization's enterprise management and governance of Power Platform. Here we're mostly concerned about the latter, as in practice many larger organizations are quite decentralized in their management of the former. We applaud whatever extent to which consistency in development backlog management can be achieved across an organization, but here we're focusing on the matter at hand.
+
+That said, the objective here is to establish mature tooling and business processes to handle work items needed to maintain and mature enterprise management. This includes some form of IT service management through which, for example, a business group might request that a new Power Platform environment be provisioned for them with certain access controls, data loss prevention, and other policies assigned.
+
 ## Road Mapping
+
+The maturity (e.g. unaware, disarray, reactive, strategic, evolutionary) of the organization in this "[Roadmap](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/5-Roadmap)" dimension is determined by the extent to which ongoing roadmap management as described in the framework's "Roadmap" section is occurring. So refer to that section for guidance on this dimension.
 
 ## CoE Starter Kit
 
