@@ -47,7 +47,7 @@ Coming soon!
 
 | Value | Color  | Maturity     | Description                                                                                                                                          |
 |-------|--------|--------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1     | Blue   | Evolutionary | Regular assessment, planning, and actions are taken in order to evolve this dimension to meet the needs of changing technology and business drivers. |
+| 1     | Blue {set:cellbgcolor:red}   | Evolutionary | Regular assessment, planning, and actions are taken in order to evolve this dimension to meet the needs of changing technology and business drivers. |
 | 2     | Green  | Strategic    | Best-practice management and governance have been established in this dimension based on strategic and forward-thinking efforts.                     |
 | 3     | Yellow | Reactive     | Management and governance of this dimension driven by response to emerging situations, crises, or requests.                                          |
 | 4     | Red    | Disarray     | The organization is aware of the importance and current status of this dimension, though has no means to manage or govern it.                        |
