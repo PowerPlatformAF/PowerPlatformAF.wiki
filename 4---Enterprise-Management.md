@@ -82,4 +82,6 @@ So taking the "Enterprise Architecture" pillar as an example, we might assess ea
 | Data Ecosystem      | **Disarray** <br>The organization is aware of the importance and current status of this dimension, though has no means to manage or govern it.     | 2     |
 | PLM Rating          | High risk / high opportunity to be addressed immediately                                                                                   | 2.6   |
 
+It is important to understand that this model provides a common standard for assessing platform maturity, but it cannot be used on its own absent the expertise and judgement that comes from experience in Power Platform enterprise management and governance. This is a particular area where a Microsoft partner or individual practitioner(s) specializing in this area of the technology may be quite useful.
+
 We will further explore context, best practices, and special considerations each pillar and their component dimensions in the five sub-sections that follow.
