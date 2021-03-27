@@ -67,6 +67,6 @@ The following guidance may generally be applied to qualify maturity rating at th
 
 * Ratings of less than "3" (disarray or lack of awareness) are high risk / high opportunity; address these immediately
 
-* Ratings of "3" (reactive management approach) are both a risk and opportunity for the organization; address these when possible
+* Ratings of "3" (reactive approach) are both a risk and opportunity for the organization; address these when possible
 
 * Ratings of greater than "3" (strategic or evolutionary approach) are lower risk and areas of strength; protect them
