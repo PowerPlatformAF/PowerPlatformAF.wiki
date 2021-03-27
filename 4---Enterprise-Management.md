@@ -65,8 +65,8 @@ These values are crucial metrics that allow the Center of Excellence (or other p
 
 The following guidance may generally be applied to qualify maturity rating at the dimension, pillar, or aggregate platform level:
 
-* Ratings of less than "3" (indicating disarray or a lack of awareness) are considered to be high risk / high opportunity
+* Ratings of less than "3" (disarray or lack of awareness) are high risk / high opportunity; address these immediately
 
-* Ratings of "3" (indicating a reactive management approach) are considered to be both a risk and opportunity for the organization
+* Ratings of "3" (reactive management approach) are both a risk and opportunity for the organization; address these when possible
 
-* Ratings of greater than "3" (indicating a strategic or evolutionary approach) are considered to be lower risk and areas of strength
+* Ratings of greater than "3" (strategic or evolutionary approach) are lower risk and areas of strength; protect them
