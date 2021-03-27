@@ -75,7 +75,7 @@ So taking the "Enterprise Architecture" pillar as an example, we might assess ea
 
 | Dimension           | Assessed Maturity                                                                                                                          | Value |
 |---------------------|--------------------------------------------------------------------------------------------------------------------------------------------|-------|
-| Authentication      | Strategic Best-practice management and governance have been established in this dimension based on strategic and forward-thinking efforts. | 4     |
+| Authentication      | Strategic <br>Best-practice management and governance have been established in this dimension based on strategic and forward-thinking efforts. | 4     |
 | Environments        | Reactive Management and governance of this dimension driven by response to emerging situations, crises, or requests.                       | 3     |
 | License Management  | Reactive Management and governance of this dimension driven by response to emerging situations, crises, or requests.                       | 3     |
 | Reusable Components | Unaware There is a lack of awareness of the importance or current status of this dimension within the organization.                        | 1     |
