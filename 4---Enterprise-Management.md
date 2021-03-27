@@ -43,12 +43,20 @@ For example, it is possible that an organization employing a Whole-of-Platform s
 
 # Enterprise Management Maturity Model
 
-Coming soon!
+It is important that we be able to assess the maturity of enterprise management and governance in order to evaluate where the organization has made progress and where it remains less mature. The less mature dimensions represent organizational risk and / or opportunity to unlock new capabilities, and should generally be a focus of investment.
 
-| Maturity     | Description                                                                                                                                          |
-|--------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Evolutionary** | Regular assessment, planning, and actions are taken in order to evolve this dimension to meet the needs of changing technology and business drivers. |
-| **Strategic**    | Best-practice management and governance have been established in this dimension based on strategic and forward-thinking efforts.                     |
-| **Reactive**     | Management and governance of this dimension driven by response to emerging situations, crises, or requests.                                          |
-| **Disarray**     | The organization is aware of the importance and current status of this dimension, though has no means to manage or govern it.                        |
-| **Unaware**      | There is a lack of awareness of the importance or current status of this dimension within the organization.                                          |
+We've developed the **Enterprise Management Maturity Model** as a common standard that can be applied to each dimension in order to determine the dimensions' relative maturity to one another, and therefor to identify those risks and opportunities to further improve management and governance. The model allows us to rate the current maturity of each dimension on the 5-point scale outlined in the table below, with "Evolutionary" being the most mature and "Unaware" being the least.
+
+| Value | Maturity     | Description                                                                                                                                          |
+|-------|--------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 5     | Evolutionary | Regular assessment, planning, and actions are taken in order to evolve this dimension to meet the needs of changing technology and business drivers. |
+| 4     | Strategic    | Best-practice management and governance have been established in this dimension based on strategic and forward-thinking efforts.                     |
+| 3     | Reactive     | Management and governance of this dimension driven by response to emerging situations, crises, or requests.                                          |
+| 2     | Disarray     | The organization is aware of the importance and current status of this dimension, though has no means to manage or govern it.                        |
+| 1     | Unaware      | There is a lack of awareness of the importance or current status of this dimension within the organization.                                          |
+
+We can then determine the following indicators of overall enterprise management and governance health for Power Platform in an organization at any given time. These values are crucial metrics that allow the Center of Excellence (or other platform owner) team to demonstrate progress, IT leadership to assess risk, and for decision makers to set priorities and allocate resources.
+
+* **Aggregate Platform Maturity** (APM) = the sum of each dimensions' maturity divided by the total number of dimensions (22)
+
+* **Pillar-level Maturity (PLM)** = the sum of the dimensions' maturity for a single pillar divided by the number of dimensions in that pillar 
