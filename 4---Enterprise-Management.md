@@ -45,7 +45,7 @@ For example, it is possible that an organization employing a Whole-of-Platform s
 
 Coming soon!
 
-| Maturity Value 	| Color Code 	| Maturity Rating 	| Description                                                                                                                                          	|
+| Value 	| Color 	| Maturity 	| Description                                                                                                                                          	|
 |----------------	|------------	|-----------------	|------------------------------------------------------------------------------------------------------------------------------------------------------	|
 | 1              	| Blue       	| Evolutionary    	| Regular assessment, planning, and actions are taken in order to evolve this dimension to meet the needs of changing technology and business drivers. 	|
 | 2              	| Green      	| Strategic       	| Best-practice management and governance have been established in this dimension based on strategic and forward-thinking efforts.                     	|
