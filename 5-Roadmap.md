@@ -14,7 +14,7 @@ The roadmap is therefor pivotal in ensuring that there is a flow of workloads in
 
 * Avoid costly development quagmires by de-prioritizing the least valuable workloads
 
-We must therefore work directly with business owners, users, and IT to identify and analyze candidate workloads and to create a roadmap for building of those workloads on the platform. These candidate workloads should be prioritized and re-prioritized on an ongoing basis so that our Build Track activities remain focused on the most important next steps.
+We must therefore work directly with business owners, users, and IT to identify and analyze candidate workloads and to create a roadmap for building those workloads on the platform. These candidate workloads should be prioritized and re-prioritized on an ongoing basis so that our Build Track activities remain focused on the most important next steps.
 
 This ongoing process consists of three primary activities:
 
