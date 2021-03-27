@@ -6,9 +6,11 @@ The roadmap is therefor pivotal in ensuring that there is a flow of workloads in
 
 * Continuously decrease marginal costs per app whilst continually increasing overall return on investment
 
-* Provide a trajectory of anticipated usage so that license acquisition can be tapered up over time (i.e. don’t pay until you need)
+* Provide a trajectory of anticipated usage so that license acquisition can be tapered up over time
 
-* Focus its development resources on the most valuable workloads
+* Achieve quick wins to justify early investment, transitioning to big wins that justify long-term investment
+
+* Focus development resources on the most valuable workloads
 
 * Avoid costly development quagmires by de-prioritizing the least valuable workloads
 
