@@ -82,6 +82,6 @@ So taking the "Enterprise Architecture" pillar as an example, we might assess ea
 | License Management  | **Reactive** <br>Management and governance of this dimension driven by response to emerging situations, crises, or requests.                       | 3     |
 | Reusable Components | **Unaware** <br>There is a lack of awareness of the importance or current status of this dimension within the organization.                        | 1     |
 | Data Ecosystem      | **Disarray** <br>The organization is aware of the importance and current status of this dimension, though has no means to manage or govern it.     | 2     |
-| PLM Rating          | High risk / high opportunity to be addressed immediately                                                                                   | 2.6   |
+| **PLM Rating**          | **High risk / high opportunity to be addressed immediately**                                                                                   | **2.6**   |
 
 We will further explore context, best practices, and special considerations each pillar and their component dimensions in the five sub-sections that follow.
