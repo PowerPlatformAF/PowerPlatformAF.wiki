@@ -47,7 +47,7 @@ Coming soon!
 
 <table>
 <tr>
-<td background-color:#F6F6F6>
+<td bgcolor=#125A97>
 <td valign=center>
 Evolutionary
 <td valign=center>
