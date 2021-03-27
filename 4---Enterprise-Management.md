@@ -45,19 +45,10 @@ For example, it is possible that an organization employing a Whole-of-Platform s
 
 Coming soon!
 
-<table>
-<tr>
-<td background-color: "#125A97">
-Blue
-<td valign=center>
-Evolutionary
-<td valign=center>
-Regular assessment, planning, and actions are taken in order to evolve this dimension to meet the needs of changing technology and business drivers.
-</td>
-</tr>
-<table>
-
-| Color Code  | Maturity Rating |  Dimension |
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| Maturity Value 	| Color Code 	| Maturity Rating 	| Description                                                                                                                                          	|   	|   	|
+|----------------	|------------	|-----------------	|------------------------------------------------------------------------------------------------------------------------------------------------------	|---	|---	|
+| 1              	| Blue       	| Evolutionary    	| Regular assessment, planning, and actions are taken in order to evolve this dimension to meet the needs of changing technology and business drivers. 	|   	|   	|
+| 2              	| Green      	| Strategic       	| Best-practice management and governance have been established in this dimension based on strategic and forward-thinking efforts.                     	|   	|   	|
+| 3              	| Yellow     	| Reactive        	| Management and governance of this dimension driven by response to emerging situations, crises, or requests.                                          	|   	|   	|
+| 4              	| Red        	| Disarray        	| The organization is aware of the importance and current status of this dimension, though has no means to manage or govern it.                        	|   	|   	|
+| 5              	| Grey       	| Unaware         	| There is a lack of awareness of the importance or current status of this dimension within the organization.                                          	|   	|   	|
