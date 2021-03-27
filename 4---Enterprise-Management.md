@@ -70,3 +70,5 @@ The following guidance may generally be applied to qualify maturity rating at th
 * Ratings of "3" (reactive approach) are both a risk and opportunity for the organization; address these when possible
 
 * Ratings of greater than "3" (strategic or evolutionary approach) are lower risk and areas of strength; protect them
+
+We will further explore each pillar and their component dimensions in the five sub-sections that follow.
