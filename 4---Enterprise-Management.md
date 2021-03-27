@@ -59,7 +59,7 @@ We can then determine the following indicators of overall enterprise management 
 
 * **Aggregate Platform Maturity** (APM) = Sum of each dimensions' maturity divided by 22 (the total number of dimensions)
 
-* **Pillar-level Maturity (PLM)** = Sum of the dimensions' maturity for a single pillar divided by that pillars number of dimensions
+* **Pillar-level Maturity (PLM)** = Sum of the dimensions' maturity for a single pillar divided by that pillar's number of dimensions
 
 These values are crucial metrics that allow the Center of Excellence (or other platform owner) team to demonstrate progress, IT leadership to assess risk, and for decision makers to set priorities and allocate resources.
 
@@ -70,5 +70,16 @@ The following guidance may generally be applied to qualify maturity rating at th
 * Ratings of "3" (reactive approach) are both a risk and opportunity for the organization; address these when possible
 
 * Ratings of greater than "3" (strategic or evolutionary approach) are lower risk and areas of strength; protect them
+
+So taking the "Enterprise Architecture" pillar as an example, we might assess each dimension
+
+| Dimension           | Assessed Maturity                                        | Value |
+|---------------------|----------------------------------------------------------|-------|
+| Authentication      | Strategic                                                | 4     |
+| Environments        | Reactive                                                 | 3     |
+| License Management  | Reactive                                                 | 3     |
+| Reusable Components | Disarray                                                 | 2     |
+| Data Ecosystem      | Unaware                                                  | 1     |
+| **PLM Rating**          | **High risk / high opportunity to be addressed immediately** | **2.6**   |
 
 We will further explore context, best practices, and special considerations each pillar and their component dimensions in the five sub-sections that follow.
