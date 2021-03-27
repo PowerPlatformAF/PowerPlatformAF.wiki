@@ -73,6 +73,15 @@ The following guidance may generally be applied to qualify maturity rating at th
 
 So taking the "Enterprise Architecture" pillar as an example, we might assess each dimension
 
+| Dimension           | Assessed Maturity                                                                                                                          | Value |
+|---------------------|--------------------------------------------------------------------------------------------------------------------------------------------|-------|
+| Authentication      | Strategic Best-practice management and governance have been established in this dimension based on strategic and forward-thinking efforts. | 4     |
+| Environments        | Reactive Management and governance of this dimension driven by response to emerging situations, crises, or requests.                       | 3     |
+| License Management  | Reactive Management and governance of this dimension driven by response to emerging situations, crises, or requests.                       | 3     |
+| Reusable Components | Unaware There is a lack of awareness of the importance or current status of this dimension within the organization.                        | 1     |
+| Data Ecosystem      | Disarray The organization is aware of the importance and current status of this dimension, though has no means to manage or govern it.     | 2     |
+| PLM Rating          | High risk / high opportunity to be addressed immediately                                                                                   | 2.6   |
+
 | Dimension           | Assessed Maturity                                        | Value |
 |---------------------|----------------------------------------------------------|-------|
 | Authentication      | Strategic                                                | 4     |
