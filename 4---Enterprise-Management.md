@@ -55,8 +55,10 @@ We've developed the **Enterprise Management Maturity Model** as a common standar
 | 2     | Disarray     | The organization is aware of the importance and current status of this dimension, though has no means to manage or govern it.                        |
 | 1     | Unaware      | There is a lack of awareness of the importance or current status of this dimension within the organization.                                          |
 
-We can then determine the following indicators of overall enterprise management and governance health for Power Platform in an organization at any given time using a scale of 1-5 (with 1 being least mature / highest risk and 5 being most mature / lowest risk). These values are crucial metrics that allow the Center of Excellence (or other platform owner) team to demonstrate progress, IT leadership to assess risk, and for decision makers to set priorities and allocate resources.
+We can then determine the following indicators of overall enterprise management and governance health for Power Platform in an organization at any given time using a scale of 1-5 (with 1 being least mature / highest risk and 5 being most mature / lowest risk).
 
 * **Aggregate Platform Maturity** (APM) = Sum of each dimensions' maturity divided by 22 (the total number of dimensions)
 
 * **Pillar-level Maturity (PLM)** = Sum of the dimensions' maturity for a single pillar divided by the number of dimensions in that pillar
+
+These values are crucial metrics that allow the Center of Excellence (or other platform owner) team to demonstrate progress, IT leadership to assess risk, and for decision makers to set priorities and allocate resources.
