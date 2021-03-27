@@ -47,8 +47,8 @@ Coming soon!
 
 | Maturity     | Description                                                                                                                                          |
 |--------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Evolutionary | Regular assessment, planning, and actions are taken in order to evolve this dimension to meet the needs of changing technology and business drivers. |
-| Strategic    | Best-practice management and governance have been established in this dimension based on strategic and forward-thinking efforts.                     |
-| Reactive     | Management and governance of this dimension driven by response to emerging situations, crises, or requests.                                          |
-| Disarray     | The organization is aware of the importance and current status of this dimension, though has no means to manage or govern it.                        |
-| Unaware      | There is a lack of awareness of the importance or current status of this dimension within the organization.                                          |
+| **Evolutionary** | Regular assessment, planning, and actions are taken in order to evolve this dimension to meet the needs of changing technology and business drivers. |
+| **Strategic**    | Best-practice management and governance have been established in this dimension based on strategic and forward-thinking efforts.                     |
+| **Reactive**     | Management and governance of this dimension driven by response to emerging situations, crises, or requests.                                          |
+| **Disarray**     | The organization is aware of the importance and current status of this dimension, though has no means to manage or govern it.                        |
+| **Unaware**      | There is a lack of awareness of the importance or current status of this dimension within the organization.                                          |
