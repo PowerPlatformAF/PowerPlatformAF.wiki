@@ -44,3 +44,14 @@ For example, it is possible that an organization employing a Whole-of-Platform s
 # Enterprise Management Maturity Model
 
 Coming soon!
+
+<table>
+<tr>
+<td background-color:#F6F6F6>
+<td valign=center>
+Evolutionary
+<td valign=center>
+Regular assessment, planning, and actions are taken in order to evolve this dimension to meet the needs of changing technology and business drivers.
+</td>
+</tr>
+<table>
