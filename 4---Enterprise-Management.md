@@ -47,6 +47,8 @@ It is important that we be able to assess the maturity of enterprise management 
 
 We've developed the **Enterprise Management Maturity Model** as a common standard that can be applied to each dimension in order to determine the dimensions' relative maturity to one another, and therefor to identify those risks and opportunities to further mature management and governance. The model allows us to rate the current maturity of each dimension on the 5-point scale outlined in the table below, with "Evolutionary" being the most mature and "Unaware" being the least.
 
+_**Note**: It is important to understand that this model provides a common standard for assessing platform maturity, but it cannot be used on its own absent the expertise and judgement that comes from experience in Power Platform enterprise management and governance. This is a particular area where a Microsoft partner or individual practitioner(s) specializing in this area of the technology may be quite useful._
+
 | Value | Maturity     | Description                                                                                                                                          |
 |-------|--------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 5     | Evolutionary | Regular assessment, planning, and actions are taken in order to evolve this dimension to meet the needs of changing technology and business drivers. |
@@ -81,7 +83,5 @@ So taking the "Enterprise Architecture" pillar as an example, we might assess ea
 | Reusable Components | **Unaware** <br>There is a lack of awareness of the importance or current status of this dimension within the organization.                        | 1     |
 | Data Ecosystem      | **Disarray** <br>The organization is aware of the importance and current status of this dimension, though has no means to manage or govern it.     | 2     |
 | PLM Rating          | High risk / high opportunity to be addressed immediately                                                                                   | 2.6   |
-
-It is important to understand that this model provides a common standard for assessing platform maturity, but it cannot be used on its own absent the expertise and judgement that comes from experience in Power Platform enterprise management and governance. This is a particular area where a Microsoft partner or individual practitioner(s) specializing in this area of the technology may be quite useful.
 
 We will further explore context, best practices, and special considerations each pillar and their component dimensions in the five sub-sections that follow.
