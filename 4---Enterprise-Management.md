@@ -57,7 +57,7 @@ Regular assessment, planning, and actions are taken in order to evolve this dime
 </tr>
 <table>
 
-| Syntax      | Description |
+| Color Code  | Maturity Rating |  Dimension |
 | ----------- | ----------- |
 | Header      | Title       |
 | Paragraph   | Text        |
