@@ -1,16 +1,18 @@
 The workload **Roadmap** is an indispensable part of an organization's ongoing Power Platform adoption. This roadmap provides a prioritized backlog of workloads that are candidates for migration to or new solution builds on the platform. It allows the organization to project the technology's business value over time, and is the core driver of return on investment in the platform.
 
-***
-
 To understand this, consider a notional organization of 10,000 employees who use various software applications on a regular basis. That organization might choose to meet their needs with any mix of technology solutions that might incur license costs via commercial off the shelf, consumption costs via cloud infrastructure (e.g. Azure or AWS), significant IT operations costs to on-premise infrastructure, or the cost of licensing Power Platform services.
 
 Now let's say that this organization decides to modernize an application or meet an entirely new business need using Power Platform, so it invests in the cost of per user licenses for all 10,000 of its employees. The marginal cost per app per user is fairly high in this scenario, but that marginal cost does not account for the new economic paradigm introduced in a low code application platform (LCAP) scenario such as Power Platform. In making its initial license investment, that organization has pre-secured the capacity needed to migrate or build potentially thousands more applications on the platform. Whereas the marginal cost per future application per user in a traditional cloud scenario would have further driven up consumption costs, with Power Platform the marginal cost for application number two and beyond has become zero.
 
 This zero marginal cost for apps two onward could also be spread across the per user license cost, but in either case, app number two onward decreases in marginal cost and increases overall return on investment.
 
-***
+The roadmap is therefor pivotal in ensuring that there is a flow of workloads inbound to Power Platform, and that the organization is focusing its development resources on the workloads that will provide the highest value once deployed. In short, a healthy roadmap allows the organization to:
 
-The roadmap is therefor pivotal in ensuring that there is a flow of workloads inbound to Power Platform, and that the organization is focusing its development resources on the workloads that will provide the highest value once deployed.
+* Continuously decrease marginal costs per app whilst continually increasing overall return on investment
+
+* Focus its development resources on the most valuable workloads
+
+* Avoid costly development quagmires by de-prioritizing the least valuable workloads
 
 We must therefore work directly with business owners, users, and IT to identify and analyze candidate workloads and to create a roadmap for building of those workloads on the platform. These candidate workloads should be prioritized and re-prioritized on an ongoing basis so that our Build Track activities remain focused on the most important next steps.
 
