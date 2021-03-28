@@ -5,8 +5,8 @@ Which tools do we use to manage development, backlog, roadmap, and the platform 
 * **Project Tooling** used to manage Power Platform work (e.g. Azure DevOps or Github)
 * **Backlog Management** to track enterprise management governance support
 * **Road Mapping** with business stakeholders prioritizing solutions to be built on the platform
-* **CoE Starter Kit** for monitoring, alerting, controlling, and securing Power Platform in the tenant
 * **CoE Establishment** of product ownership, location, funding, staffing, responsibilities
+* **CoE Starter Kit** for monitoring, alerting, controlling, and securing Power Platform in the tenant
 
 # Dimensions of Platform Management
 
@@ -30,9 +30,33 @@ That said, the objective here is to establish mature tooling and business proces
 
 The maturity (e.g. unaware, disarray, reactive, strategic, evolutionary) of the organization in this "Road Mapping" dimension is determined by the extent to which ongoing roadmap management as described in the framework's "[Roadmap](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/5-Roadmap)" track is occurring. This dimension essentially assesses how well the organization is managing and progressing its roadmap, so refer to that section for guidance.
 
+## CoE Establishment
+
+Who Owns This?
+
+This is one of the most important questions that _every_ organization must answer in its adoption journey. Though IT organizations have traditionally “owned” new technology and long-term sustainment, Power Platform’s no-code / low-code tools make it appealing to those working in operational or functional roles within the organization (i.e., “business users” rather than “IT”). This shift in thinking presents the question of ownership, specifically who in the organization should be responsible for driving the adoption and managing the platform long-term. 
+
+Best practice that first emerged amongst many early adopter organizations, but which is now standard both for Microsoft and for the adoption framework is that of a Power Platform “Center of Excellence” (CoE). Whatever you call it, this core platform ownership must possess several key characteristics.
+
+* Be capable of developing quick wins, proofs of concept, and larger solutions for “customers” throughout the organization.
+* Build durable partnerships through end-to-end engagement with business owners and the IT organization.
+* Create a high-performing, high-trust culture; the CoE will touch many areas of the organization and must be a trusted actor to drive adoption of new technology.
+
+Where this group lives on the organizational chart is to some extent a soft matter best left to the cultural characteristics of the larger organization itself. Some may find it fits naturally within an existing IT culture, while others may prefer to house the CoE somewhere within the “business” (e.g., inside of an operating unit or a business transformation/innovation/strategic initiatives group). In any case, this decision should be made early in the adoption, and the CoE must be empowered with authority to act on the platform’s behalf and a budget to support the adoption. 
+
+There is significant risk in combining the duties of the Power Platform CoE with those of the organization’s Microsoft 365 / Modern Workplace team. Often the divergent responsibilities of growing an application platform and supporting productivity functionality lead combined teams to perform poorly in one or both functions. Therefor the recommended best practice is to clearly divide responsibility here whilst creating the expectation that both teams will work together closely.
+
+The CoE's organization should be aligned closely with the Enterprise Management Maturity Model in order to ensure that responsibilities are clear and that each of the pillars is properly looked after. Most organizations follow one of three approaches to CoE organization and assignment of responsibilities.
+
+**Approach A:** Assign a different yet specific person (or team, in larger organizations) responsibility for each pillar, i.e. a single person "owns" Platform Management, another Enterprise Architecture, etc. This is an ideal and tidy arrangement, but is often impractical due to budget constraints or pre-existing organizational dynamics.
+
+**Approach B:** A smaller number of individuals or teams each own one or more pillars, i.e. someone owns Platform Management, someone else owns both Enterprise Architecture and Application Lifecycle Management, etc.
+
+**Approach C:** Pillar by pillar ownership is not practical, so each dimension is assigned out so that an individual or team might own just one dimension, or conversely might own multiple dimensions from several different pillars. This approach is most common in practice, requiring dimension-by-dimension assignment of responsibilities based on expertise, budget imperatives, or pre-existing roles. It’s important to sort this out and keep it current.
+
 ## CoE Starter Kit
 
-Microsoft has created the "Center of Excellence Starter Kit" in order to provide the CoE (and IT management broadly) with a robust set of tools to manage and govern Power Platform within an organization's 365 tenant. The kit is itself a combination of Power Apps, Power Automate, and Power BI components. It is to be deployed into a Power Platform environment provisioned with Dataverse, so thus requires that the deploying organization have obtained some number of premium Power Apps licenses in order to manage the platform more broadly. This is the case even if the organization plans to focus overall Power Platform use on "productivity" applications (see "[Environmental Architecture Model](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4---Enterprise-Management#environmental-architecture-model)" below) available via capabilities in Microsoft 365 licenses only.
+Microsoft's "Center of Excellence (CoE) Starter Kit" provides the CoE (and IT management broadly) with a robust set of tools to manage and govern Power Platform within an organization's tenant. The kit is itself a combination of Power Apps, Power Automate, and Power BI components. It is to be deployed into a Power Platform environment provisioned with Dataverse, so thus requires that the deploying organization have obtained some number of premium Power Apps licenses in order to manage the platform more broadly. This is the case even if the organization plans to focus overall Power Platform use on "productivity" applications (see "[Environmental Architecture Model](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4b-Enterprise-Architecture#environments)") available via capabilities in Microsoft 365 licenses only.
 
 The [CoE Starter Kit components are available to all on GitHub](https://github.com/microsoft/powerapps-tools/tree/master/Administration/CoEStarterKit). GitHub provides the authoritative source of information concerning the toolkit, so will not be "reprinted" here in the Power Platform Adoption Framework. However, the introduction below is current from that Microsoft-provided material as of 31 March 2020.
 
@@ -44,22 +68,4 @@ The following additional best practices apply to the CoE Starter Kit.
 
 **Starter Kit is just the start.** Conversely, installing the CoE Starter Kit does not mean that you have established a fully functioning CoE. The most important word here is, perhaps, "starter". In other words, the kit provides a starting point and a toolset for beginning to manage and govern the platform, but absent configuration / customization in order to meet the needs of the organization, as well as human processes to govern the platform, the kit itself will be insufficient. Securing the platform / installing the "Starter Kit" does not mean that you've done what's necessary to actually adopt, manage, and govern the platform.
 
-**Make the CoE Starter Kit part of your ALM.** The starter kit is deployed as a managed solution. Many organizations find it necessary to further customize the kit's components in order to meet their specific needs. It is therefor wise to build proper ALM in the form of a deployment pipeline around the kit. This means establishing environments for "CoE DEV", "CoE TEST", and "CoE PROD". The CoE Starter Kit solution should be deployed to each as a _managed_ solution. A "CoE Customizations" solution should then be established as _unmanaged_ in DEV; customizations to the starter kit should be made here. Those customizations should then be pushed as a _managed_ solution to TEST and then to PROD. It is feasible that the CoE solutions could be pushed to the organization's "Critical" PROD environment (see "[Environmental Architecture Model](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4---Enterprise-Management#environmental-architecture-model)" below) if a dedicated CoE PROD environment were not desired.
-
-## CoE Establishment
-
-Who Owns This?
-
-This is one of the most important questions that an organization must answer at or near the start of its platform adoption journey. Though IT organizations have traditionally “owned” new technology adoptions and long-term sustainment, Power Platform’s no-code/low-code tools make it appealing to those working in operational or functional roles within the organization (i.e., “business users” rather than “IT”). This shift in thinking presents the question of ownership, specifically who in the organization should be responsible for driving the adoption and managing the platform long-term. 
-
-Best practice that first emerged amongst many early adopter organizations, but which is now standard both for Microsoft and for the adoption framework is that of a Power Platform “Center of Excellence” (CoE). The airline Virgin Atlantic, a noted and successful Power Platform early adopter, has named their CoE “IT Lite”. Whatever you call it, this core group of platform “owners” must possess several key characteristics.
-
-* Be capable of developing quick wins, proofs of concept, and larger solutions for “customers” around the business.
-* Build durable partnerships through end-to-end engagement with business owners and the IT organization.
-* Create a high-performing, high-trust culture; the CoE will touch many areas of the organization and must be a trusted actor to drive adoption of new technology.
-
-![Who owns this?](https://ukprdw.bn.files.1drv.com/y4mXDYCHdIgYPI0RzECbo5_GPb9LAoNh-oLNUg0o3nhWoMquezI6HFv014KKCg15XO_Ho-LdKr5Z8rmTgl2Fi6z08smuBwGdFE_lAx7vob8iB2jbzbrbv3XUl9WfVlk6wL3KuZ-n9hfFunyA6AKER_uIf7Yg8f4-HvnvyzZnjArIdM9i0j7LH2aSEPah_jxshDIq_xq_S_Gu6svb7wFlrWVBQ?width=2044&height=1084&cropmode=none)
-
-Where this group lives on the organizational chart is to some extent a soft matter best left to the cultural characteristics of the larger organization itself. Some may find it fits naturally within an existing IT culture, while others may prefer to house the CoE somewhere within the “business” (e.g., inside of an early-adopter operating unit, or a business transformation/innovation/strategic initiatives group). In any case, this decision should be made early in the adoption, and the CoE must be empowered with authority to act on the platform’s behalf and a budget to support the adoption. 
-
-There is significant risk in combining the duties of the Power Platform CoE with those of the organization’s Office 365 team. Often the divergent responsibilities of growing an application platform and supporting productivity functionality lead combined teams to perform poorly in one or both functions. Therefor the recommended best practice is to clearly divide responsibility here whilst creating the expectation that both teams will work together closely.
+**Make the CoE Starter Kit part of your ALM.** The starter kit is deployed as a managed solution. Many organizations find it necessary to further customize the kit's components in order to meet their specific needs. It is therefor wise to build proper ALM in the form of a deployment pipeline around the kit. This means establishing environments for "CoE DEV", "CoE TEST", and "CoE PROD". The CoE Starter Kit solution should be deployed to each as a _managed_ solution. A "CoE Customizations" solution should then be established as _unmanaged_ in DEV; customizations to the starter kit should be made here. Those customizations should then be pushed as a _managed_ solution to TEST and then to PROD. It is feasible that the CoE solutions could be pushed to the organization's "Critical" PROD environment (see "[Environmental Architecture Model](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4b-Enterprise-Architecture#environments)") if a dedicated CoE PROD environment were not desired.
