@@ -70,6 +70,8 @@ A smaller number of individuals or teams each own one or more pillars, i.e. some
 
 When pillar by pillar ownership is not practical, each dimension is assigned out so that an individual or team might own just one dimension, or conversely might own multiple dimensions from several different pillars. This approach is most common in practice, requiring dimension-by-dimension assignment of responsibilities based on expertise, budget imperatives, or pre-existing roles. It’s important to sort this out and keep it current.
 
+_Note that the diagram below is illustrative only, and that each organization will want to delineate responsibilities in a way that makes sense given its own circumstances._
+
 ![Power Platform CoE alignment of responsibilities, Approach C](https://bn02pap001files.storage.live.com/y4mUrrxssLPpjolaOnXUkvZgeSFdxL3_Lv88XkBE5oI_fO2rllCiKys00RciMX1mvax5wmRnFWyuoANdlS_UA6dADyZdR6iLub7Nip5eoxZ4CF9bJLChO1e_qMQRDqE_AF-COXFPdiFEDSuOcsewiFpaOCyXOwQdofn33Z9FIj2VSmqa_5uoSXNT5f0ECAP7QWG?width=1024&height=465&cropmode=none)
 
 ## CoE Starter Kit
