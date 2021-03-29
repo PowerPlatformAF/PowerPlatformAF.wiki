@@ -42,11 +42,17 @@ Best practice that first emerged amongst many early adopter organizations, but w
 * Build durable partnerships through end-to-end engagement with business owners and the IT organization.
 * Create a high-performing, high-trust culture; the CoE will touch many areas of the organization and must be a trusted actor to drive adoption of new technology.
 
+### Alignment within the Organization
+
 Where this group lives on the organizational chart is to some extent a soft matter best left to the cultural characteristics of the larger organization itself. Some may find it fits naturally within an existing IT culture, while others may prefer to house the CoE somewhere within the “business” (e.g., inside of an operating unit or a business transformation/innovation/strategic initiatives group). In any case, this decision should be made early in the adoption, and the CoE must be empowered with authority to act on the platform’s behalf and a budget to support the adoption. 
 
 There is significant risk in combining the duties of the Power Platform CoE with those of the organization’s Microsoft 365 / Modern Workplace team. Often the divergent responsibilities of growing an application platform and supporting productivity functionality lead combined teams to perform poorly in one or both functions. Therefor the recommended best practice is to clearly divide responsibility here whilst creating the expectation that both teams will work together closely.
 
-The CoE's organization should be aligned closely with the Enterprise Management Maturity Model in order to ensure that responsibilities are clear and that each of the pillars is properly looked after. Most organizations follow one of three approaches to CoE organization and assignment of responsibilities.
+### Alignment of Responsibilities
+
+The CoE's organization should be aligned closely with the Enterprise Management Maturity Model in order to ensure that responsibilities are clear and that each of the pillars is properly looked after. Most organizations follow one of three approaches to CoE organization and assignment of responsibilities. 
+
+These approaches do not suggest that a single person will be doing all of the work to support and mature each dimension, rather that there are clear lines of responsibility and accountability within the CoE and broader IT organization. For example, "Tiered Support" concerns the ability of an IT help desk to resolve to Power Platform cases; these needs will most often be met through an existing help desk operation. Similarly, both "License Management" and "User Management" are likely already accounted for via existing employee on-boarding and group management policies, so it may be best to integrate Power Platform provisioning into that process. The provisioning and maintenance of "Environments" and "Data Loss Prevention" policies may be best carried out by an existing cloud infrastructure team. These considerations are highly specific to each individual organization, so we'll not further belabor them here.
 
 **Approach A:** Assign a different yet specific person (or team, in larger organizations) responsibility for each pillar, i.e. a single person "owns" Platform Management, another Enterprise Architecture, etc. This is an ideal and tidy arrangement, but is often impractical due to budget constraints or pre-existing organizational dynamics.
 
