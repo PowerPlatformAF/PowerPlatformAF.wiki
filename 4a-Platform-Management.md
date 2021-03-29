@@ -54,7 +54,9 @@ The CoE's organization should be aligned closely with the Enterprise Management 
 
 These approaches do not suggest that a single person will be doing all of the work to support and mature each dimension, rather that there are clear lines of responsibility and accountability within the CoE and broader IT organization. For example, "Tiered Support" concerns the ability of an IT help desk to resolve to Power Platform cases; these needs will most often be met through an existing help desk operation. Similarly, both "License Management" and "User Management" are likely already accounted for via existing employee on-boarding and group management policies, so it may be best to integrate Power Platform provisioning into that process. The provisioning and maintenance of "Environments" and "Data Loss Prevention" policies may be best carried out by an existing cloud infrastructure team. These considerations are highly specific to each individual organization, so we'll not further belabor them here.
 
-**Approach A:** Assign a different yet specific person (or team, in larger organizations) responsibility for each pillar, i.e. a single person "owns" Platform Management, another Enterprise Architecture, etc. This is an ideal and tidy arrangement, but is often impractical due to budget constraints or pre-existing organizational dynamics.
+#### Approach A
+
+Assign a different yet specific person (or team, in larger organizations) responsibility for each pillar, i.e. a single person "owns" Platform Management, another Enterprise Architecture, etc. This is an ideal and tidy arrangement, but is often impractical due to budget constraints or pre-existing organizational dynamics.
 
 ![Power Platform CoE alignment of responsibilities, Approach A](https://bn02pap001files.storage.live.com/y4mzV7CgUOa58dsnSVIrpgmUuEHv4Tsqwra3novHoFlD3wfETMhHsCufZ6FAy1xV_UePeH7hcYuqculi28JevzLBPPZXCIaj1QIKYVf7sUKPfaS9lyX6HxvteVMng-hoDpOlkCnVOYtQ0ewzqpbPrJjyTI2IaKhfazRJKJsxGZSUf_cpJS99PCZe-_Gp8p0efOA?width=1024&height=465&cropmode=none)
 
