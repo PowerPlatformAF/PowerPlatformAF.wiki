@@ -64,6 +64,8 @@ Assign a different yet specific person (or team, in larger organizations) respon
 
 A smaller number of individuals or teams each own one or more pillars, i.e. someone owns Platform Management, someone else owns both Enterprise Architecture and Application Lifecycle Management, etc.
 
+_Note that the diagram below is illustrative only, and that each organization will want to delineate responsibilities in a way that makes sense given its own circumstances._
+
 ![Power Platform CoE alignment of responsibilities, Approach B](https://bn02pap001files.storage.live.com/y4mp_wg8C6xZpXSV6lcEFyHLeAIen631btdgzIS9-PXWYzM0KbL3sAWRhZfiqOE6k1YjrVTKT18YwwgQ3zatRdURlyCLbgYAgA0tSjwsjZt14ePMXEH1kralaf1xFFIi9RKyjVDfCS5u54HkkIGxYmDeC50ksio03cwQ-3IFfJyLTJRxXnudEqBWFlmoqK_9e75?width=1024&height=465&cropmode=none)
 
 #### Approach C: Individual Dimension Responsibility
