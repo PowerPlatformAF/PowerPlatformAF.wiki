@@ -60,13 +60,13 @@ Assign a different yet specific person (or team, in larger organizations) respon
 
 ![Power Platform CoE alignment of responsibilities, Approach A](https://bn02pap001files.storage.live.com/y4mzV7CgUOa58dsnSVIrpgmUuEHv4Tsqwra3novHoFlD3wfETMhHsCufZ6FAy1xV_UePeH7hcYuqculi28JevzLBPPZXCIaj1QIKYVf7sUKPfaS9lyX6HxvteVMng-hoDpOlkCnVOYtQ0ewzqpbPrJjyTI2IaKhfazRJKJsxGZSUf_cpJS99PCZe-_Gp8p0efOA?width=1024&height=465&cropmode=none)
 
-### Approach B: Combined Pillar Responsibility 
+#### Approach B: Combined Pillar Responsibility 
 
 A smaller number of individuals or teams each own one or more pillars, i.e. someone owns Platform Management, someone else owns both Enterprise Architecture and Application Lifecycle Management, etc.
 
 ![Power Platform CoE alignment of responsibilities, Approach B](https://bn02pap001files.storage.live.com/y4mp_wg8C6xZpXSV6lcEFyHLeAIen631btdgzIS9-PXWYzM0KbL3sAWRhZfiqOE6k1YjrVTKT18YwwgQ3zatRdURlyCLbgYAgA0tSjwsjZt14ePMXEH1kralaf1xFFIi9RKyjVDfCS5u54HkkIGxYmDeC50ksio03cwQ-3IFfJyLTJRxXnudEqBWFlmoqK_9e75?width=1024&height=465&cropmode=none)
 
-### Approach C: Individual Dimension Responsibility
+#### Approach C: Individual Dimension Responsibility
 
 When pillar by pillar ownership is not practical, each dimension is assigned out so that an individual or team might own just one dimension, or conversely might own multiple dimensions from several different pillars. This approach is most common in practice, requiring dimension-by-dimension assignment of responsibilities based on expertise, budget imperatives, or pre-existing roles. It’s important to sort this out and keep it current.
 
