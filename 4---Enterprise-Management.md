@@ -6,7 +6,7 @@ Earlier we said that enterprise management is about establishing guard rails for
 
 So, what are those guard rails? The framework recommends five big categories--we call them "pillars"--each with a set of "dimensions" beneath them that need to be accounted for when implementing and maintaining enterprise management of the Power Platform. The five pillars and their 22 component dimensions are shown in the diagram below.
 
-![Pillars of Enterprise Management for Power Platform](https://bn02pap001files.storage.live.com/y4maylUM9-4J37HH1si_zr41ymI-5tQRcKSpw9z4IpIpWKN-n-4wGvO4nzSPTH73WDV3eFj6Bmrul7bxsDqr0VRC4EKmWW3O9egeRSFK6ygbiw9IQd1QKpPSRz8kn6pWWAFk5Tl5hAMejI7yC9bsiKHTeBMUE0JdtlLWQuijrzDaAzxvbFqvAus9LAjliXuhO8T?width=1024&height=254&cropmode=none)
+![Pillars of Enterprise Management for Power Platform](https://bn02pap001files.storage.live.com/y4mTzGtA5Q3M6qYaTe1w7zNaQ826amFRt2wzJ7K7W-Qb6x3tkkDbTKkeRPBuo5hlXqYNxpiyf2wKiP9WvYPiwAU9BSLffn40T84aL4raQuL5FxWBWYOiR3_twTgFZLQ_KV6D6mzaIu7WCjvTQf3ZnvvtUQAwT8EeAIymIVcWhP4ru4im8Lk0uD_ghR6KaXNhNCr?width=2996&height=750&cropmode=none)
 
 Microsoft partner companies and consultancies will often have developed specific approaches--"playbooks", we call them--to adopting and scaling Power Platform. So, if you're working with a partner, we recommend that you expect them to have experience using these best practice enterprise management dimensions whilst having also built their specific playbook around them.
 
