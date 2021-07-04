@@ -20,23 +20,23 @@ Note also that C-Frame provides a structured, proven way to satisfy project mana
 
 Projects are comprised of several child components:
 
-**Project Members** form the team possessing the necessary experience and skillsets to develop the solution (e.g. solution architect, developer(s), etc.). We’ll cover these roles in a bit of depth below. 
+* **Project Members** form the team possessing the necessary experience and skillsets to develop the solution (e.g. solution architect, developer(s), etc.). We’ll cover these roles in a bit of depth in the sub-sections that follow. 
 
-**Deliverables** are features or functionality that the team will deliver as they develop the solution. Deliverables will most often take the form of apps (or features within apps), automation components, business intelligence or data visualization components, chatbots, data integration components, etc. They might also include documentation or other artifacts that must be produced. Deliverables are “what” we are producing. 
+* **Project Activities** are the buckets of tasks that will be undertaken in order to produce each deliverable individually and the overall solution as a whole. They are “how” we are producing, or put another way, they are to solution development what the dimensions are to enterprise management (discussed elsewhere in the Power Platform Adoption Framework). We’ll cover each of the solution development project activities in depth the sub-sections that follow.
 
-**Project Activities** are the buckets of tasks that will be undertaken in order to produce each deliverable individually and the overall solution as a whole. They are “how” we are producing, or put another way, they are to solution development what the dimensions are to enterprise management (discussed elsewhere in the Power Platform Adoption Framework). We’ll cover each of the solution development project activities in depth below.  
+* **Deliverables** are features or functionality that the team will deliver as they develop the solution. Deliverables will most often take the form of apps (or features within apps), automation components, business intelligence or data visualization components, chatbots, data integration components, etc. They might also include documentation or other artifacts that must be produced. Deliverables are “what” we are producing. 
 
-**Work Items** are the task-level chunks of work into which deliverables and project activities are broken down. They are where deliverables and project activities intersect. So, for example, at the intersection of the deliverable for a “Skills Bank” app and the “Solution Data Model” project activity we might have a work item to “Create a table called ‘Skill’”.
+* **Work Items** are the task-level chunks of work into which deliverables and project activities are broken down. They are where deliverables and project activities intersect. So, for example, at the intersection of the deliverable for a “Skills Bank” app and the “Solution Data Model” project activity we might have a work item to “Create a table called ‘Skill’”.
 
-**Sprints** are the time-bound development periods—generally lasting two weeks each—in which work items are assigned out to project members and scheduled for work. We’re pretty committed to Agile development best practices, so we’ll leave further discussion of sprints to the agile experts and not cover them here. 
+* **Sprints** are the time-bound development periods—generally lasting two weeks each—in which work items are assigned out to project members and scheduled for work. We’re pretty committed to Agile development best practices, so we’ll leave further discussion of sprints to the agile experts and not cover them here. 
 
-**Packages** are buckets of work items that get delivered as a block. For example, a specific version of a solution might be a package that includes a number of completed work items to be deployed together.
+* **Packages** are buckets of work items that get delivered as a block. For example, a specific version of a solution might be a package that includes a number of completed work items to be deployed together.
 
 ## Project Members
 
 We size our teams to suit the needs of the organization we’re serving. We’ve learned over time that the model below is a good fit for Power Platform.
 
-**Solution Architect (SA)**
+* **Solution Architect (SA)**
 The SA serves as the development effort’s technical leader overseeing solution design and development, facilitating co-design sessions with business stakeholders and end-users, provides technical leadership to the development team, and offers both technical and strategic guidance to business leadership and technical teams. Typical efforts require 50% to 75% of the SA’s time (so 20-30 hours in an average week) from start to finish. This commitment could be lower or higher depending on technical and functional complexity, and in more complex cases it may make sense to break out technical leadership to a “Technical Architect” (TA) whilst retaining the SA’s responsibilities for business function leadership, facilitation, etc.
 
 **Lead Power Platform Developer (Dev Lead)**
