@@ -64,7 +64,7 @@ Project activities will consume the bulk of our discussion here because they are
 
 They’re intended to be a guide, not a ritualistic set of “must-dos”. Like the enterprise management dimensions discussed elsewhere in the Power Platform Adoption Framework, there may be times when an activity doesn’t make sense in a particular effort, and there likewise may be times when additional activities should be added to an effort. Stay flexible, but be disciplined in what you do and in what you choose not to do.
 
-Broadly speaking, project activities can be thought of in one of four “buckets”. We resist calling them “phases” because we want to encourage a more agile approach. That said, the buckets do happen in a somewhat linear order (e.g. you can’t go to production until you’ve accounted for enterprise management), so if phases fit within your organization’s model, feel free to plan your activities as such.
+Broadly speaking, project activities can be thought of in one of five “buckets”. We resist calling them “phases” because we want to encourage a more agile approach. That said, the buckets do happen in a somewhat linear order (e.g. you can’t go to production until you’ve accounted for enterprise management), so if phases fit within your organization’s model, feel free to plan your activities as such.
 
 * Getting Started
 * Solution Development
