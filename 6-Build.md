@@ -168,7 +168,7 @@ We recommend that organizations complete their own internal IT security processe
 
 **Platform Security**
 
-**Data Loss Prevention (DLP) **
+**Data Loss Prevention (DLP)**
 
 Mature organizations will have implemented DLP policies in each of their Power Platform environments. The activity here from a solution development perspective is to ensure that (1) a DLP policy of some kind has been applied to the environments to which this solution will be deployed, and (2) the DLP policies—particularly if they are pre-existing—do not restrict any data connectors that your solution will require. Work with your CoE team to enact required DLP changes before deploying your solution for production use.
 
