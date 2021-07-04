@@ -39,16 +39,25 @@ We size our teams to suit the needs of the organization we’re serving. We’ve
 * **Solution Architect (SA)**
 The SA serves as the development effort’s technical leader overseeing solution design and development, facilitating co-design sessions with business stakeholders and end-users, provides technical leadership to the development team, and offers both technical and strategic guidance to business leadership and technical teams. Typical efforts require 50% to 75% of the SA’s time (so 20-30 hours in an average week) from start to finish. This commitment could be lower or higher depending on technical and functional complexity, and in more complex cases it may make sense to break out technical leadership to a “Technical Architect” (TA) whilst retaining the SA’s responsibilities for business function leadership, facilitation, etc.
 
-**Lead Power Platform Developer (Dev Lead)**
+* **Lead Power Platform Developer (Dev Lead)**
 The Dev Lead serves as the effort’s principal “hands on keyboard” developer leading solution development based on the SA’s established design and patterns. Dev Leads are often responsible for DevOps and ALM, coaching and quality control for the efforts  of other developers, and is directly developing the most complex functionality him or herself. Typical efforts require 50% to 100% of the Dev Lead’s time (so 20-40 hours in an average week) from start to finish. This commitment could be lower or higher depending on technical and functional complexity, and in more complex cases it may make sense to share Dev Lead responsibilities amongst several qualified individuals (e.g. breaking out responsibility for DevOps and ALM).
 
-Power Platform Developers (at least 100% time)
+* **Power Platform Developers**
 Developers possess experience in the platform services to be utilized in the solution (e.g. Dataverse, model or canvas Power Apps, Power Automate RPA, Power BI, etc.) in order to build the solution. Developers are assigned work items or responsibility for entire project activities or deliverables in order to progress development forward. Typical efforts require 100% of a developer's time (so ~40 hours in an average week) from start to finish. This commitment could be lower or higher depending on technical and functional complexity, and in cases where multiple Power Platform (or other cloud services) are used, it may make sense to share develper responsibilities amongst several qualified individuals (e.g. one person developing a canvas app and another developing Power BI components). This division of labor may result in developers with specific skills requiring less than 100% of their working time, which is fine. Remember that Power Platform is a complex, principal platform in the Microsoft Cloud, so it is unreasonable to expect a single developer to know everything.
 
-Power Platform Test Engineer (at least 50% time)Builds and executes solution testing using automation, the Power Apps Test Studio, and Power Apps Testing Framework where possible.
-User Experience Specialist (as needed)
+* **Power Platform Test Engineer**
+Test engineers work alongside the developers, building and executing solution testing using automation, the Power Apps Test Studio, and Power Apps Testing Framework where possible.We have found that 50% of a Test Engineer's time (so ~20 hours in an average week) is appropriate in a typical scenario involving (say) time for 50% SA, 100% Dev Lead, and 100% Developer (as described above.
 
-Typical 6-month engagement to be sized up or down based on specific need:
+It is also beneficial to involve project members with the following skillsets, particularly in development efforts moving up the criticality scale:
+
+* **User Experience Specialist (UX)**
+UX Specialists are experts in user research, design thinking, and in the creation of actual user experiences to be used in the solution. Note that this expertise will often be spread between several members (e.g. those skilled in user research and those skilled in UX development).
+
+* **Data Integration Specialists**
+These developers are skilled in building data integrations with more sophisticated or legacy systems such that the Power Platform solution is able to exchange data with third party systems, particularly in cases where the third party system is not easily supported by Power Platform native data integration services (e.g. Dataflows).
+
+* **Azure Cloud Specialists**
+This applies to a broad range of technical specialty outside of Power Platform but inside of the broader Microsoft cloud, e.g. Azure and Microsoft 365 services. A decision should be taken when assembling the project members as to whether additional expertise outside of Power Platform will be required.
 
 ## Project Activities
 Project activities will consume the bulk of our discussion here because they are the real substance of the C-Frame approach. Together they form the comprehensive list of what must be undertaken in order to get a development effort from concept to completion. 
@@ -65,7 +74,7 @@ Broadly speaking, project activities can be thought of in one of four “buckets
 ### Getting Started
 The activities discussed below lay the foundation for a successful development effort. Put a bit of time into doing them correctly up front, before you get started. In many cases you can get all of this done in your “Sprint 0”, that is to say within the first 1-2 weeks of your development project.
 
-**Solution Co-Design**
+* **Solution Co-Design**
 In the “old days” of software development we’d often avoid designing solutions with users and stakeholders in the room, so as to not over-promise. Those days are over. Now we avoid designing solutions without our users and stakeholders in the room. One of our first (and ongoing) activities must be assembling those who best know the given business activities to co-design (emphasis on “co”) your solution from the data model up. It’s important to start with the data model because so much of the power underpinning the ultimate solution comes from Dataverse. So, begin with data and connect it to your users, rather than beginning with the push button “app” experience and hoping that the data will fall into place. Your initial solution co-design session should produce a design (preferably in the form of an entity relationship diagram or “ERD” with copious notes) sufficient to start development.
 
 **Process Analysis**
