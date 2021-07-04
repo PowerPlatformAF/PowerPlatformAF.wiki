@@ -72,6 +72,10 @@ Broadly speaking, project activities can be thought of in one of five “buckets
 * Enterprise Management
 * Production
 
+The diagram below illustrates the project activities in the context of the overall solution development effort.
+
+![Solution Development for Power Platform](https://bn02pap001files.storage.live.com/y4mhw9AzqxNdyxMQpnpBV8zcJFVM2xUePoJOWcf68yPgThKgkymcrSsVivGtUlwTdZNZRw0ttqCsbwIMGdKJkr5hSxeNiMxgETqupZJp9mrxA6hjq0IHnPmwrSfWDdKRG2khSmkIiBRI1BE4gpXpkP5MvcIxTGu-AhnrAzQQN-UlfXjOO2BUZTUBekxzUDRFL5V?width=2554&height=1388&cropmode=none)
+
 ### Getting Started
 The activities discussed below lay the foundation for a successful development effort. Put a bit of time into doing them correctly up front, before you get started. In many cases you can get all of this done in your “Sprint 0”, that is to say within the first 1-2 weeks of your development project.
 
