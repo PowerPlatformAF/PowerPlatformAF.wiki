@@ -68,6 +68,7 @@ Broadly speaking, project activities can be thought of in one of four “buckets
 
 * Getting Started
 * Solution Development
+* User Engagement
 * Enterprise Management
 * Production
 
@@ -135,8 +136,7 @@ It’s an immovable law of the universe that most development teams hate documen
 
 We’ll add also that some solutions may carry requirements for training documentation. This is a discipline unto itself that we’ll not dig into here, but that type of documentation would be covered by this activity as well, where needed.
 
-**User Engagement**
-
+### User Engagement**
 These activities discussed below relate to how we engage users throughout the development process. We recommend you undertake them often, alongside your custom development activities.
 
 **Demos**
