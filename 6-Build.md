@@ -75,6 +75,7 @@ Broadly speaking, project activities can be thought of in one of four “buckets
 The activities discussed below lay the foundation for a successful development effort. Put a bit of time into doing them correctly up front, before you get started. In many cases you can get all of this done in your “Sprint 0”, that is to say within the first 1-2 weeks of your development project.
 
 * **Solution Co-Design**
+
 In the “old days” of software development we’d often avoid designing solutions with users and stakeholders in the room, so as to not over-promise. Those days are over. Now we avoid designing solutions without our users and stakeholders in the room. One of our first (and ongoing) activities must be assembling those who best know the given business activities to co-design (emphasis on “co”) your solution from the data model up. It’s important to start with the data model because so much of the power underpinning the ultimate solution comes from Dataverse. So, begin with data and connect it to your users, rather than beginning with the push button “app” experience and hoping that the data will fall into place. Your initial solution co-design session should produce a design (preferably in the form of an entity relationship diagram or “ERD” with copious notes) sufficient to start development.
 
 **Process Analysis**
