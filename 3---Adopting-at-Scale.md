@@ -23,6 +23,12 @@ We begin our adoption with our Landing Zone, which previous versions of the fram
 
 **Business Use Case Envisioning** is best conducted as facilitated sessions with business stakeholders and owners of business challenges that may be met with Power Platform enabled solutions. The goal is to identify and prioritize our initial workload roadmap that will drive business value on the platform. This envisioning prior to identifying and building the first proof(s) of value allows for early efforts to be focused on the most productive development efforts. Many organizations carry out workshops that show the "art of the possible" and highlight the platform's capabilities in real-life scenarios before moving to a proof of value. This helps to identify an appropriate business scenario for the quick start solution build.
 
+***
+
+**Workloads** are the comprehensive things we migrate to or build anew on the platform. The framework really seeks to avoid overusing the word "app" for a few reasons. First, Power Platform is about so much more than just "apps" (see above). Second, new technology and better ways of doing things mean that we may not find a 1:1 match between the solution we had and the solution we're now building on the platform. For example, in the past you may have crammed five different (mostly) unrelated use cases into the same Access database or SharePoint app because there wasn't a practical way to share data between them. But now, with Power Platform, we can migrate that data into Dataverse and create five purpose-built apps atop it. We can also automate some of the manual effort previously involved in those use cases, and visualize that data in Power BI. Power Platform is more than building apps... it's about building entire "workloads".
+
+***
+
 **Power Platform Adoption Plan** is the output of our enterprise management planning and envisioning, a written and agreed upon plan to guide our upcoming work in enterprise management, business value, and solution development. Here, it’s best to think about a year into the future. In other words, what do we need to do to build or migrate workloads, roadmap future workloads, and mature our enterprise management and governance of the platform over the next twelve months?
 
 **Establish the Landing Zone** includes the technical effort to build the minimally required platform management, enterprise architecture, ALM, security, and user empowerment that we defined during our enterprise management planning and articulated in the form of our Power Platform Adoption Plan.
@@ -54,22 +60,3 @@ Assess candidate workloads to maintain a roadmap for solution development.
 Design, build, and launch new apps, BI components, chatbots, and automation.
 
 **Solution Development** focuses on designing, building, and launching new workloads onto the platform as components in Power Apps, Power BI, Power Automate, Power Virtual Agents, and (where appropriate) Dataverse. Avoid falling into the trap of thinking Power Platform just about a single capability (e.g. "building canvas apps in Power Apps"). Rather, when we build, we're knitting together myriad capabilities into comprehensive solutions. "Build" is about creating apps, BI components, flows, bots, AI models, PCF components, dataflows or custom connectors / integrations where necessary, and even apps for use inside of Microsoft Teams (and probably lot more).
-
-***
-
-**Workloads** are the comprehensive things we migrate to or build anew on the platform. The framework really seeks to avoid overusing the word "app" for a few reasons. First, Power Platform is about so much more than just "apps" (see above). Second, new technology and better ways of doing things mean that we may not find a 1:1 match between the solution we had and the solution we're now building on the platform. For example, in the past you may have crammed five different (mostly) unrelated use cases into the same Access database or SharePoint app because there wasn't a practical way to share data between them. But now, with Power Platform, we can migrate that data into Dataverse and create five purpose-built apps atop it. We can also automate some of the manual effort previously involved in those use cases, and visualize that data in Power BI. Power Platform is more than building apps... it's about building entire "workloads".
-
-***
-
-# Going through a Phase
-
-It’s useful to think about the timeline and the lifecycle for Power Platform adoption as a series of three phases.
-
-![Phases of the Power Platform Adoption Framework](https://bn02pap001files.storage.live.com/y4mRJ9Mp64yCe4eCEE2-p_RFZY7dP-B1HUQQBfTxHupLnuu0qjKfiRoAqIoNF3S659htl-YwjtIAF41ZHtUnUsGAAiFmuahg-BhnOVWntQBE7iRw5Ht7as0q7dw6sMh5B3KJpnVGUGIikdZdkU1s-VmgpMiZiPNLlITNFBV4AkB7efr_NO0jsG34Z3cQOfhFNje?width=1024&height=427&cropmode=none)
-
-**Quick Start.** We covered the Quick Start in more depth in a previous section, but suffice it to say, this is the quick start on the platform, where the goal is to get to value and plan for the future in a time-boxed period of about one to two months. The Power Platform Adoption Framework begins here.
-
-**Agile Design-Build.** Work on the three tracks takes place in an agile fashion, which makes the Agile Design-Build phase different from Quick Start as it is ongoing throughout the life of the platform inside the organization. We consistently build new capabilities in the form of PowerApps, Power BI visualizations, and automation in Power Automate (Build). We are always laying out the roadmap for candidate workloads for build out and automation on the platform (Roadmap). We continue
-to build and nurture the management of the platform at an enterprise level (Enterprise Management), either in terms of incorporating advances in the technology or in nurturing the user community and citizen developers within the organization.
-
-**Transition.** When an app, visualization, or automation component is ready for deployment to production and general use within the organization, it’s important to transition that workload out of its design-build development and into its long-term home. Many IT organizations refer to this as “Operations and Maintenance” (O&M), though regardless of the naming, the idea is that apps transition from a mode where they are actively built to a mode where they are actively supported for end users. This includes what we traditionally think of as “GoLive” or “cutover”, but also includes post-GoLive support, tuning and optimization, and--importantly--the answer to the ever-persistent question in software: “Who does the user call if this thing breaks in the middle of the night?”
