@@ -2,27 +2,21 @@ We can’t truly embrace what we don’t understand. Having a _common_ understan
 
 # Power Platform Basics
 
-![Microsoft Power Platform](https://tms3pq.bn.files.1drv.com/y4myXPHJONcCZpelWrVkBTgHlZxH-22r0tnNyd0yp1JoQs2LuSm2Si7R9y-lKk8QM6JOxIbTpkWBuA4unpLMvByXj6L1wpGJ9dJTfXujnKF7KLoyJnGTqI8yORzRxXz1cwcqd4ojouw_I87x0o3lhNmcXQLF3AqQqksGjtkHIVCK3xoDdHc1yZ4XYxgjDWKuEZ2cdUgj6CwP9z2d5l4DEhozw?width=1024&height=540&cropmode=none)
+The diagram below depicts Power Platform within the Microsoft ecosystem, beginning with the **Data Layer** (bottom), the **Extensibility Layer** (middle), and the **Product Layer** (top).
 
-Let’s start with the “app”. We find that’s what many people think of when they think of this technology, so we’ll begin there. These are Power Apps! Find them peeking out of the purple box in the diagram above. Full-time Power Platform developers and citizen developers alike use Power Apps to build applications that run natively in mobile, web, and desktop environments across any popular combination of devices and operating systems.
+![Microsoft Power Platform](https://bn02pap001files.storage.live.com/y4m_wX161aJLYqI20_jx6fUnuroB3dDOvNYUCzFij8Df20O1E0heinG5vfcSoJmyUnTXQjVD9XPByXrL4utHxlycCB5cEAlh5NlXMCTDL_bB1TSKtNe6TRo9stUhpG6pgFjs5sAuXZN5-8BtH_ADFU7k7meUkAMUsgh5JnZaqun1PXzP1E4QJGHHqdH_X3ftwP0?width=2482&height=1400&cropmode=none)
 
-There are three flavors of Power Apps:
-* **Custom mobile and web apps** are built specifically for your organization by some combination of in-house Power Platform and citizen developers, or with Microsoft partners.
-* **Mission-focused COTS apps** (Commercial Off The Shelf), also known as “ISV Apps”, are built by Microsoft partners to meet specific yet common use cases. They run on the platform and are often made available in AppSource (think the app store for Power Platform).
-* **Dynamics 365 (D365)** is Microsoft’s suite of large business applications that meet common requirements such as customer relationship management (CRM), marketing automation, field service, and more. You can think of D365 as a suite of big Power Apps.
+There are five primary means of storing data for use in Power Platform.
 
-Let's also take a moment to discuss AI Builder. While not an app type itself, the AI models we create with this toolset allow us to build a variety of predictive and automated activities directly into our Power Apps. Among them:
+* **Data Connectors**. Approximately 400 data connectors are available out of the box, allowing Power Platform services to connect to both Microsoft and third-party data services. The idea here is that a connector is built once to allow—say—a mobile application to connect to the API of a third-party data source, and that connector can then be quickly snapped into the app without the need for writing additional code.
 
-* Form Processing, which allows us to read and save information from standard documents
-* Object Detection, which recognizes and counts things in images
-* Prediction as to whether something will happen (based on data, of course!)
-* Text Classification by meaning so that text is easier to analyze
+* **SharePoint** (and Microsoft Lists). For less complex data storage needs, data may be stored within a SharePoint list or the recently released Microsoft Lists product, and then accessed via solutions built-in Power Platform.
 
-Power Virtual Agents, similarly, applies AI and automation in allowing us to create virtual agents--chatbots--in a no-code fashion similar to what we've come to expect elsewhere on the platform. These virtual agents allow organizations to automate elements of their engagement with customers (externally) and employees (internally). Experienced developers are able to extend Power Virtual Agents via the Azure Bot Framework. 
+* **Dataverse for Teams**. This technology provides a user-friendly relational data source upon which applications may be built directly within Microsoft Teams. It is the ideal data service for team and business group productivity applications that do not require the more full-featured Common Data Service (CDS).
 
-Each of these capabilities sit atop Microsoft Dataverse (formerly the "Common Data Service" or "CDS"). If you’re familiar with XRM, or the underlying database in recent versions of Dynamics 365, then you already know Dataverse. Otherwise, what’s important to know here is that all of the data from all of the apps installed in an environment lives in Dataverse.
+* **Dataverse**. Power Platform’s “native” data source, we think of Dataverse not just as a data “source”, but as a fully-featured service for relational data while enabling extensive capabilities such as mobile offline access, the common data model (CDM), business process logic and calculations, data management tools (e.g., integration with external sources, export service, export to Azure Data Lake, API access, etc.), security controls (e.g. roles, field level, teams and business units, auditing, hierarchical, sharing, etc.), application lifecycle management (ALM), and a vast ecosystem of third-party tooling and COTS applications. Put another way, Dataverse is the single source of truth for the data you use in your apps. Take geographic locations, for example. We often have a need to reference a physical place across many of our apps. But creating a different dataset of physical places living inside of a single app means that we often create different ways of representing or naming the same place. The United Kingdom or UK? West Virginia or WV? Or W.Va.? Kiev or Kyiv? With Dataverse, we create the data set once, and then make that data available across apps. Repeat the same trick with your employees, customers, products, and more. We create a single source of truth by separating the data source (Dataverse) and then building the transactional layer with which users interact (Power Apps) on top. Then we can secure it and automate its powerful built-in tools resident inside of Dataverse.
 
-Put another way, Dataverse is the single source of truth for the data you use in your apps. Take geographic locations, for example. We often have a need to reference a physical place across many of our apps. But creating a different dataset of physical places living inside of a single app means that we often create different ways of representing or naming the same place. The United Kingdom or UK? West Virginia or WV? Or W.Va.? Kiev or Kyiv? With Dataverse, we create the data set once, and then make that data available across apps. Repeat the same trick with your employees, customers, products, and more. We create a single source of truth by separating the data source (Dataverse) and then building the transactional layer with which users interact (Power Apps) on top. Then we can secure it and automate its powerful built-in tools resident inside of Dataverse.
+* **Azure SQL**. Power Platform solutions may be built directly atop data living in Microsoft Azure, thus providing a low-code approach to developing applications using data traditionally accessible only by custom-developed software.
 
 ***
 
@@ -30,11 +24,19 @@ Put another way, Dataverse is the single source of truth for the data you use in
 
 ***
 
-Then we point Power BI at it. Power Platform’s answer to rich, visually compelling data visualization and business intelligence, Power BI consume all of the data stored in Dataverse and then integrates with data found across hundreds of third-party services via out of the box (or custom, if you need) connectors. The result is charts, dashboards, and other visualizations that are as aesthetically stunning as they are rich in content.
+Power Platform itself provides four core toolsets for low-code solution development. These tools are used by both citizen developers (i.e., those who develop low-code productivity solutions to enable their primary job function) and Power Platform developers (i.e., full-time, professional software developers) to create a wide range of solutions from personal productivity through those critical to the functioning of the enterprise.
 
-Those data connectors plug seamlessly back into Power Apps. This means we can easily and quickly mash up third-party data found anywhere from Facebook to Salesforce and beyond in both our visualization layer (Power BI) and our transactional layer (Power Apps).
+* **Power Apps** allow for the rapid development of incredible mobile and web applications. Our diagram depicts these as “canvas apps,” “model-driven and portal apps,” and AI Builder (low-code AI tools) because the canvas apps may be built atop any of the data sources shown, while model, portal, and AI builder are dependent on Dataverse.
 
-Finally, Microsoft Power Automate serves as the connective thread that automates and drives business process throughout the platform and in integration with Office 365 and those hundreds of other data connectors.
+* **Power Automate** enables business process automation, robotic process automation (RPA), and the automation of actions within Power Apps (and across much of the rest of the Microsoft stack).
+
+* **Power Virtual Agents** provide a low-code capability for developing chatbots through which employees and customers may engage conversationally with your business data.
+
+* **Power BI** is the industry-leading business intelligence and data visualization engine. It is widely deployed across the three Microsoft clouds and is native to Power Platform.
+
+Let's also take a moment to discuss AI Builder. While not a stand-alone Power Platform service itself, the AI models we create with this toolset allow us to build a variety of predictive and automated activities directly into our Power Apps. Examples include form processing (read and save information from standard documents), object detection (recognize and count things in images), prediction as to whether something will happen (based on data, of course), and text classification by meaning so that text is easier to analyze.
+
+Finally, the “Product Layer” of our diagram shows a range of cloud products built atop of or integrated with Power Platform. The capabilities contained within the Microsoft 365 and Azure clouds integrate seamlessly with Power Platform (Teams, SharePoint, Data Lake, etc.). Dynamics 365 is a suite of Microsoft-built Power Apps designed to provide specific business functionality, such as sales automation or customer service. You need not deploy these applications to take advantage of the Return to the Workplace solution, or even to use the platform long-term, but they are there in the event you later wish to use the platform to meet those specific use cases.
 
 # Power Platform in Broader Context
 
