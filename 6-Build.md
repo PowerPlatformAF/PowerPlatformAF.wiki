@@ -165,6 +165,8 @@ We recommend that organizations complete their own internal IT security processe
 
 **Platform Security**
 
+Ensure that you have accounted for various security services that may enable or impede the functioning of your solution. Some of this will have been taken care of in the context of the “Authentication” activity, at least in organizations with a mature deployment of Azure Active Directory (AAD). Regardless, beyond the work of authentication, user administration, and license control it is important to ensure that you’ve accounted for users’ access to your target production environment, and that you’ve shared the appropriate apps with users and groups. This is ideally done using security roles and teams in Dataverse (itself a big advantage over developing with Dataverse rather than other data sources).
+
 **Data Loss Prevention (DLP)**
 
 Mature organizations will have implemented DLP policies in each of their Power Platform environments. The activity here from a solution development perspective is to ensure that (1) a DLP policy of some kind has been applied to the environments to which this solution will be deployed, and (2) the DLP policies—particularly if they are pre-existing—do not restrict any data connectors that your solution will require. Work with your CoE team to enact required DLP changes before deploying your solution for production use.
