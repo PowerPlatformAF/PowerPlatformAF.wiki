@@ -28,7 +28,7 @@ That said, the objective here is to establish mature tooling and business proces
 
 ## Road Mapping
 
-The maturity (e.g. unaware, disarray, reactive, strategic, evolutionary) of the organization in this "Road Mapping" dimension is determined by the extent to which ongoing roadmap management as described in the framework's "[Roadmap](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/5-Roadmap)" track is occurring. This dimension essentially assesses how well the organization is managing and progressing its roadmap, so refer to that section for guidance.
+The maturity (e.g. unaware, disarray, reactive, strategic, evolutionary) of the organization in this "Road Mapping" dimension is determined by the extent to which ongoing roadmap management as described in the framework's "[Business Value](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/5-Business-Value)" track is occurring. This dimension essentially assesses how well the organization is managing and progressing its roadmap, so refer to that section for guidance.
 
 ## CoE Establishment
 
