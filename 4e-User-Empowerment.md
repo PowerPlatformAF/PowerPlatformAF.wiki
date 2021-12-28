@@ -17,6 +17,16 @@ Adopting Power Platform necessitates that user support go far beyond help desk s
 
 ## Citizen Developers
 
+Citizen developers build components on Power Platform in service of their primary non-IT job function. They are not working on the platform or in IT full time. The applications they develop are generally characterized as:
+
+* Personal productivity
+* Team use
+* Specific to the citizen developer’s business function
+
+Citizen developers often come to the platform because there are power users or have experience in a combination of Excel, Access, SharePoint, and other similar third-party tools.
+
+The real dividing line here is the question of whether IT / software is the developer full time job. If it is not, that developer can generally be understood as “citizen developer”. Those whose full time job is in IT or software are not citizen developers.
+
 ## Community Nurturing
 
 When we talk about durable partnerships, we’re distinguishing between many traditional software development projects that often treated partnerships between business units in a purely transactional way, versus the importance of creating partnerships around Power Platform that transcend a single app development effort.
