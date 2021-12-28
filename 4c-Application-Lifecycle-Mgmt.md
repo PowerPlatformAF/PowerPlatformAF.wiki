@@ -15,6 +15,14 @@ Who develops new and migrates existing workloads on the platform, i.e., citizen 
 
 This section is a work in progress. We'd love for others to contribute content to it [via comments on this thread](https://github.com/PowerPlatformAF/PowerPlatformAF/issues/70).
 
+Past convention has been to categorize individuals creating functionality on Power Platform as either “citizen developers” or “pro developers”. While best practice is to embrace the citizen developer characterization, the adoption framework likewise recommends against the use of the pro developer characterization (citizen developers are “professionals” at what they do, too). “Power Platform developer” is the recommended characterization of those whose full-time job is to create functionality on the platform.
+
+“Power Platform developers” are those whose full time job focuses on creating functionality on the platform. They may have come from a citizen developer or from a software engineering background.
+
+The platform has become too large for any single person to reasonably possess expertise across the entire suite of technologies, so Power Platform developers possess specialized knowledge in some combination of the areas shown in the diagram below. They also possess varying degrees on a continuum of experience ranging from “junior” to “architect”.
+
+![Citizen Developers | Power Platform Developers](https://wss3pq.bn.files.1drv.com/y4mSKibciLODm_2bRMcKFnn72U8MtqCTd9nGcaIKaMVewmalhFLnApm2pyQuhl4UhYne9Sr_SBYgH_DI3r3rkWvlxN9eu_lQtWuDemJyedkR_i0yKmLwdVw9cL-szzrIx0TBb2_8eJY2WsoJJsexFLz6l4fsoEIHofLIpWlCciuVaPznBo6__xjJI6ynfNq0MjtWUzICGgI3L2BKm6F0m5FWA?width=1024&height=539&cropmode=none)
+
 ## Developer Standards
 
 This section is a work in progress. We'd love for others to contribute content to it [via comments on this thread](https://github.com/PowerPlatformAF/PowerPlatformAF/issues/71).
