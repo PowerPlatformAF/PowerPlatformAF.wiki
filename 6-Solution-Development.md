@@ -106,7 +106,7 @@ It is also beneficial to involve project members with the following skillsets, p
 
 * **Data Integration Specialists** are skilled in building data integrations with more sophisticated or legacy systems such that the Power Platform solution is able to exchange data with third party systems, particularly in cases where the third party system is not easily supported by Power Platform native data integration services (e.g. Dataflows).
 
-* **Azure Cloud Specialists** include a broad range of technical specialty outside of Power Platform but inside of the broader Microsoft cloud, e.g. Azure and Microsoft 365 services. A decision should be taken when assembling the project members as to whether additional expertise outside of Power Platform will be required.
+* **Azure and Microsoft 365 Cloud Specialists** include a broad range of technical specialty outside of Power Platform but inside of the broader Microsoft cloud, e.g. Azure and Microsoft 365 services. A decision should be taken when assembling the project members as to whether additional expertise outside of Power Platform will be required.
 
 ## Project Activities
 Project activities will consume the bulk of our discussion here because they are the real substance of the C-Frame approach. Together they form the comprehensive list of what must be undertaken in order to get a development effort from concept to completion. 
