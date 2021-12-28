@@ -2,7 +2,7 @@
 
 In this section we'll focus on best practices for scaling the "Build Track", your migration of legacy workloads and creation of entirely new solutions on Power Platform. The goal here is to work from your roadmap whilst absorbing new and unforeseen workloads into your solution development activities.
 
-# Solution Architecture
+# Real-World Examples
 
 _Note: Much this notional solution architecture first appeared in the blog essay "[The Cloud Application Platform Era is a seismic, generational transition for cloud technology](https://www.andrewdwelch.com/blog/cloud-application-platform)"_
 
@@ -28,7 +28,33 @@ _The entire goal of the modern data platform is to access the insights and decis
 
 In our scenario here, we’re running our trove of product, regulatory, industry, and customer data through Azure Synapse to generate insights to drive future product and product revisions, really closing the loop creating an ever-repeating loop where the efficiency gains we’ve realized around product product management and regulatory compliance are brought together with previously unrelated processes elsewhere in the business to create real value across the Cloud Application Platform.
 
-## Practical Examples
+## Human Resources (in the Public Sector and beyond)
+
+Let’s take on an example to which nearly everyone in the working world can relate, though in order to make it a bit more specific we’ll look through the lens of a public sector organization. Think a large civilian agency, military command, law enforcement agency, and both public sector and private organizations with big field workforces such as public works or transport operators.
+
+We’ll begin with applicants, people who are seeking a role within the organization. They could be external to the organization seeking to join for the first time, or internal to some other part of the organization looking to make a move (sometimes referred to as “in-service recruiting”). In our scenario, these jobs are published via an “Applicant Portal” built using Power Portals with secure access facilitated via Azure Active Directory B2C. Applicants use the portal to prepare a profile of their past experience, education, credentials, and any other data points the organization requires. They then browse available jobs and submit their information against those jobs. The process can be rather straightforward—the well worn job application trope—but the highly customizable Cloud Application Platform approach works particularly well here for organizations with unique needs such as those whose application processes involve atypical requirements such as medical and psychological screening, security constraints, financial history, or conflict-of-interest concerns.
+
+Applicant data is then spliced together with job posting and other HR data to be used by recruiters (and other HR personnel) responsible for sourcing, evaluating, hiring, and on-boarding applicants into the organization. In our diagram I’ve depicted two apps the recruiters might use, let’s say a tablet app when out and about at external events such as job fairs, as well as a browser-based application to be used back at their desk. These apps are responsive, so we can build for any form factor. The process should also be automated wherever possible, for example, a customized source-to-hire business process, or automation that eliminates the need for double entry by pushing applicants into the master HR database when hired (yes, even across security boundaries).
+
+Operational planners are plugged into the mix when the time comes to assign, equip, and deploy our people. Some of my favorite scenarios here include:
+
+* **Personnel status, also known as “burnout management”**: Compiling and reconciling data about work assignments, leave, medical, family concerns, time spent away from home, etc. in order to produce a picture of how stretched our workforce is, and in particular who amongst us needs a break. This data is normally siloed into separate systems, but by weaving together our HR and and operational data we can quickly make data-driven decisions about the condition of our workforce and our individual colleagues that would have never before been possible.
+
+* **Needle in a haystack**: Using competency data (e.g. skills, certifications, qualifications, languages, etc.) submitted during the applicant process and then added to throughout the employee’s life in the organization to find just the person we’re looking for in just the situation we’re facing. Finding, for example, the qualified boat driver with emergency medical experience who just so happens to possess native proficiency in the language spoken in the place we’re sending her. Or a climate scientist under the age of 40 who is psychologically fit to endure months of darkness (my team once deployed Microsoft Dynamics at the South Pole, so this scenario is one of my favorites).
+
+* **Exercise and deployment planning**: In really what is a combination of the scenarios above, we can combine our personnel status and our talent data to identify the right people for the right assignment in large-scale planning scenarios. We're no longer surprised when we encounter high operational tempo organizations that are still doing this in spreadsheets where a single move requires 60+ clicks of the mouse, because in reality almost everyone is still doing it that way for want of a better option.
+
+Most of these high operational tempo organizations have big work forces of what I’ll refer to as field personnel. They’re the cops, medics, bus drivers, pilots, crew, mechanics, soldiers, marines, sailers, airmen, coast guardsmen, etc. who get the job done. My dear friend and colleague Keith Whatling—who himself has spent a lot of time getting London bus service to the cloud—talks about “an app for Terry” (a friend of his from the busses), in other words, apps placed in the hands of “operators” that enable them to do their jobs. Our diagram depicts multiples of these to illustrate the near boundless possibilities from access to your own competency data and assignments to field safety checkins to maintenance checklists.
+
+Decision Makers are our final user persona. In our example here they are consuming real-time reporting via Power BI. To some extent this means consumption of the same data used by our operational planners above, though I’ve seen organizations reach a point of maturity where they star to throw away their slides. In a callback to our original premise, we grew accustomed during the Point Solution Era to executive briefings that took days to prepare for because data from disparate point solutions had to be manually reconciled into briefings that were instantly stale on delivery, whereas the Cloud Application Platform Era allows us to report on real-time data and answer many questions instantly. Fewer data calls. Less “I don’t know, but I’ll find out”. Better decisions made.
+
+The bottom third of our diagram integrates our hybrid HR and operational scenario with a variety of other workloads sitting atop and adjacent to the organization’s Cloud Application Platform.
+
+* Organizations operating call centers might do so via Dynamics 365 for Customer Service—which itself sits directly atop Dataverse as our “single source of truth” for data—or a third party solution. Case and incident management might inform our “burnout management” scenario, or might be enabled by our “needle in a haystack” scenario in cases where we need to quickly turn up with the right person for the job.
+
+* We’re using a combination of Event Grid, Azure Functions, API Management to orchestrate the integration of data with partner organizations, in this case with other (military) commands or sister agencies with overlapping jurisdiction, NATO partners (in the case of military cooperation), civilian agencies, and inter-agency reporting such as a real-time crime reporting database (in law enforcement scenarios), etc.
+
+* Many organizations—particularly in public sector—have requirements to integrate with Big HR say from a parent agency, ministry, or service, so the scenario here is doing so via Azure Data Factory as the primary integration service. The final node in our diagram shows a potential modernization path, wherein an organization that may have begun its transformation by relying on a legacy payroll solution has since modernized via Dynamics 365 for Finance.
 
 # C-Frame for Power Platform
 
