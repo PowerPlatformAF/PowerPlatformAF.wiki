@@ -62,7 +62,7 @@ Microsoft has addressed this topic with additional guidance in a blog post of 30
 
 ## Data Ecosystem
 
-_Note: [This model originally appeared in and is expanded on in further detail via a blog post by Andrew Welch](https://www.runwayview.com/blog/power-platform-data-platform-architecture)._
+_Note: Much this model first appeared in and is expanded upon in the blog essay "[Power Platform in a Modern Data Platform Architecture](https://www.andrewdwelch.com/blog/power-platform-data-platform-architecture)"_
 
 This is particularly important in complex data ecosystems common in large enterprises. Let's expand on the data ecosystem concept with a modern data platform architecture modeled as a loop or a cycle (rather than a linear flow), particularly when Power Platform solutions are leveraged to develop end-user solutions. These solutions are seamlessly integrated with the Microsoft Cloud and our modern data platform architecture.
 
