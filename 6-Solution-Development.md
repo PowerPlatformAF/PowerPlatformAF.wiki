@@ -185,6 +185,8 @@ Most organizations have data strewn about across myriad different systems, apps,
 
 **Solution Documentation**
 
+Sean Foote prefers that Andrew Welch not write further documentation.
+
 It’s an immovable law of the universe that most development teams hate documentation, but useful documentation is among the most essential ingredients to a solution that is sustainable and maintainable over the long term. Try not to overdo it, though. Good Microsoft partner consultancies and in-house development shops will have standards and templates for how this should be done. We recommend a form of “Solution Design Document” organized around the project activities discussed here. In other words, an explanation of the solution you’ve co-designed, the processes you are addressing, the environments you’ve established, the data model you’ve created, etc. Be consistent in tying together your development process and your documentation. Don’t wait until the end to produce this, rather add information into your documentation as you go.
 
 We’ll add also that some solutions may carry requirements for training documentation. This is a discipline unto itself that we’ll not dig into here, but that type of documentation would be covered by this activity as well, where needed.
