@@ -92,9 +92,9 @@ This second ecosystem map glosses over almost all technical details because the 
 
 Regardless, both of these ecosystem maps help us to connect vision and individual workloads in a way that hang together as “platform-first”, and they allow us to tell a story about where the organization is taking the technology long-term. Some nodes are more foundational to the others whilst some are less critical to the whole, a realization that in turn helps us to set priorities that move the proverbial ball in the direction of our strategic big picture.
 
-## Solution Co-Design and Proof of Concept (POC)
+## Solution Co-Design and POC
 
-I’m not going to linger here for long, but to point out that I hope the progression in our thinking and our action is becoming apparent. We began with vision before identifying and prioritizing our workloads—a specific roadmap of what we hope to achieve as we turn vision into reality—before assembling our biggest puzzle pieces into an ecosystem map helping us to understand how those discreet workloads will fit together into something greater than the sum of its parts. Co-designing and then building a POC allows us to evaluate a thin slice of this in action, and importantly, resolve some lingering questions around technical feasibility.
+I’m not going to linger here for long, but to point out that I hope the progression in our thinking and our action is becoming apparent. We began with vision before identifying and prioritizing our workloads—a specific roadmap of what we hope to achieve as we turn vision into reality—before assembling our biggest puzzle pieces into an ecosystem map helping us to understand how those discreet workloads will fit together into something greater than the sum of its parts. Co-designing and then building a proof of concept (POC) allows us to evaluate a thin slice of this in action, and importantly, resolve some lingering questions around technical feasibility.
 
 I’ve come to value two important characteristics of a successful POC:
 
