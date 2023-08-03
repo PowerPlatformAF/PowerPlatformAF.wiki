@@ -6,7 +6,7 @@ _The commonest thing in the world are people who have been taught more than they
 
 I have, for this reason, come to prefer frameworks and lenses—which to me imply context for independent thinking—over processes and heuristics. In other words, when it comes to strategic thinking, better that we seek methods of framing our thoughts rather than shortcuts to the answers themselves. So in this piece I have sought to offer practical approaches to injecting strategy into your organization’s Cloud journey, indeed, a selection of the same approaches I take with my clients, though admit that in so doing I may at times stray into process creation at the expense of gazing through a proper lens. This chapter is, as a consequence, somewhat a balancing act between the two.
 
-# A bit of context…
+# Strategic thinking for the Cloud
 
 A colleague recently asked me what I felt was the big Microsoft Cloud story of 2023. I laughed and asked, “Aside from AI?”, which—I should say for anyone living under a rock—has sucked all the attention away from seemingly everything else lately. He laughed and said, “Yeah, what’s the big idea that people aren’t yet talking about?”. I thought for a moment and answered that I see the mainstreaming of AI capabilities and another far more subtle story converging on the same conclusion.
 
@@ -19,6 +19,8 @@ Second, AI is yet another—albeit massive—brick in the wall of our collective
 Which brings me to that other, far more subtle story at play in the Microsoft Cloud right now, despite hearing so few people breath two words about it:
 
 **We’re moving from Governance to Strategy.**
+
+# From governance to strategy
 
 From circa 2018 to some time in the fairly recent past, governance was all people wanted to talk with me about. Previous editions of this very _Power Platform Adoption Framework_ were absolutely centered around governance, a legacy that is surely still noticeable even as we have increasingly balanced the framework's third edition with a focus on strategic approaches to Power Platform in the context of the Cloud writ large. Over time this became a particular obsession for the Power Platform community where governance—or the risk of a lack thereof—was top-of-mind for IT staffs rightfully terrified at the prospect of business users run amok. I remember sitting in a room at a conference in Amsterdam with Lee Baker, Lucy Bourne, Manuela Pichler, Keith Whatling, and a crowd of others in March 2019 the day I think “Power Platform Governance” (and this Adoption Framework) was born: A moment of strangers assembled to compare notes and find a way forward that eventually produced the [Power Platform Adoption Framework](https://aka.ms/ppaf), [CoE Starter Kit](https://learn.microsoft.com/en-us/power-platform/guidance/coe/starter-kit), and a host of other tools, patterns, and best practices. Those were good times. [Other Azure technologies have had their love affair with governance](https://azure.microsoft.com/en-us/solutions/governance/), too, and all rightly so.
 
@@ -37,6 +39,8 @@ AI is the obvious big news in the Microsoft Cloud as of this writing in 2023, th
 * We are moving from activity-based to system-based value, i.e., the truly successful individuals and organizations are those that can assemble ecosystems rather than master discreet activities, and…
 
 * Governance—though critical and arguably more so as we figure out how to “govern” AI—has become table stakes and is no longer a winning theme unto itself.
+
+# Journey to secure, sustainable, scalable success
 
 So with the above philosophizing out of the way, let's move from here to framing the discussions I am having with CIOs and their staffs in the form of practical guidance as to how organizations can think—then act—more strategically in their Power Platform adoption and broader Cloud journey.
 
