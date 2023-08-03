@@ -78,7 +78,9 @@ The first diagram shown above, **Enterprise cloud platform in banking**, is the 
 
 * Finally, the ecosystem map shows that the platform will be managed by a combination of data, infrastructure, and application management services including Purview, Azure Active Directory, Azure Monitor, Notification Hubs, Security Center, and Managed Environments.
 
-The second diagram I’ll share here, **Platform-first approach to enabling law enforcement**, highlights a different approach from the first in that for the most part it prefers describing workloads in a more functional sense than referencing specific technologies. We have a number of different macro-level business activities being executed here, but broadly speaking this diagram shows:
+![Ecosystem Map - Platform-first in Law Enforcement](https://images.squarespace-cdn.com/content/648503938f362142f5170391/f40726e0-703c-43cb-9059-439416b8ec5d/Ecosystem+Map+-+Platform-first+in+Law+Enforcement+%28light%29.png?content-type=image%2Fpng)
+
+The second diagram shown above, **Platform-first approach to enabling law enforcement**, highlights a different approach from the first in that for the most part it prefers describing workloads in a more functional sense than referencing specific technologies. We have a number of different macro-level business activities being executed here, but broadly speaking this diagram shows:
 
 * Recruiting and onboarding facilitated through an external “Recruit and Hire Portal” built in Power Pages with authentication facilitated via Azure Active Directory B2C and data stored in Dataverse;
 
