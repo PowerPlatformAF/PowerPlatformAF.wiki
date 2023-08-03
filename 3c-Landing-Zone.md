@@ -72,7 +72,7 @@ Finally, a few notes before going further…
 
 * The “clusters” (grouping of three stacked environments) in the diagram indicates that proper ALM best practices must be applied, i.e. development only in environments so designated, followed by component integration (if applicable) in a separate environment, testing and / or staging, and production all facilitated by DevOps automation, proper source control, etc.
 
-### Critical environment services
+### Critical environments
 
 The critical tier will at minimum be home to two clusters:
 
@@ -94,7 +94,7 @@ We’ll then apply or deploy a variety of services into this tier:
 
 * These environments are more likely than others to be connected to Azure Data Lake to facilitate a variety of data warehousing and data analytics requirements.
 
-### Important Environment Services
+### Important environments
 
 The important tier will e home to—likely—many clusters:
 
@@ -116,7 +116,7 @@ We’ll then apply or deploy a variety of services into this tier:
 
 * There are plenty of scenarios where Azure Data Lake connections are useful here, but it’s not quite as clear as in the critical tier.
 
-### Productivity Environment Services
+### Productivity environments
 
 The productivity tier will e home to—likely—many clusters, many of which may not include Dataverse unless the organization is deeply invested in this as a data service technology.
 
