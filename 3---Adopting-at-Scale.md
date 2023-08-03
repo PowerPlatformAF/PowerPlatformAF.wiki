@@ -46,7 +46,7 @@ I have chosen my italicized word “labeled” carefully, because too many organ
 
 Let’s then continue by considering the journey that these organizations are traveling to secure, sustainable, and scalable success. Now, the way that I describe this has evolved over the years, but this graphic shows you where I’ve landed as of this writing. I am sure it will continue to evolve. 
 
-![Journey with the Power Platform Adoption Framework](https://digniteas-my.sharepoint.com/:i:/g/personal/andrew_welch_cloudlight_house/EQ2-bYdFLSlBkSncLVWwCGcBNYPomTHG69Kdhvz4-uaIcA?e=LpkRSK)
+![Journey with the Power Platform Adoption Framework](https://images.squarespace-cdn.com/content/648503938f362142f5170391/1686780631108-NBH73DA41N0LQFNFMHAB/Cloud+Journey+Revisited.png?content-type=image%2Fpng)
 
 To quickly summarize:
 
