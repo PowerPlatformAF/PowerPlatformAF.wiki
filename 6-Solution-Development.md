@@ -2,8 +2,6 @@ In this chapter we'll focus on best practices for scaling the "Build Track", you
 
 # Real-World Examples
 
-_Note: Much this notional solution architecture first appeared in the blog essay "[The Cloud Application Platform Era is a seismic, generational transition for cloud technology](https://www.andrewdwelch.com/blog/cloud-application-platform)"_
-
 Let's begin with some practical architectural examples. This is important so that we can make practical out of the theoretical, so we’ll use some workloads selected from amongst those the framework's authors have actually built in the real world (but use your imagination, because there’s room for many thousands more!). We've chosen to draw attention here to examples developed alongside and integrated with other services in the Microsoft Cloud because they highlight the "critical" grade, scalable workloads that are so important to driving the platform's business value.
 
 ## Product Management in Regulated Industries (like Financial Services)
