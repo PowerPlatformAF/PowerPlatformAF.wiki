@@ -2,7 +2,7 @@ Progressing into our second stage, which we call Co-Design, we find that we’re
 
 Thinking back to the original diagram I shared, your IT organization will have ideally organized its enterprise management backlog around the high-level themes of platform management, enterprise architecture, application lifecycle management, mature security model, and user empowerment. These concepts are core to Power Platform, and will be covered in greater depth in the [Enterprise Management](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4---Enterprise-Management) section that follows.
 
-# Proof of value (POV)
+# Proof of Value (POV)
 
 We'll dig deeply into the architecture for a typical landing zone in a moment, but I want to point out up front that you really cannot declare success in this endeavor until you have built and deployed what we'll call a "Proof of Value" solution, which we'll define as an effort to “build the previously developed POC solution into a minimum viable product to be deployed for users”. We cannot declare the success of our landing zone until it contains at least one high-value element of our ecosystem that is actively delivering that value to the organization. I have seen too many organizations wax eloquent about vision, yearn to travel their workload roadmap, dream big about their ecosystem, build landing zones or runways or heliports or whatever aviation-themed technical foundations they please and then completely miss the mark on all of it because they lost the plot on why we’ve done any of this to begin with: Creating value that promotes the organization’s mission, which no amount of plans, infrastructure, or governance can do.
 
