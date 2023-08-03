@@ -2,7 +2,7 @@ In our first stage, which we call **Inspiration**, we're focused on envisioning 
 
 ## Executive Vision
 
-I’ve tried in vain over the years to accommodate workarounds demanded by various organizations with whom I’ve worked. Alas, I’ve reached the same conclusion each time: Technology adoption really does not succeed without executive vision. The transition to modern cloud technologies---such as Power Platform--over the last several years is simply too challenging for most organizations to do absent long-term supported vision. You simply must define the organizational direction of travel for the technology at the CXO level to guide technical adoption. So I am going to linger a bit longer here given its importance to everything that follows.
+I’ve tried in vain over the years to accommodate workarounds demanded by various organizations with whom I’ve worked. Alas, I’ve reached the same conclusion each time: Technology adoption really does not succeed without executive vision. The transition to modern cloud technologies--such as Power Platform--over the last several years is simply too challenging for most organizations to do absent long-term supported vision. You simply must define the organizational direction of travel for the technology at the CXO level to guide technical adoption. So I am going to linger a bit longer here given its importance to everything that follows.
 
 Many CIOs will have already thought this through to one extent or another, by which I mean that their current thinking will fall somewhere into a large gap between “We need to do something! I don’t know, anything!” and a well crafted vision for their organization. Regardless, when I help organizations refine their executive vision I am really trying to help them answer four questions…
 
@@ -64,7 +64,9 @@ I’ve introduced this concept to nearly all of the organizations I work with, a
 
 Let’s consider a few examples to convey the point. Really important to caveat here, though, that an ecosystem map does not replace deeper technical design such as integration architecture diagrams or entity relationship diagrams. As such, most ecosystem maps (particularly those of increasing complexity) gloss over or omit some critical technical details in order to convey a larger story about how the pieces of the cloud ecosystem fit together. This is a feature, not a bug. In time you will likely create deeper technical designs for each individual element shown on your ecosystem map(s).
 
-The first diagram shown, **Enterprise cloud platform in banking**, is the more prototypical ecosystem map that I find myself drawing most frequently. It depicts a plethora of different Microsoft and third-party services integrated together as follows:
+![Ecosystem Map - Enterprise Cloud platform in banking](https://images.squarespace-cdn.com/content/648503938f362142f5170391/2e0db273-e696-4633-bf89-50ac2b1a5f9f/Ecosystem+Map+-+Enterprise+cloud+platform+for+banking+%28light%29.png?content-type=image%2Fpng)
+
+The first diagram shown above, **Enterprise cloud platform in banking**, is the more prototypical ecosystem map that I find myself drawing most frequently. It depicts a plethora of different Microsoft and third-party services integrated together as follows:
 
 * Core business systems including core banking, ERP, CRM, a portfolio of enterprise applications built primarily with Power Platform, and venerable SharePoint primarily geared towards document management but invariably housing some amount of structured data as well;
 
