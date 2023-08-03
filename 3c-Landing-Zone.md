@@ -36,7 +36,7 @@ The moral of the story above is that it is very difficult and usually completely
 
 The architecture should of course be adjusted to account for every organization’s “somewhat” unique needs, though I quote “somewhat” because there’s only a finite amount of creativity (or need thereof) in the world of technical infrastructure. For example, this architecture is particularly well suited for highly regulated organizations with ethical walls or those working across multiple geographies where local regulations around—say—data governance and sovereignty apply. The less regulated the organization, in theory, the less need the organization may have something quite this sophisticated. That said, I counsel that it’s wise to think of all this as best practice; any organization really pursuing a platform-first approach should be doing business this way.
 
-## Tenants in Common
+## Microsoft tenant
 
 Beginning with the basics, most of what you see in this architecture lives within the boundary of an organization’s Microsoft tenant. This is illustrated by the blue box I’ve drawn around the technical services therein. I’ve had long debates with folks about whether a separate “sandbox tenant” or “developer tenant” is necessary, and in general I find that approach to be silly and obsolete. There was a time when a tenant could house only a few environments, but those days are long gone. The very existence of Power Platform environments—and all the security tools around those environments—has largely made the need for sandbox tenants obsolete. Better to create sandbox environments inside of your primary Microsoft tenant, then to link them to TEST, STAGE, PROD, etc. via proper DevOps-based ALM than to cordon your development into wayward development tenants.
 
@@ -48,7 +48,7 @@ Internal users, that is employees (etc.) with a named account inside of the orga
 
 I should also add that for public sector organizations whose tenant exists inside one of Microsoft’s unique public sector “regions”, the Power Platform services must always follow the authentication. In other words, the architecture above must be built inside of the same tenant where the Azure Active Directory is hosted.
 
-## Power Platform Environments
+## Power Platform environments
 
 This architecture is very much built with the [Environmental Architecture Model (EAM)](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4b-Enterprise-Architecture#environments) in mind, so I recommend getting smart on this if you’re unfamiliar. The diagram I’ve shared is best understood as organizing Power Platform environments (the labeled rectangles) in three criticality tiers called (in decreasing order of criticality) Critical, Important, and Productivity. There are are two classes of environments relative to AAD:
 
