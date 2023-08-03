@@ -63,3 +63,43 @@ There are likely more considerations, but these are my favorites towards which I
 I’ve introduced this concept to nearly all of the organizations I work with, and am always surprised by (a) how uncommon it is, and (b) how helpful the ecosystem map becomes. Uncommon because an ecosystem map sits between a truly functional story and a deep architectural diagram, so it becomes an act of technical story telling with which many do not have experience. Helpful because it pulls us out of use case or point solution thinking to refocus us on visualizing (and scrutinizing) how the organization’s entire cloud ecosystem (or a subset thereof) will piece together.
 
 Let’s consider a few examples to convey the point. Really important to caveat here, though, that an ecosystem map does not replace deeper technical design such as integration architecture diagrams or entity relationship diagrams. As such, most ecosystem maps (particularly those of increasing complexity) gloss over or omit some critical technical details in order to convey a larger story about how the pieces of the cloud ecosystem fit together. This is a feature, not a bug. In time you will likely create deeper technical designs for each individual element shown on your ecosystem map(s).
+
+The first diagram shown, **Enterprise cloud platform in banking**, is the more prototypical ecosystem map that I find myself drawing most frequently. It depicts a plethora of different Microsoft and third-party services integrated together as follows:
+
+* Core business systems including core banking, ERP, CRM, a portfolio of enterprise applications built primarily with Power Platform, and venerable SharePoint primarily geared towards document management but invariably housing some amount of structured data as well;
+
+* ERP and CRM solutions being Microsoft Dynamics applications (which are built atop Power Platform) in this case, they in combination with the enterprise-grade Power Platform solutions store their data in Dataverse; this is a good example of that glossing over where a more detailed technical architecture will sort questions about environmental architecture vis a vis Dataverse, dual write, etc.;
+
+* Data from the core business systems is aggregated in a “Data Landing Zone” (DLZ) in this case a Data Lake, with data in turn processed using a variety of services including Cosmos, Synapse, and SQL which in turn make data available back to the core business systems (see the sneaky arrow running along the bottom and reference Framework's sub-section concerning [Data Ecosystem](https://github.com/PowerPlatformAF/PowerPlatformAF/wiki/4b-Enterprise-Architecture#data-ecosystem)), as well as to downstream “Analytical Consumers” relying primarily on Power BI, and…
+
+* In this ecosystem we are also making a selection of data available to external consumers such as branch and teller apps or banking partners via a middleware layer built primarily with Event Grid, Service Bus, Logic Apps, and Azure Functions pushing through an API Gateway out to the world;
+
+* Finally, the ecosystem map shows that the platform will be managed by a combination of data, infrastructure, and application management services including Purview, Azure Active Directory, Azure Monitor, Notification Hubs, Security Center, and Managed Environments.
+
+The second diagram I’ll share here, **Platform-first approach to enabling law enforcement**, highlights a different approach from the first in that for the most part it prefers describing workloads in a more functional sense than referencing specific technologies. We have a number of different macro-level business activities being executed here, but broadly speaking this diagram shows:
+
+* Recruiting and onboarding facilitated through an external “Recruit and Hire Portal” built in Power Pages with authentication facilitated via Azure Active Directory B2C and data stored in Dataverse;
+
+* A “Single Source of Truth” established in Dataverse for personnel data including HR records, on and off boarding, security and vetting, pay and benefits, as-yet undefined “emerging needs”;
+
+* Solutions to manage medical functions, employee performance, and training and curriculum integrated with HR data and put in the hands of the workforce (as needed based on job role);
+
+* Operational planning, facility security, retirement and off-boarding workloads that draw on the aforementioned “Single Source of Truth” regarding people (people are really central to this specific ecosystem, just given the nature of the organization);
+
+* Real or near-real time reporting made available to decision makers using Power BI.
+
+This second ecosystem map glosses over almost all technical details because the story it is telling is far more functional, which leads me to an important caveat that some situations may call for both approaches. Again, in practice, I find that I spend more time with the first approach.
+
+Regardless, both of these ecosystem maps help us to connect vision and individual workloads in a way that hang together as “platform-first”, and they allow us to tell a story about where the organization is taking the technology long-term. Some nodes are more foundational to the others whilst some are less critical to the whole, a realization that in turn helps us to set priorities that move the proverbial ball in the direction of our strategic big picture.
+
+## Solution Co-Design and Proof of Concept (POC)
+
+I’m not going to linger here for long, but to point out that I hope the progression in our thinking and our action is becoming apparent. We began with vision before identifying and prioritizing our workloads—a specific roadmap of what we hope to achieve as we turn vision into reality—before assembling our biggest puzzle pieces into an ecosystem map helping us to understand how those discreet workloads will fit together into something greater than the sum of its parts. Co-designing and then building a POC allows us to evaluate a thin slice of this in action, and importantly, resolve some lingering questions around technical feasibility.
+
+I’ve come to value two important characteristics of a successful POC:
+
+* **Time boxed**, in that the best POCs don’t seek to achieve too much and in so doing avoid a phenomenon (to be discussed later) that we'll call Use Case Death Spiral (something between two and six weeks is just right); 
+
+* **Interdisciplinary**, in that the best POCs test some of our most complex or tenuous assumptions across the domains of (primarily) apps, data, and integration, and (secondarily) infrastructure.
+
+As you decide which elements of our strategic thinking to “light up” first, think with a bias for these two all-important characteristics, and don’t allow your technical practitioners to develop POCs in their silos.
