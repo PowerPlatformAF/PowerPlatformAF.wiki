@@ -66,7 +66,7 @@ Let’s consider a few examples to convey the point. Really important to caveat 
 
 ![Ecosystem Map - Enterprise Cloud platform in banking](https://images.squarespace-cdn.com/content/648503938f362142f5170391/2e0db273-e696-4633-bf89-50ac2b1a5f9f/Ecosystem+Map+-+Enterprise+cloud+platform+for+banking+%28light%29.png?content-type=image%2Fpng)
 
-The first diagram shown above, **Enterprise cloud platform in banking**, is the more prototypical ecosystem map that I find myself drawing most frequently. It depicts a plethora of different Microsoft and third-party services integrated together as follows:
+The first diagram shown above, **Enterprise cloud platform in banking**, is the more prototypical ecosystem map that I find myself drawing most frequently. It depicts a plethora of different Microsoft and third-party services integrated together as explained below. Notice that we've called out the Power Platform components with a blue glow, highlighting how Power Platform is in truth part of the fabric of Microsoft's broader Cloud.
 
 * Core business systems including core banking, ERP, CRM, a portfolio of enterprise applications built primarily with Power Platform, and venerable SharePoint primarily geared towards document management but invariably housing some amount of structured data as well;
 
