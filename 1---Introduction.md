@@ -6,7 +6,7 @@ Much has happened since we first released the Power Platform Adoption Framework 
 
 * **The adoption framework itself has become fully-community driven** with a successful move to GitHub announced at the London Power Platform User Group on 19 September 2019.
 
-* **Power Platform adoption has soared worldwide**, and with it so to has grown the incredible community of practitioners as we've welcomed citizen developers and full-time Power Platform developers alike to a passionate global network whose in-person and virtual events continue to grow bigger and more technically sophisticated.
+* **Power Platform adoption has soared worldwide**, and with it so too has grown the incredible community of practitioners. We've welcomed citizen developers and full-time Power Platform developers alike to a passionate global network whose in-person and virtual events continue to grow bigger and more technically sophisticated.
 
 And, of course, as we write this people around the world are grappling with the COVID-19 virus and the upending changes to our way of life that the virus has wrought. Power Platform is helping us through these times as well, not just thanks to solutions like those for [Crisis Communications](https://powerapps.microsoft.com/en-us/blog/crisis-communication-a-power-platform-template/) or [Emergency Response](https://powerapps.microsoft.com/en-us/blog/emergency-response-solution-a-microsoft-power-platform-solution-for-healthcare-emergency-response/), but thanks also to the [#PowerAddicts](https://twitter.com/search?q=%23PowerAddicts&src=typeahead_click) and others in the worldwide Microsoft business applications community who support one another personally and professionally every day.
 
