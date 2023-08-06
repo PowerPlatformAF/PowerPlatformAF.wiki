@@ -8,7 +8,7 @@ I have, for this reason, come to prefer frameworks and lenses—which to me impl
 
 # Strategic thinking for the Cloud
 
-A colleague recently asked me what I felt was the big Microsoft Cloud story of 2023. I laughed and asked, “Aside from AI?”, which—I should say for anyone living under a rock—has sucked all the attention away from seemingly everything else lately. He laughed and said, “Yeah, what’s the big idea that people aren’t yet talking about?”. I thought for a moment and answered that I see the mainstreaming of AI capabilities and another far more subtle story converging on the same conclusion.
+A colleague recently asked me what I felt was the big Microsoft Cloud story of 2023. I laughed and asked, “Aside from AI?”, which—I should say for anyone living under a rock—has sucked all the attention away from seemingly everything else lately. He laughed and said, “Yeah, what’s the big idea that people aren’t yet talking about?” I thought for a moment and answered that I see the mainstreaming of AI capabilities and another far more subtle story converging on the same conclusion.
 
 To address the elephant in the room, Microsoft’s big investment in Open AI and its ongoing moves to integrate AI and related technology into its product portfolio are part and parcel to a couple of trends that have been evolving now for several years. To understand this we really need to abstract the cool tech side of the story from the “what does this mean more broadly?” question. 
 
